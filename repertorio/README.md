@@ -1,8 +1,12 @@
 # Repertorio de remisiones normativas del Estado y de Asturias
 
-Corte del piloto: 9 de diciembre de 2026.
+Corte jurídico del repertorio a 9 de diciembre de 2026.
 
-- `fichas/` contiene las doce remisiones que carecían de destino tras la primera ampliación.
+El [índice por norma](ampliacion_500/cotejo/INDICE_POR_NORMA.md) reúne las fichas del Estado y de Asturias y enlaza cada antecedente con la ficha principal. Para consultar la cobertura, los enlaces comprobados, las correcciones y las limitaciones, véase el [informe de control de calidad](control_calidad/INFORME_CONTROL_CALIDAD.md).
+
+## Piloto inicial de 200 normas
+
+- `fichas/` conserva las doce remisiones que carecían de destino tras la primera ampliación y las fichas incorporadas en las revisiones posteriores.
 - `seguimiento_536.csv` conserva la relación inicial completa y el grado de revisión de cada cita.
 - `inventario.csv` identifica las 200 normas y el hash de cada XML.
 - `citas.csv` contiene las 2.765 menciones externas numeradas extraídas automáticamente. El criterio de coincidencia identifica candidatos documentales. La selección de preceptos del piloto excluye transitorias, derogatorias, finales y pasajes entre comillas angulares como fuentes de citas. Esos bloques sí se consultan como prueba en las fichas donde proceden.
@@ -37,3 +41,7 @@ Se comprueban por separado las fechas erróneas, las discordancias en el título
 - [Registro de los 630 pasajes](estado_segunda_revision.csv).
 
 La distribución autónoma añade las fuentes archivadas, sus sumas de comprobación, el código y el procedimiento de reproducción desde el directorio superior.
+
+## Ampliación local a 500 normas
+
+El [informe de las 500 normas](ampliacion_500/INFORME_500.md) reúne la cobertura por territorio, el índice inverso, el control de 50 pasajes sin aviso y las fichas con fuentes oficiales. El [procedimiento de reproducción](ampliacion_500/README.md) distingue los datos del piloto inicial y la ampliación.

@@ -26,6 +26,6 @@ El BOPA de 12 de julio de 2021, número 133, identifica la reforma de la Ley de 
 
 Cada corrección al repertorio debe identificar norma, apartado, versión y fuente oficial. Para enmendar una ficha, abrir una incidencia o enviar una propuesta en el repositorio que aloje esta edición. El historial debe registrar la corrección y conservar la fuente anterior. Si el órgano competente publica una rectificación, añadir su referencia y fecha.
 
-Los XML son copias archivadas del servicio de legislación consolidada del BOE. Los metadatos de origen se conservan. Se aplican las condiciones de reutilización del organismo de origen. El material propio se ofrece en esta edición para consulta y verificación. Las licencias de esta edición figuran en LICENCIAS.md en el directorio principal.
+Los XML son copias archivadas del servicio de legislación consolidada del BOE. Los metadatos de origen se conservan. Se aplican las condiciones de reutilización del organismo de origen. El material propio se ofrece en esta edición para consulta y verificación. La licencia para su redistribución, si se desea conceder, debe indicarse expresamente en la publicación.
 
 [Condiciones del BOE](https://www.boe.es/informacion/aviso_legal/index.php?lang=es)

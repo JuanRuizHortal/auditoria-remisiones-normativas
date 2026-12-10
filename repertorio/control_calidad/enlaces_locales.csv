@@ -1,0 +1,1351 @@
+archivo,línea,rótulo,ruta,resultado
+INDICE_HALLAZGOS.md,3,Hallazgos del piloto inicial,HALLAZGOS_PILOTO_INICIAL.md,existe
+INDICE_HALLAZGOS.md,3,Revisión de publicación,REVISION_PARA_PUBLICAR.md,existe
+INDICE_HALLAZGOS.md,7,R0079,fichas/R0079.md,existe
+INDICE_HALLAZGOS.md,8,R0159,fichas/R0159.md,existe
+INDICE_HALLAZGOS.md,9,R0162,fichas/R0162.md,existe
+INDICE_HALLAZGOS.md,10,R0434,fichas/R0434.md,existe
+INDICE_HALLAZGOS.md,11,R0575,fichas/R0575.md,existe
+INDICE_HALLAZGOS.md,12,V2-0013,fichas/V2-0013.md,existe
+INDICE_HALLAZGOS.md,13,V2-0027,fichas/V2-0027.md,existe
+INDICE_HALLAZGOS.md,14,V2-0034,fichas/V2-0034.md,existe
+INDICE_HALLAZGOS.md,15,V2-0056,fichas/V2-0056.md,existe
+INDICE_HALLAZGOS.md,16,V2-0058,fichas/V2-0058.md,existe
+INDICE_HALLAZGOS.md,17,V2-0062,fichas/V2-0062.md,existe
+INDICE_HALLAZGOS.md,18,V2-0074,fichas/V2-0074.md,existe
+INDICE_HALLAZGOS.md,19,V2-0084,fichas/V2-0084.md,existe
+INDICE_HALLAZGOS.md,20,V2-0085,fichas/V2-0085.md,existe
+INDICE_HALLAZGOS.md,21,V2-0088,fichas/V2-0088.md,existe
+INDICE_HALLAZGOS.md,22,V2-0092,fichas/V2-0092.md,existe
+INDICE_HALLAZGOS.md,23,V2-0097,fichas/V2-0097.md,existe
+INDICE_HALLAZGOS.md,24,V2-0122,fichas/V2-0122.md,existe
+INDICE_HALLAZGOS.md,25,V2-0123,fichas/V2-0123.md,existe
+INDICE_HALLAZGOS.md,26,V2-0146,fichas/V2-0146.md,existe
+INDICE_HALLAZGOS.md,27,V2-0149,fichas/V2-0149.md,existe
+INDICE_HALLAZGOS.md,28,V2-0158,fichas/V2-0158.md,existe
+INDICE_HALLAZGOS.md,29,V2-0162,fichas/V2-0162.md,existe
+INDICE_HALLAZGOS.md,30,V2-0180,fichas/V2-0180.md,existe
+INDICE_HALLAZGOS.md,31,V2-0207,fichas/V2-0207.md,existe
+INDICE_HALLAZGOS.md,32,V2-0219,fichas/V2-0219.md,existe
+INDICE_HALLAZGOS.md,33,V2-0271,fichas/V2-0271.md,existe
+INDICE_HALLAZGOS.md,34,V2-0281,fichas/V2-0281.md,existe
+INDICE_HALLAZGOS.md,35,V2-0284,fichas/V2-0284.md,existe
+INDICE_HALLAZGOS.md,36,V2-0302,fichas/V2-0302.md,existe
+INDICE_HALLAZGOS.md,37,V2-0336,fichas/V2-0336.md,existe
+INDICE_HALLAZGOS.md,38,V2-0343,fichas/V2-0343.md,existe
+INDICE_HALLAZGOS.md,39,V2-0345,fichas/V2-0345.md,existe
+INDICE_HALLAZGOS.md,40,V2-0363,fichas/V2-0363.md,existe
+INDICE_HALLAZGOS.md,41,V2-0373,fichas/V2-0373.md,existe
+INDICE_HALLAZGOS.md,42,V2-0377,fichas/V2-0377.md,existe
+INDICE_HALLAZGOS.md,43,V2-0401,fichas/V2-0401.md,existe
+INDICE_HALLAZGOS.md,44,V2-0424,fichas/V2-0424.md,existe
+INDICE_HALLAZGOS.md,45,V2-0446,fichas/V2-0446.md,existe
+INDICE_HALLAZGOS.md,46,V2-0532,fichas/V2-0532.md,existe
+INDICE_HALLAZGOS.md,47,V2-0589,fichas/V2-0589.md,existe
+INDICE_HALLAZGOS.md,48,V2-0612,fichas/V2-0612.md,existe
+INDICE_HALLAZGOS.md,49,V2-0613,fichas/V2-0613.md,existe
+INDICE_HALLAZGOS.md,50,V2-0614,fichas/V2-0614.md,existe
+INDICE_HALLAZGOS.md,52,registro completo,estado_segunda_revision.csv,existe
+README.md,5,índice por norma,ampliacion_500/cotejo/INDICE_POR_NORMA.md,existe
+README.md,5,informe de control de calidad,control_calidad/INFORME_CONTROL_CALIDAD.md,existe
+README.md,39,Índice de hallazgos,INDICE_HALLAZGOS.md,existe
+README.md,40,"Revisión para publicar, fuentes y correcciones",REVISION_PARA_PUBLICAR.md,existe
+README.md,41,Registro de los 630 pasajes,estado_segunda_revision.csv,existe
+README.md,47,informe de las 500 normas,ampliacion_500/INFORME_500.md,existe
+README.md,47,procedimiento de reproducción,ampliacion_500/README.md,existe
+ampliacion_500/INFORME_500.md,3,Ficha y boletines,muestra/seguimiento/A01_productos_inmovilizados.md,existe
+ampliacion_500/INFORME_500.md,7,Inventario y criterio de cada selección,corpus/inventario.csv,existe
+ampliacion_500/INFORME_500.md,21,Cobertura por norma,total500/cobertura.csv,existe
+ampliacion_500/INFORME_500.md,21,Cola por pasaje,total500/cola_de_cotejo.csv,existe
+ampliacion_500/INFORME_500.md,21,Índice inverso,total500/indice_inverso.csv,existe
+ampliacion_500/INFORME_500.md,25,Tabla de los 50,muestra/revision_50.csv,existe
+ampliacion_500/INFORME_500.md,25,"Método, resultados y dudas pendientes",muestra/RESULTADO.md,existe
+ampliacion_500/INFORME_500.md,27,Autorización urbanística,muestra/fichas/M003.md,existe
+ampliacion_500/INFORME_500.md,27,Peaje,muestra/fichas/M011.md,existe
+ampliacion_500/INFORME_500.md,35,"A01, BOPA y BOE",muestra/seguimiento/A01_productos_inmovilizados.md,existe
+ampliacion_500/INFORME_500.md,36,M003,muestra/fichas/M003.md,existe
+ampliacion_500/INFORME_500.md,37,M011,muestra/fichas/M011.md,existe
+ampliacion_500/INFORME_500.md,38,Ficha,fichas/EST-2022-factura-gas.md,existe
+ampliacion_500/INFORME_500.md,39,Comparación de páginas impresas,fichas/AST-1995-derogatoria.md,existe
+ampliacion_500/INFORME_500.md,40,Ficha,fichas/EST-2026-vivienda.md,existe
+ampliacion_500/INFORME_500.md,41,Ficha,fichas/EST-2026-practicas.md,existe
+ampliacion_500/INFORME_500.md,42,Ficha,fichas/EST-2026-datos.md,existe
+ampliacion_500/INFORME_500.md,43,Ficha,contraste/SINDICATURA.md,existe
+ampliacion_500/INFORME_500.md,44,M028,muestra/fichas/M028.md,existe
+ampliacion_500/INFORME_500.md,45,M050,muestra/fichas/M050.md,existe
+ampliacion_500/INFORME_500.md,46,Historial documental,contraste/HUNOSA.md,existe
+ampliacion_500/INFORME_500.md,47,Ficha,contraste/SUBVENCIONES.md,existe
+ampliacion_500/INFORME_500.md,48,Ficha,contraste/SUBASTA.md,existe
+ampliacion_500/INFORME_500.md,52,Resultados de Lean,contraste/README.md,existe
+ampliacion_500/INFORME_500.md,54,"Método, archivos y reproducción",README.md,existe
+ampliacion_500/README.md,5,Leer el informe de las 500 normas,INFORME_500.md,existe
+ampliacion_500/contraste/README.md,7,HUNOSA,HUNOSA.md,existe
+ampliacion_500/contraste/README.md,8,Subvenciones,SUBVENCIONES.md,existe
+ampliacion_500/contraste/README.md,9,Subasta,SUBASTA.md,existe
+ampliacion_500/contraste/README.md,10,Sindicatura de Cuentas,SINDICATURA.md,existe
+ampliacion_500/contraste/README.md,14,hechos.json,ejecucion/hechos.json,existe
+ampliacion_500/contraste/README.md,16,Contraste.lean,Contraste.lean,existe
+ampliacion_500/contraste/README.md,27,Hechos.lean,ejecucion/Hechos.lean,existe
+ampliacion_500/contraste/README.md,29,la ejecución de Lean,ejecucion/verificacion.log,existe
+ampliacion_500/contraste/README.md,29,las cuatro mutaciones,ejecucion/mutaciones.log,existe
+ampliacion_500/contraste/README.md,29,el cotejo de huellas y reproducción,ejecucion/reproduccion.log,existe
+ampliacion_500/cotejo/BALANCE_668.md,3,control de calidad posterior,../../control_calidad/INFORME_CONTROL_CALIDAD.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,43,Ayudas de alojamiento de mayores remitidas a un programa de 1990,fichas/P0914-remision_desactualizada.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,44,Referencia al régimen presupuestario anterior en el texto asturiano de tasas,fichas/P1084-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,45,Legitimación en condiciones generales remitida a la Ley de Consumidores derogada,fichas/P1109-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,46,La Ley de Condiciones Generales conserva una remisión a la ley de consumidores derogada,fichas/P2924-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,47,Clasificación de puestos en el SERIDA remitida a la ley asturiana de función pública de 1985,fichas/P1120-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,48,Firma de remisiones telemáticas al Registro de Condiciones Generales,fichas/P1121-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,49,Índice registral de cláusulas abusivas según el listado derogado,fichas/P1122-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,50,Protección de datos del registro de animales potencialmente peligrosos,fichas/P1123-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,51,Funciones ejecutivas de cajas de ahorros referidas a la Ley 31/1985,fichas/P1135-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,52,Funciones de auditoría que apuntan a la antigua disposición decimoctava,fichas/P1136-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,53,Infracciones por participaciones significativas en cajas remiten al título VI derogado,fichas/P1139-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,54,Tipo sancionador de cajas referido a habilitación derogada,fichas/P1140-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,55,Pérdida de control de una caja ligada al régimen anterior de intervención,fichas/P1144-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,56,Régimen de segregación financiera de cajas remite a ley derogada,fichas/P1145-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,57,Invenciones laborales citadas por la ley de obtenciones vegetales,fichas/P1146-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,58,Límites al derecho del obtentor y régimen derogado de organismos modificados genéticamente,fichas/P1147-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,59,Procedimiento de licencia obligatoria de una patente citado por la ley de obtenciones vegetales,fichas/P1148-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,60,Deberes de protección de datos del adjudicatario de servicios de telecomunicación,fichas/P1160-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,61,Ámbito de contratación de telecomunicaciones de organismos públicos,fichas/P1161-remision_desactualizada.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,62,Definición de servicios de telecomunicaciones en el reglamento de contratación de 2001,fichas/P1162-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,63,Comunicaciones al Registro Público de Contratos con referencia sectorial de 1998,fichas/P1169-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,64,Registro contable de garantías en valores anotados,fichas/P1172-remision_desactualizada.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,65,Clasificación de contratos y productos citada con nomenclaturas sustituidas,fichas/P1173-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,66,Excepción en especificaciones técnicas basada en la antigua ley de telecomunicaciones,fichas/P1174-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,67,Requisitos de factura de contratos menores remitidos al reglamento de 1985,fichas/P1175-remision_desactualizada.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,68,Definición de residuos prohibidos en el saneamiento asturiano,fichas/P1195-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,69,Charcas de predios privados en la ley asturiana de pesca,fichas/P1197-remision_desactualizada.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,70,Autorización de liberar fitosanitarios según una ley derogada,fichas/P1220-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,71,Calificación urbanística de obras estatales enlaza con la ley de suelo de 1998 derogada,fichas/P1255-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,72,Selección contractual de entidades colaboradoras de subvenciones,fichas/P1300-remision_desactualizada.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,73,Tres ofertas en subvenciones. Umbrales de una ley de contratos derogada,fichas/EX-008-subvenciones-tres-ofertas-contrato-menor.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,74,Conciertos de docencia sanitaria con habilitación universitaria derogada,fichas/P1335-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,75,Informe sanitario para títulos oficiales remitido a la legislación universitaria de 2001,fichas/P1336-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,76,Títulos sanitarios de formación profesional remitidos a la ley de 2002,fichas/P1340-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,77,Publicidad de profesiones sanitarias remitida a la Ley de Consumidores derogada,fichas/P1342-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,78,Responsables de tasas de sanidad animal referidos a la ley tributaria de 1963,fichas/P1386-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,79,Infracciones de tasas de sanidad animal referidas a la ley tributaria de 1963,fichas/P1388-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,80,Exención de tasas para investigación pública remitida a la ley científica de 1986,fichas/P1396-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,81,Competencia estatal sanitaria remite a la antigua Ley del Medicamento,fichas/P1397-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,82,Programas públicos de investigación identificados mediante la ley científica derogada,fichas/P1398-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,83,Examen técnico de variedades remitido a la ley de semillas de 1971,fichas/P1399-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,84,Clasificación del Consejo Tripartito remitida a la LOFAGE,fichas/P1462-remision_desactualizada.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,85,La presidencia del Sepepa remite a un apartado inexistente para autorizar gastos,fichas/P1465-error_de_remision.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,86,Régimen orgánico del IMSERSO remitido a la LOFAGE derogada,fichas/P1468-remision_desactualizada.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,87,Adscripción y coordinación del IMSERSO remitidas al organigrama ministerial de 2004,fichas/P1469-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,88,Comunicación a la Seguridad Social de suspensión por violencia de género,fichas/P1484-remision_desactualizada.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,89,Competencia sancionadora audiovisual del tabaco con una remisión derogada,fichas/P1493-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,90,Concepto de publicidad audiovisual remitido a la ley de 2010 derogada,fichas/P1494-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,91,Contratación electrónica remitida a reglamentos anteriores de notificación y registro,fichas/P1539-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,92,Firma reconocida en la contratación electrónica de 2005,fichas/P1540-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,93,Ámbito material de la orden de contratación electrónica remitido al refundido de 2000,fichas/P1541-remision_desactualizada.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,94,Programa asturiano de prevención remitido a la antigua Comisión Territorial de Inspección,fichas/P1546-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,95,Participación de Asturias en una comisión de cooperación sustituida,fichas/P1551-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,96,Estatuto del cooperante remitido a la ley estatal de 1998,fichas/P1552-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,97,Servicios especiales de cooperantes referidos a la ley asturiana de 1985,fichas/P1553-remision_desactualizada.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,98,Año erróneo de la Ley del Mercado de Valores en la Ley de Medicamentos de 2006,fichas/P1577-error_formal_historico.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,99,Obras públicas de construcción remitidas al texto contractual de 2000,fichas/P1591-remision_desactualizada.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,100,Fecha errónea y remisión antigua en protección de datos del arbitraje por discapacidad,fichas/P1594-error_formal.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,101,La acreditación de discapacidad de 2006 conserva la referencia al procedimiento de 1999,fichas/P1604-remision_desactualizada.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,102,Modelo de informe de justificación de subvenciones cita ley de auditoría de 1988,fichas/P1607-remision_desactualizada.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,103,Programas reservados al servicio estatal de empleo con referencia a la ley de 2003,fichas/P1633-remision_desactualizada.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,104,Intercambio de datos de empleo con referencia al sistema común de 2003,fichas/P1634-remision_desactualizada.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,105,Prioridad 2 · posición absoluta 288,fichas/P288-cotejo.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,106,Firma automatizada del Registro de Empresas Acreditadas vinculada a la ley electrónica de 2007,fichas/P1649-remision_desactualizada.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,107,El derecho del fabricante de una base de datos se cita en la ley modificadora y no en el texto refundido,fichas/P3178-error_confirmado.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,108,La reutilización de sentencias remite al antiguo artículo 107.10 de la LOPJ,fichas/P1660-error_confirmado.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,109,Requisitos de accesibilidad de terminales vinculados al marco radioeléctrico derogado,fichas/P1663-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,110,Las sanciones del personal estadístico del Principado remiten a la ley de función pública derogada,fichas/P1743-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,111,Fecha errónea del texto refundido de la Ley de Aguas en contratación,fichas/P1842-error_confirmado.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,112,Tarifas y contratos de inversión remitidos al reglamento de 2008 derogado,fichas/P1896-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,113,Acceso a documentos con datos personales remitido a un apartado eliminado en 2013,fichas/P1993-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,114,La Ley asturiana de Comercio Interior fecha mal la ley estatal de servicios,fichas/P2012-error_confirmado.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,115,Declaración de vendedores ambulantes remitida a un reglamento derogado,fichas/P2013-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,116,El manual de valoración infantil mantiene citas al baremo derogado por su propio real decreto,fichas/P2020-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,117,La calificación de los títulos de SAREB conserva un reenvío a la antigua ley hipotecaria,fichas/P2084-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,118,El título citado del decreto de construcción naval incorpora una palabra errónea,fichas/P2206-error_confirmado.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,119,RTPA conserva para su dirección el reenvío a la antigua ley de incompatibilidades,fichas/P2229-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,120,La tarjeta de estacionamiento mantiene el baremo de movilidad reducida derogado,fichas/P2234-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,121,La lectura y facturación del PVPC remiten a un reglamento derogado en 2026,fichas/P2248-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,122,Incompatibilidades de los altos cargos en la Ley asturiana de Juego,fichas/P2268-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,123,Bingo de clubes deportivos básicos en Asturias y ley deportiva derogada,fichas/P2269-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,124,Procedimiento para los coeficientes reductores de jubilación en el sector marítimo-pesquero,fichas/P2364-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,125,Lugares de presentación de las solicitudes para repoblar explotaciones tras un vaciado sanitario,fichas/P2443-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,126,Competencia para resolver conflictos de acceso mayorista a redes de banda ancha subvencionadas,fichas/P2452-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,127,Beneficio fiscal asturiano de acogimiento familiar con referencia a la ley de menores derogada,fichas/P2493-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,128,Desconcentración de competencias para compras informáticas con artículo derogado,fichas/P2504-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,129,Reuniones electrónicas de las comisiones de evaluación de ayudas para voluntariado en parques,fichas/P2538-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,130,Presentación de solicitudes de ayuda al voluntariado en parques,fichas/P2548-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,131,Rendición de contratos estatales y autonómicos en sectores especiales,fichas/P2696-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,132,Fecha de la Ley 40/2015 en el reglamento de accesibilidad digital,fichas/P2719-errata_formal.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,133,Comité de Administración judicial electrónica con una referencia derogada,fichas/P2720-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,134,Órganos de coordinación digital de la Administración del Estado citados por una norma derogada,fichas/P2721-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,135,Ayudas a entidades de mujeres rurales con el año incorrecto de la Ley General de Subvenciones,fichas/P2850-errata_formal.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,136,Esquema Nacional de Seguridad aplicable a la Base de Datos Nacional de Subvenciones,fichas/P2864-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,137,Creación y supresión de puestos de justicia en el exterior con referencia a ley derogada,fichas/P2869-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,138,Funciones de los magistrados de enlace como puntos de contacto judicial,fichas/P2871-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,139,Provisión y permanencia de los Consejeros Jurídicos en embajadas,fichas/P2877-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,140,Remisión de los mapas asturianos de fosas al mapa estatal,fichas/P2880-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,141,Modificaciones estructurales de establecimientos financieros de crédito con referencia a ley derogada,fichas/P2993-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,142,Autorización de entidades de pago híbridas con una referencia derogada desde antes de publicarse,fichas/P2997-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,143,Exención de justificar un depósito que el nuevo régimen ya había suprimido,fichas/P2998-error_de_remision.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,144,Regla especial de cesiones de activos y pasivos de establecimientos financieros de crédito,fichas/P2999-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,145,Emisiones de valores de establecimientos financieros de crédito,fichas/P3000-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,146,Constitución de agrupaciones de propietarios en las ayudas del programa PREE,fichas/P3046-error_de_remision.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,147,Certificados de eficiencia energética bajo un reglamento sustituido durante el PREE,fichas/P3050-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,148,Memoria económica de las estancias formativas CULTIVA atribuida a la Ley General de Subvenciones,fichas/P3074-error_de_remision.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,149,El decreto del registro de centros tecnológicos está fechado un día antes,fichas/P2568-error_confirmado.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,150,Las bases de inversión en biogás citan dos normas sustituidas sobre nitratos y residuos,fichas/P3199-desactualizada.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,151,Las bases citan el año 2005 para el reglamento de subvenciones,fichas/P3202-error_confirmado.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,152,Para la gestión de aparatos al final de su vida útil las bases aún citan la Ley 22/2011 de residuos,fichas/P3214-desactualizada.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,153,La regla de firma de los envíos de las corporaciones locales invoca la Ley 59/2003,fichas/P3228-desactualizada.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,154,La delegación de competencias de Hacienda se define por letras de un estatuto de la Fábrica de Moneda sustituido por el RD 51/2023,fichas/P3287-desactualizada.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,155,La orden de delegación de Hacienda sigue delimitando funciones por el decreto de estructura de 2020,fichas/P3288-desactualizada.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,156,"La acreditación profesional de quienes adiestran perros de asistencia remite al procedimiento del RD 1224/2009, sustituido por la nueva ordenación de la formación profesional",fichas/P3301-desactualizada.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,157,El texto de puertos fue aprobado por Real Decreto Legislativo 2/2011,fichas/P3308-error_confirmado.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,158,Firma electrónica. Referencia al Esquema Nacional de Seguridad derogado,fichas/EX-009-firma-electronica-esquema-seguridad.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,159,La norma que regula las becas en su artículo 83 es la Ley Orgánica 2/2006 de Educación,fichas/P3386-error_confirmado.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,160,El Real Decreto 930/2017 de ayudas a la apicultura es de 27 de octubre,fichas/P3423-error_confirmado.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,161,"Las modalidades de garantía para anticipos citan el antiguo reglamento de la Caja General de Depósitos, derogado por RD 937/2020 antes de aprobarse las bases de 2023",fichas/P3477-desactualizada.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,162,El Real Decreto 1047/2022 que regula los controles PAC es de 27 de diciembre,fichas/P3491-error_confirmado.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,163,"Las bases definen qué sociedades integran un grupo mediante el artículo 5 del texto refundido bursátil de 2015, derogado por Ley 6/2023",fichas/P3501-desactualizada.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,164,El artículo sobre el subsidio para mayores de 52 años en 2023,fichas/P3607-error_formal_historico.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,165,"Para admitir títulos de ingeniería aeronáutica la norma de 2024 cita el título VI de la Ley Orgánica de Universidades, derogada por la LOSU en 2023",fichas/P3640-desactualizada.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,166,El decreto de gestión de los controles PAC 1047/2022 es de 27 de diciembre,fichas/P3676-error_confirmado.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,167,El decreto de gestión de los controles PAC 1047/2022 es de 27 de diciembre,fichas/P3704-error_confirmado.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,168,La ley del sector de hidrocarburos que regula las líneas directas de gas en su artículo 78 es la Ley 34/1998,fichas/P3718-error_confirmado.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,169,La norma de diagnóstico in vitro remite al artículo 28 bis del antiguo estatuto de la AEMPS para consultar al Comité de Productos Sanitarios,fichas/P3742-desactualizada.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,170,La Ley General Presupuestaria es la 47/2003,fichas/P3762-error_confirmado.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,171,"La ley de cooperativas identifica el régimen de los títulos y anotaciones mediante el texto refundido bursátil de 2015, ya derogado en 2023",fichas/P3844-desactualizada.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,172,El Real Decreto 1543/2011 sobre prácticas no laborales es de 31 de octubre,fichas/P3855-error_confirmado.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,173,Las definiciones de vivienda proceden del artículo 3 de la Ley 12/2023 de 24 de mayo,fichas/P3857-error_confirmado.md,existe
+ampliacion_500/cotejo/BALANCE_668.md,181,ficha sobre colaboración de las empresas en la gestión de la Seguridad Social,fichas/EX-LGSS-102-colaboracion-empresas.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,13,Las definiciones de vivienda proceden del artículo 3 de la Ley 12/2023 de 24 de mayo,fichas/P3857-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,13,EST-2026-vivienda,../fichas/EST-2026-vivienda.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,14,El Real Decreto 1543/2011 sobre prácticas no laborales es de 31 de octubre,fichas/P3855-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,14,EST-2026-practicas,../fichas/EST-2026-practicas.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,15,El año del Reglamento General de Protección de Datos,../fichas/EST-2026-datos.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,21,Sustitución de LOFAGE en el estatuto del Instituto de Estudios Fiscales,fichas/P3828-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,22,Remisiones actualizadas por cláusula del estatuto del INTA,fichas/P3824-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,23,La supervisión de la Agencia Estatal de Seguridad Aérea cita la Ley 40/2025,fichas/P3818-error_material.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,24,Sustituciones expresas en los estatutos modificados por el decreto de adaptación,fichas/P3838-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,30,"La ley de cooperativas identifica el régimen de los títulos y anotaciones mediante el texto refundido bursátil de 2015, ya derogado en 2023",fichas/P3844-desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,36,El RD 1217/2024 derogó el antiguo reglamento de instalaciones nucleares y contiene una cláusula que redirige las referencias normativas,fichas/P3741-sustitucion_prevista.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,37,La norma de diagnóstico in vitro remite al artículo 28 bis del antiguo estatuto de la AEMPS para consultar al Comité de Productos Sanitarios,fichas/P3742-desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,43,La ley del sector de hidrocarburos que regula las líneas directas de gas en su artículo 78 es la Ley 34/1998,fichas/P3718-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,49,La Ley General Presupuestaria es la 47/2003,fichas/P3762-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,55,"V2-0612 · BOE-A-2025-4911, a4-6",../../fichas/V2-0612.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,55,V2-0613,../../fichas/V2-0613.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,55,V2-0614,../../fichas/V2-0614.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,61,El decreto de gestión de los controles PAC 1047/2022 es de 27 de diciembre,fichas/P3676-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,67,"Para admitir títulos de ingeniería aeronáutica la norma de 2024 cita el título VI de la Ley Orgánica de Universidades, derogada por la LOSU en 2023",fichas/P3640-desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,68,Infraestructuras para drones. Referencia indirecta a servidumbres derogadas,fichas/P0869-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,69,"La disposición final indica expresamente cómo leer las referencias al Real Decreto 1036/2017 según corresponda al reglamento europeo de ejecución, al delegado o al nuevo real decreto.",fichas/P3652-sustitucion_prevista.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,75,"Las bases definen qué sociedades integran un grupo mediante el artículo 5 del texto refundido bursátil de 2015, derogado por Ley 6/2023",fichas/P3501-desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,76,El decreto de gestión de los controles PAC 1047/2022 es de 27 de diciembre,fichas/P3704-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,82,El reglamento remite a un apartado sin el plazo que invoca,fichas/P3564-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,83,La notificación de negociación algorítmica remite al apartado equivocado,fichas/P3581-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,89,El decreto del registro de centros tecnológicos está fechado un día antes,fichas/P2568-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,90,Dietas de ayudas pesqueras referidas a grupos de personal y a instrucciones de 2008,fichas/P2575-ambiguedad_documentada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,96,Control oficial de rendimiento lechero cita el Reglamento europeo 2016/2012,fichas/P3508-error_material.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,102,Fecha incorrecta de la Ley General de Subvenciones,fichas/EST-ayudas-innovacion-agraria-fecha-lgs.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,103,Gastos de certificación con remisión al requisito suprimido,fichas/P0848-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,104,"Las bases definen qué sociedades integran un grupo mediante el artículo 5 del texto refundido bursátil de 2015, derogado por Ley 6/2023",fichas/P3501-desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,105,"Las modalidades de garantía para anticipos citan el antiguo reglamento de la Caja General de Depósitos, derogado por RD 937/2020 antes de aprobarse las bases de 2023",fichas/P3477-desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,106,El Real Decreto 1047/2022 que regula los controles PAC es de 27 de diciembre,fichas/P3491-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,112,Información tributaria de monedas virtuales. La remisión lleva a una definición nueva,fichas/P0867-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,118,Ámbito de actividades de tratamiento de residuos por ley derogada,fichas/P3450-desactualizada_confirmada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,119,Comunicación de inicio de actividades de residuos bajo ley derogada,fichas/P3448-desactualizada_confirmada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,120,Documentación de instalaciones y gestores tomada del anexo derogado,fichas/P3449-desactualizada_confirmada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,121,Vertido cero y reutilización del agua con reglamento derogado,fichas/P3452-desactualizada_confirmada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,122,Jerarquía de residuos en las condiciones del permiso con referencia anterior,fichas/P3453-desactualizada_confirmada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,123,Códigos de operaciones de tratamiento remitidos a anexos derogados,fichas/P3454-desactualizada_confirmada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,124,La inspección ambiental cita Ley 27/2007 en vez de Ley 26/2007,fichas/P3456-error_material.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,125,Sustitución del reglamento de actividades clasificadas en la legislación asturiana,fichas/P3463-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,131,"V2-0493 · BOE-A-2023-10348, a9-3",../../fichas/V2-0493.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,132,"V2-0494 · BOE-A-2023-10348, a1-34",../../fichas/V2-0494.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,133,"V2-0495 · BOE-A-2023-10348, a1-38",../../fichas/V2-0495.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,139,Derogaciones de la Ley de los Mercados de Valores. Remisión a un apartado inexistente,fichas/EX-006-mercados-valores-disposicion-final.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,145,El Código Penal está fechado dos veces el 10 en vez del 23 de noviembre,fichas/P3590-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,146,La definición de las situaciones protegidas conserva los textos anteriores del Estatuto laboral y del empleo público,fichas/P1819-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,146,P1821-remision_desactualizada,fichas/P1821-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,146,P3589-error_de_coordinacion,fichas/P3589-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,152,"V2-0497 · BOE-A-2023-4513, a6",../../fichas/V2-0497.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,153,"V2-0498 · BOE-A-2023-4513, a1-5",../../fichas/V2-0498.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,154,"V2-0499 · BOE-A-2023-4513, a1-9",../../fichas/V2-0499.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,155,"V2-0500 · BOE-A-2023-4513, a2-7",../../fichas/V2-0500.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,156,"V2-0501 · BOE-A-2023-4513, a2-11",../../fichas/V2-0501.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,157,"V2-0502 · BOE-A-2023-4513, a2-11",../../fichas/V2-0502.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,158,"V2-0503 · BOE-A-2023-4513, a3-2",../../fichas/V2-0503.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,159,"V2-0504 · BOE-A-2023-4513, a3-2",../../fichas/V2-0504.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,160,"V2-0505 · BOE-A-2023-4513, a3-2",../../fichas/V2-0505.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,161,"V2-0506 · BOE-A-2023-4513, a3-2",../../fichas/V2-0506.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,162,"V2-0507 · BOE-A-2023-4513, a3-2",../../fichas/V2-0507.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,163,"V2-0508 · BOE-A-2023-4513, a3-3",../../fichas/V2-0508.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,164,"V2-0509 · BOE-A-2023-4513, a3-4",../../fichas/V2-0509.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,165,"V2-0513 · BOE-A-2023-4513, a4-11",../../fichas/V2-0513.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,166,"V2-0514 · BOE-A-2023-4513, a4-11",../../fichas/V2-0514.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,167,"V2-0515 · BOE-A-2023-4513, a4-11",../../fichas/V2-0515.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,173,La bonificación por el contrato de transición al empleo ordinario,fichas/EST-bonificacion-contrato-insercion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,173,139_BOE-A-2023-625_a2-2_4,fichas/139_BOE-A-2023-625_a2-2_4.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,174,Ficha de cotejo 140,fichas/140_BOE-A-2023-625_dd_6.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,175,El artículo sobre el subsidio para mayores de 52 años en 2023,fichas/P3607-error_formal_historico.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,176,Ficha de cotejo 141,fichas/141_BOE-A-2023-625_df-6_3.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,182,Revisión textual independiente — posición 137,fichas/REV_137_BOE-A-2022-23047_a2-3_8.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,182,137_BOE-A-2022-23047_a2-3_8,fichas/137_BOE-A-2022-23047_a2-3_8.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,183,El Real Decreto 930/2017 de ayudas a la apicultura es de 27 de octubre,fichas/P3423-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,189,El traspaso de contratos de gas de comunidades cita el Real Decreto 1434/2022 en vez del 1434/2002,fichas/P3403-error_material.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,190,Acreditación fiscal de instalaciones de gas renovable con una cita suprimida,fichas/P0808-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,191,En las facturas de gas falta un dígito en la remisión,../fichas/EST-2022-factura-gas.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,191,P3409-error_material,fichas/P3409-error_material.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,197,Revisión textual independiente — posición 133,fichas/REV_133_BOE-A-2022-15764_a2_1.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,197,133_BOE-A-2022-15764_a2_1,fichas/133_BOE-A-2022-15764_a2_1.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,198,Incentivo al empleo del ingreso mínimo vital. Actualización citada con el apartado anterior,fichas/P0799-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,198,134_BOE-A-2022-15764_a5_1,fichas/134_BOE-A-2022-15764_a5_1.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,198,REV_134_BOE-A-2022-15764_a5_1,fichas/REV_134_BOE-A-2022-15764_a5_1.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,199,Revisión textual independiente — posición 135,fichas/REV_135_BOE-A-2022-15764_da-2_1.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,199,135_BOE-A-2022-15764_da-2_1,fichas/135_BOE-A-2022-15764_da-2_1.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,200,Revisión textual independiente — posición 136,fichas/REV_136_BOE-A-2022-15764_da-3_1.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,200,136_BOE-A-2022-15764_da-3_1,fichas/136_BOE-A-2022-15764_da-3_1.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,206,Ficha de cotejo 132,fichas/132_BOE-A-2022-12925_a1-2_4.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,207,La norma que regula las becas en su artículo 83 es la Ley Orgánica 2/2006 de Educación,fichas/P3386-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,213,La propia disposición ordena sustituir las referencias al Estatuto de los Trabajadores de 1995 por el texto refundido de 2015 en los artículos que enumera.,fichas/P3434-sustitucion_prevista.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,219,Ficha de cotejo 138,fichas/138_BOE-A-2022-3290_dt_1.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,225,"V2-0563 · BOE-A-2022-1189, a7",../../fichas/V2-0563.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,226,"V2-0564 · BOE-A-2022-1189, a9",../../fichas/V2-0564.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,227,"V2-0565 · BOE-A-2022-1189, a9",../../fichas/V2-0565.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,228,"V2-0566 · BOE-A-2022-1189, a1-9",../../fichas/V2-0566.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,229,"V2-0567 · BOE-A-2022-1189, a2-2",../../fichas/V2-0567.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,230,"V2-0568 · BOE-A-2022-1189, a2-4",../../fichas/V2-0568.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,231,"V2-0569 · BOE-A-2022-1189, da-2",../../fichas/V2-0569.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,232,"V2-0570 · BOE-A-2022-1189, da-10",../../fichas/V2-0570.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,238,"V2-0555 · BOE-A-2021-21885, au",../../fichas/V2-0555.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,244,Facultades de la Oficialía Mayor de Hacienda delimitadas por estructura derogada,fichas/P3280-desactualizada_confirmada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,245,Delegación de cinco competencias de la Fábrica Nacional de Moneda y Timbre con estatuto derogado,fichas/P3261-desactualizada_confirmada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,246,Excepción en la delegación presupuestaria remite a la estructura anterior de Hacienda,fichas/P3274-desactualizada_confirmada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,247,Informe disciplinario previo con cita a la estructura de Hacienda de 2021,fichas/P3282-desactualizada_confirmada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,253,Ficha de cotejo 127,fichas/127_BOE-A-2021-21660_a5_5.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,254,Ficha de cotejo 126,fichas/126_BOE-A-2021-21660_a2-2_11.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,260,Ficha de cotejo 125,fichas/125_BOE-A-2021-21106_a1-10_8.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,266,Ficha de cotejo 122,fichas/122_BOE-A-2021-21007_a2-3_24.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,267,Revisión textual independiente — posición 124,fichas/REV_124_BOE-A-2021-21007_dt-3_5.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,267,124_BOE-A-2021-21007_dt-3_5,fichas/124_BOE-A-2021-21007_dt-3_5.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,268,Ficha de cotejo 123,fichas/123_BOE-A-2021-21007_df-5_13.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,269,La regla de firma de los envíos de las corporaciones locales invoca la Ley 59/2003,fichas/P3228-desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,275,Admisión y régimen de los bonos garantizados con citas al texto de valores de 2015,fichas/P3164-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,276,Medidas de la CNMV para la comercialización transfronteriza de IIC,fichas/P3174-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,277,El derecho del fabricante de una base de datos se cita en la ley modificadora y no en el texto refundido,fichas/P3178-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,278,Ficha de cotejo 119,fichas/119_BOE-A-2021-17910_a8-9_2.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,279,Ficha de cotejo 120,fichas/120_BOE-A-2021-17910_a8-9_4.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,280,El Real Decreto-ley 3/2020 aparece fechado en enero,fichas/P3181-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,281,Regla transitoria de colisión entre colchones de liquidez de bonos,fichas/P3196-regimen_temporal.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,282,Revisión textual independiente — posición 121,fichas/REV_121_BOE-A-2021-17910_df-3_21.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,282,121_BOE-A-2021-17910_df-3_21,fichas/121_BOE-A-2021-17910_df-3_21.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,283,El catálogo concursal de legislación financiera especial conserva dos disposiciones derogadas,fichas/P3191-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,284,Cédulas y bonos. Sustitución normativa expresa de tres referencias,fichas/P0727-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,290,Las bases de inversión en biogás citan dos normas sustituidas sobre nitratos y residuos,fichas/P3199-desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,291,Las bases citan el año 2005 para el reglamento de subvenciones,fichas/P3202-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,297,Para la gestión de aparatos al final de su vida útil las bases aún citan la Ley 22/2011 de residuos,fichas/P3214-desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,303,Ficha de cotejo 116,fichas/116_BOE-A-2021-17456_as_3.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,304,Ficha de cotejo 118,fichas/118_BOE-A-2021-17456_as_4.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,305,Suspensión extraordinaria de desahucios: plazo de diez días trasladado,fichas/P0719-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,306,Ficha de cotejo 117,fichas/117_BOE-A-2021-17456_as_33.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,312,Ficha de cotejo 115,fichas/115_BOE-A-2021-16234_a1-7_22.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,318,Revisión textual independiente — posición 114,fichas/REV_114_BOE-A-2021-15773_da_13.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,318,114_BOE-A-2021-15773_da_13,fichas/114_BOE-A-2021-15773_da_13.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,324,Ficha de cotejo 113,fichas/113_BOE-A-2021-14977_a1-4_41.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,325,El modelo de convenio prevé expresamente que la competencia de la dirección general se lea según la norma que sustituya y derogue al decreto de estructura de 2020.,fichas/P3131-sustitucion_prevista.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,326,Modelo de solicitud agraria. Ambigüedad sobre la declaración tributaria,fichas/P0698-ambiguedad_documentada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,332,El decreto del registro de centros tecnológicos está fechado un día antes,fichas/P2568-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,333,Ficha de cotejo 111,fichas/111_BOE-A-2021-13263_a1-7_4.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,334,Fecha incorrecta de la orden de auditoría de cuentas justificativas,fichas/EX-002-auditoria-cuentas-justificativas.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,335,Ficha de cotejo 112,fichas/112_BOE-A-2021-13263_a2-2_15.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,336,La convocatoria de innovación pesquera remite al apartado equivocado para la concurrencia competitiva,fichas/P3114-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,337,La memoria económica de la convocatoria apunta a un requisito temporal en vez del listado de documentos,fichas/P3115-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,343,Memoria económica de las estancias formativas CULTIVA atribuida a la Ley General de Subvenciones,fichas/P3074-error_de_remision.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,349,Ayudas a avales. Umbrales generales y agrícolas de minimis desactualizados,fichas/P0792-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,350,Ayudas a avales pesqueros. Reenvío al ámbito anterior del régimen de minimis,fichas/P0793-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,351,Ficha de cotejo 131,fichas/131_BOE-A-2021-9174_a7_3.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,357,Publicación de concesiones en la BDNS,fichas/EST-bdns-regla-publicacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,363,Ficha de cotejo 130,fichas/130_BOE-A-2021-5397_a7_3.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,369,Firma electrónica. Referencia al Esquema Nacional de Seguridad derogado,fichas/EX-009-firma-electronica-esquema-seguridad.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,370,Identificación electrónica. El reglamento mantiene autorización previa,fichas/P0777-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,371,Firma electrónica. El reglamento mantiene autorización previa,fichas/P0778-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,372,Ficha de cotejo 129,fichas/129_BOE-A-2021-5032_a6-7_5.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,378,El texto de puertos fue aprobado por Real Decreto Legislativo 2/2011,fichas/P3308-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,379,Revisión textual independiente — posición 128,fichas/REV_128_BOE-A-2021-4908_df-4_9.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,379,128_BOE-A-2021-4908_df-4_9,fichas/128_BOE-A-2021-4908_df-4_9.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,385,Reintegros en ayudas de eficiencia energética agropecuaria,fichas/P0769-error_de_redaccion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,391,La delegación de competencias de Hacienda se define por letras de un estatuto de la Fábrica de Moneda sustituido por el RD 51/2023,fichas/P3287-desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,392,La orden de delegación de Hacienda sigue delimitando funciones por el decreto de estructura de 2020,fichas/P3288-desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,398,"V2-0571 · BOE-A-2021-1135, a7",../../fichas/V2-0571.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,399,"V2-0572 · BOE-A-2021-1135, a9",../../fichas/V2-0572.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,400,"V2-0573 · BOE-A-2021-1135, a9",../../fichas/V2-0573.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,401,"V2-0574 · BOE-A-2021-1135, a1-9",../../fichas/V2-0574.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,402,"V2-0575 · BOE-A-2021-1135, a2-2",../../fichas/V2-0575.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,403,"V2-0576 · BOE-A-2021-1135, a2-4",../../fichas/V2-0576.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,404,"V2-0577 · BOE-A-2021-1135, da-8",../../fichas/V2-0577.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,405,"V2-0578 · BOE-A-2021-1135, da-10",../../fichas/V2-0578.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,411,"V2-0615 · BOE-A-2021-430, a1-11",../../fichas/V2-0615.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,412,"V2-0616 · BOE-A-2021-430, a1-11",../../fichas/V2-0616.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,413,"La acreditación profesional de quienes adiestran perros de asistencia remite al procedimiento del RD 1224/2009, sustituido por la nueva ordenación de la formación profesional",fichas/P3301-desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,419,Reintegros en subvenciones a entidades de mujeres rurales,fichas/EST-reintegros-mujeres-rurales.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,425,Constitución de agrupaciones de propietarios en las ayudas del programa PREE,fichas/P3046-error_de_remision.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,426,Reintegros en ayudas de rehabilitación energética de edificios,fichas/P0660-error_de_redaccion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,427,Certificados de eficiencia energética bajo un reglamento sustituido durante el PREE,fichas/P3050-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,433,Ficha de cotejo 107,fichas/107_BOE-A-2020-9021_a5_2.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,434,Ficha de cotejo 108,fichas/108_BOE-A-2020-9021_a9_8.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,435,Declaración de admisibilidad de ayudas pesqueras remite a la transmisión del buque,fichas/P3025-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,436,Tallas de pesca recreativa con remisión derogada,fichas/P0656-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,437,Ayudas al almacenamiento de pesca: cita a un apartado suprimido,fichas/P0519-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,443,Regla especial de cesiones de activos y pasivos de establecimientos financieros de crédito,fichas/P2999-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,444,Establecimientos financieros. Supervivencia transitoria del precepto concursal,fichas/P0643-vigencia_transitoria.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,445,Emisiones de valores de establecimientos financieros de crédito,fichas/P3000-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,446,Modificaciones estructurales de establecimientos financieros de crédito con referencia a ley derogada,fichas/P2993-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,447,Autorización de entidades de pago híbridas con una referencia derogada desde antes de publicarse,fichas/P2997-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,448,Exención de justificar un depósito que el nuevo régimen ya había suprimido,fichas/P2998-error_de_remision.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,454,"V2-0417 · BOE-A-2020-1651, a2-5",../../fichas/V2-0417.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,455,"V2-0418 · BOE-A-2020-1651, a2-5",../../fichas/V2-0418.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,456,"V2-0419 · BOE-A-2020-1651, a2-5",../../fichas/V2-0419.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,457,"V2-0422 · BOE-A-2020-1651, a5-11",../../fichas/V2-0422.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,458,"V2-0423 · BOE-A-2020-1651, a6-3",../../fichas/V2-0423.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,459,"V2-0424 · BOE-A-2020-1651, a6-7",../../fichas/V2-0424.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,460,"V2-0427 · BOE-A-2020-1651, a6-10",../../fichas/V2-0427.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,461,"V2-0428 · BOE-A-2020-1651, a7-4",../../fichas/V2-0428.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,462,"V2-0429 · BOE-A-2020-1651, a1-17",../../fichas/V2-0429.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,463,"V2-0431 · BOE-A-2020-1651, a1-20",../../fichas/V2-0431.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,464,"V2-0432 · BOE-A-2020-1651, a1-20",../../fichas/V2-0432.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,465,"V2-0435 · BOE-A-2020-1651, a1-20",../../fichas/V2-0435.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,466,"V2-0438 · BOE-A-2020-1651, a1-40",../../fichas/V2-0438.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,467,"V2-0439 · BOE-A-2020-1651, a1-40",../../fichas/V2-0439.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,468,"V2-0440 · BOE-A-2020-1651, a1-40",../../fichas/V2-0440.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,469,"V2-0441 · BOE-A-2020-1651, a1-40",../../fichas/V2-0441.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,470,"V2-0442 · BOE-A-2020-1651, a1-40",../../fichas/V2-0442.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,471,"V2-0443 · BOE-A-2020-1651, a1-40",../../fichas/V2-0443.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,472,"V2-0444 · BOE-A-2020-1651, a1-40",../../fichas/V2-0444.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,473,"V2-0445 · BOE-A-2020-1651, a1-40",../../fichas/V2-0445.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,474,"V2-0446 · BOE-A-2020-1651, a1-40",../../fichas/V2-0446.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,475,"V2-0447 · BOE-A-2020-1651, a1-40",../../fichas/V2-0447.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,476,"V2-0448 · BOE-A-2020-1651, a1-43",../../fichas/V2-0448.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,477,"V2-0449 · BOE-A-2020-1651, a1-44",../../fichas/V2-0449.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,478,"V2-0450 · BOE-A-2020-1651, a1-44",../../fichas/V2-0450.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,479,"V2-0451 · BOE-A-2020-1651, a1-51",../../fichas/V2-0451.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,480,"V2-0453 · BOE-A-2020-1651, a1-59",../../fichas/V2-0453.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,481,"V2-0454 · BOE-A-2020-1651, a1-61",../../fichas/V2-0454.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,482,"V2-0455 · BOE-A-2020-1651, a1-64",../../fichas/V2-0455.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,483,"V2-0456 · BOE-A-2020-1651, a1-69",../../fichas/V2-0456.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,484,"V2-0457 · BOE-A-2020-1651, a1-72",../../fichas/V2-0457.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,485,"V2-0458 · BOE-A-2020-1651, a1-72",../../fichas/V2-0458.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,486,"V2-0459 · BOE-A-2020-1651, a1-74",../../fichas/V2-0459.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,487,"V2-0460 · BOE-A-2020-1651, a1-80",../../fichas/V2-0460.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,488,"V2-0461 · BOE-A-2020-1651, a1-80",../../fichas/V2-0461.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,489,"V2-0463 · BOE-A-2020-1651, a1-87",../../fichas/V2-0463.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,490,"V2-0464 · BOE-A-2020-1651, a1-88",../../fichas/V2-0464.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,491,"V2-0465 · BOE-A-2020-1651, a1-88",../../fichas/V2-0465.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,492,"V2-0466 · BOE-A-2020-1651, a1-93",../../fichas/V2-0466.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,493,"V2-0467 · BOE-A-2020-1651, a1-96",../../fichas/V2-0467.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,494,"V2-0470 · BOE-A-2020-1651, a1-98",../../fichas/V2-0470.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,495,"V2-0471 · BOE-A-2020-1651, a1-100",../../fichas/V2-0471.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,496,"V2-0472 · BOE-A-2020-1651, a1-104",../../fichas/V2-0472.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,497,"V2-0473 · BOE-A-2020-1651, a1-106",../../fichas/V2-0473.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,498,"V2-0474 · BOE-A-2020-1651, a1-106",../../fichas/V2-0474.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,499,"V2-0475 · BOE-A-2020-1651, a1-106",../../fichas/V2-0475.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,500,"V2-0476 · BOE-A-2020-1651, a1-106",../../fichas/V2-0476.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,501,"V2-0477 · BOE-A-2020-1651, a1-106",../../fichas/V2-0477.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,502,"V2-0478 · BOE-A-2020-1651, a1-111",../../fichas/V2-0478.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,503,"V2-0479 · BOE-A-2020-1651, a2-12",../../fichas/V2-0479.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,504,"V2-0482 · BOE-A-2020-1651, a2-24",../../fichas/V2-0482.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,505,"V2-0483 · BOE-A-2020-1651, a2-25",../../fichas/V2-0483.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,506,"V2-0484 · BOE-A-2020-1651, a2-26",../../fichas/V2-0484.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,507,"V2-0485 · BOE-A-2020-1651, a2-27",../../fichas/V2-0485.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,508,"V2-0486 · BOE-A-2020-1651, a2-28",../../fichas/V2-0486.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,509,"V2-0487 · BOE-A-2020-1651, a2-29",../../fichas/V2-0487.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,510,"V2-0488 · BOE-A-2020-1651, a2-30",../../fichas/V2-0488.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,511,Ficha de cotejo 106,fichas/106_BOE-A-2020-1651_da-10_1.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,512,"V2-0490 · BOE-A-2020-1651, da-15",../../fichas/V2-0490.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,518,Ficha de cotejo 109,fichas/109_BOE-A-2020-909_a1_11.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,519,Ficha de cotejo 110,fichas/110_BOE-A-2020-909_a7_14.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,520,La norma retributiva de 2020 utiliza el régimen transitorio del personal estatutario,fichas/P3032-transitoria_historica.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,520,P3033-transitoria_historica,fichas/P3033-transitoria_historica.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,526,"V2-0579 · BOE-A-2020-501, a1",../../fichas/V2-0579.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,527,"V2-0580 · BOE-A-2020-501, a1",../../fichas/V2-0580.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,533,"V2-0556 · BOE-A-2019-18748, au",../../fichas/V2-0556.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,539,Dos referencias a la antigua ley de modificaciones estructurales,fichas/P2795-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,540,Actividad transfronteriza de entidades de dinero electrónico,fichas/P0097-error_de_redaccion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,546,La Ley de Condiciones Generales conserva una remisión a la ley de consumidores derogada,fichas/P2924-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,552,Publicación de resoluciones en la web remitida al artículo de notificaciones,fichas/P2891-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,553,Devolución voluntaria de una ayuda citada como reintegro de oficio,fichas/P2893-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,559,"V2-0377 · BOE-A-2019-7841, ar-34",../../fichas/V2-0377.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,560,"V2-0379 · BOE-A-2019-7841, ar-50",../../fichas/V2-0379.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,561,"V2-0380 · BOE-A-2019-7841, ar-51",../../fichas/V2-0380.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,562,"V2-0381 · BOE-A-2019-7841, ar-52",../../fichas/V2-0381.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,563,"V2-0382 · BOE-A-2019-7841, ar-52",../../fichas/V2-0382.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,564,"V2-0383 · BOE-A-2019-7841, ar-52",../../fichas/V2-0383.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,565,"V2-0384 · BOE-A-2019-7841, ar-52",../../fichas/V2-0384.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,566,"V2-0386 · BOE-A-2019-7841, ar-54",../../fichas/V2-0386.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,567,"V2-0387 · BOE-A-2019-7841, ar-54",../../fichas/V2-0387.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,568,"V2-0388 · BOE-A-2019-7841, ar-55",../../fichas/V2-0388.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,569,"V2-0389 · BOE-A-2019-7841, ar-55",../../fichas/V2-0389.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,570,"V2-0391 · BOE-A-2019-7841, ar-58",../../fichas/V2-0391.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,571,"V2-0392 · BOE-A-2019-7841, ar-58",../../fichas/V2-0392.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,572,"V2-0393 · BOE-A-2019-7841, ar-72",../../fichas/V2-0393.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,573,"V2-0395 · BOE-A-2019-7841, ar-79",../../fichas/V2-0395.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,574,"V2-0396 · BOE-A-2019-7841, ar-79",../../fichas/V2-0396.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,575,"V2-0397 · BOE-A-2019-7841, ar-79",../../fichas/V2-0397.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,576,"V2-0399 · BOE-A-2019-7841, ar-81",../../fichas/V2-0399.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,577,"V2-0400 · BOE-A-2019-7841, ar-84",../../fichas/V2-0400.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,578,"V2-0401 · BOE-A-2019-7841, ar-87",../../fichas/V2-0401.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,578,P0611-error_de_coordinacion,fichas/P0611-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,579,"V2-0402 · BOE-A-2019-7841, ar-87",../../fichas/V2-0402.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,580,"V2-0403 · BOE-A-2019-7841, ar-88",../../fichas/V2-0403.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,581,"V2-0404 · BOE-A-2019-7841, ar-90",../../fichas/V2-0404.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,582,"V2-0405 · BOE-A-2019-7841, ar-93",../../fichas/V2-0405.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,583,"V2-0406 · BOE-A-2019-7841, ar-94",../../fichas/V2-0406.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,584,"V2-0410 · BOE-A-2019-7841, ar-145",../../fichas/V2-0410.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,585,"V2-0411 · BOE-A-2019-7841, ar-149",../../fichas/V2-0411.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,586,"V2-0412 · BOE-A-2019-7841, ar-149",../../fichas/V2-0412.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,587,"V2-0413 · BOE-A-2019-7841, ar-150",../../fichas/V2-0413.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,588,"V2-0414 · BOE-A-2019-7841, ar-150",../../fichas/V2-0414.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,589,"V2-0415 · BOE-A-2019-7841, ar-151",../../fichas/V2-0415.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,590,"V2-0416 · BOE-A-2019-7841, ar-151",../../fichas/V2-0416.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,591,Integración de los registros sanitarios sectoriales en el Registro de Asturias,fichas/P2918-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,597,Creación y supresión de puestos de justicia en el exterior con referencia a ley derogada,fichas/P2869-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,598,Funciones de los magistrados de enlace como puntos de contacto judicial,fichas/P2871-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,599,Provisión y permanencia de los Consejeros Jurídicos en embajadas,fichas/P2877-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,605,M050 · Denominación de la Ley de transparencia,../muestra/fichas/M050.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,606,Esquema Nacional de Seguridad aplicable a la Base de Datos Nacional de Subvenciones,fichas/P2864-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,612,Reintegros en subvenciones a entidades de mujeres rurales,fichas/EST-reintegros-mujeres-rurales.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,613,Ayudas a entidades de mujeres rurales con el año incorrecto de la Ley General de Subvenciones,fichas/P2850-errata_formal.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,614,Ayudas a entidades de mujeres rurales. Errata en la dirección del portal de subvenciones,fichas/P0598-error_tipografico.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,620,Remisión de los mapas asturianos de fosas al mapa estatal,fichas/P2880-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,621,Informe anual del Consejo asturiano sobre la ley estatal de memoria,fichas/P2881-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,627,A01 · Destino de los productos inmovilizados en la Ley asturiana de calidad alimentaria,../muestra/seguimiento/A01_productos_inmovilizados.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,633,Colchones de capital: cita al texto refundido derogado,fichas/P2839-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,634,Límites de concentración sectorial citados con el número anterior,fichas/P0589-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,634,P0591-error_de_coordinacion,fichas/P0591-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,635,Factores de los límites sobre préstamos: número de artículo anterior,fichas/P0590-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,635,P0592-error_de_coordinacion,fichas/P0592-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,636,Desarrollo de colchones de capital por la CNMV. Cita al texto refundido derogado,fichas/EX-007-colchones-facultad-cnmv.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,642,"V2-0348 · BOE-A-2018-16673, a2",../../fichas/V2-0348.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,643,"V2-0350 · BOE-A-2018-16673, a2",../../fichas/V2-0350.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,644,"V2-0356 · BOE-A-2018-16673, a4-6",../../fichas/V2-0356.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,645,R0630 · Ley 2/2014,../../fichas/R0630.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,646,"V2-0363 · BOE-A-2018-16673, da-14",../../fichas/V2-0363.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,647,"V2-0373 · BOE-A-2018-16673, da-17",../../fichas/V2-0373.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,653,"V2-0345 · BOE-A-2018-14293, ar-30",../../fichas/V2-0345.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,654,"V2-0347 · BOE-A-2018-14293, ar-40",../../fichas/V2-0347.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,655,Régimen de incompatibilidades de Sindicatura de Cuentas y Consejo Consultivo de Asturias,fichas/P2726-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,661,Órganos de coordinación digital de la Administración del Estado citados por una norma derogada,fichas/P2721-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,662,Fecha de la Ley 40/2015 en el reglamento de accesibilidad digital,fichas/P2719-errata_formal.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,663,Comité de Administración judicial electrónica con una referencia derogada,fichas/P2720-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,669,Ficha de cotejo 088,fichas/088_BOE-A-2018-12131_dd_2.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,675,Rendición de contratos estatales y autonómicos en sectores especiales,fichas/P2696-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,676,"V2-0557 · BOE-A-2018-10655, vi-2",../../fichas/V2-0557.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,682,"V2-0617 · BOE-A-2018-11929, ar-2",../../fichas/V2-0617.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,688,"V2-0375 · BOE-A-2018-9585, ii",../../fichas/V2-0375.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,689,"V2-0376 · BOE-A-2018-9585, iv",../../fichas/V2-0376.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,695,Registro de habilitación nacional. Creación de un fichero con una ley derogada,fichas/EX-001-registro-habilitacion-datos.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,701,"V2-0256 · BOE-A-2017-12902, a3",../../fichas/V2-0256.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,702,"V2-0257 · BOE-A-2017-12902, a3",../../fichas/V2-0257.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,703,"V2-0261 · BOE-A-2017-12902, a2-11",../../fichas/V2-0261.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,704,"V2-0262 · BOE-A-2017-12902, a3-11",../../fichas/V2-0262.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,705,"V2-0263 · BOE-A-2017-12902, a4-4",../../fichas/V2-0263.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,706,"V2-0264 · BOE-A-2017-12902, a4-6",../../fichas/V2-0264.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,707,"V2-0265 · BOE-A-2017-12902, a4-8",../../fichas/V2-0265.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,708,"V2-0266 · BOE-A-2017-12902, a5-11",../../fichas/V2-0266.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,709,"V2-0267 · BOE-A-2017-12902, a6-2",../../fichas/V2-0267.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,710,"V2-0271 · BOE-A-2017-12902, a7-3",../../fichas/V2-0271.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,711,"V2-0272 · BOE-A-2017-12902, a7-3",../../fichas/V2-0272.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,712,"V2-0275 · BOE-A-2017-12902, a7-3",../../fichas/V2-0275.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,713,"V2-0278 · BOE-A-2017-12902, a7-3",../../fichas/V2-0278.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,714,Ficha de cotejo 083,fichas/083_BOE-A-2017-12902_a8-9_12.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,715,"V2-0279 · BOE-A-2017-12902, a1-15",../../fichas/V2-0279.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,716,"V2-0280 · BOE-A-2017-12902, a1-15",../../fichas/V2-0280.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,717,"V2-0281 · BOE-A-2017-12902, a1-25",../../fichas/V2-0281.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,718,"V2-0282 · BOE-A-2017-12902, a1-28",../../fichas/V2-0282.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,719,"V2-0283 · BOE-A-2017-12902, a1-38",../../fichas/V2-0283.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,720,"V2-0284 · BOE-A-2017-12902, a1-38",../../fichas/V2-0284.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,721,Publicidad y confidencialidad de contratos,fichas/EX-002-contratos-confidencialidad.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,721,V2-0286,../../fichas/V2-0286.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,722,"V2-0289 · BOE-A-2017-12902, a1-71",../../fichas/V2-0289.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,723,"V2-0290 · BOE-A-2017-12902, a1-110",../../fichas/V2-0290.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,724,"V2-0291 · BOE-A-2017-12902, a2-14",../../fichas/V2-0291.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,725,"V2-0292 · BOE-A-2017-12902, a2-14",../../fichas/V2-0292.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,726,"V2-0293 · BOE-A-2017-12902, a2-22",../../fichas/V2-0293.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,727,"V2-0294 · BOE-A-2017-12902, a2-28",../../fichas/V2-0294.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,728,"V2-0295 · BOE-A-2017-12902, a2-28",../../fichas/V2-0295.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,729,"V2-0298 · BOE-A-2017-12902, a2-29",../../fichas/V2-0298.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,730,"V2-0299 · BOE-A-2017-12902, a2-29",../../fichas/V2-0299.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,731,Ficha de cotejo 081,fichas/081_BOE-A-2017-12902_a2-54_2.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,732,"V2-0300 · BOE-A-2017-12902, a2-83",../../fichas/V2-0300.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,733,Subasta desierta de una concesión de obras · Artículo 275.3 de la Ley 9/2017,../contraste/SUBASTA.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,733,082_BOE-A-2017-12902_a2-87_4,fichas/082_BOE-A-2017-12902_a2-87_4.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,733,V2-0302,../../fichas/V2-0302.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,734,"V2-0304 · BOE-A-2017-12902, a2-92",../../fichas/V2-0304.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,735,"V2-0305 · BOE-A-2017-12902, a2-107",../../fichas/V2-0305.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,736,"V2-0306 · BOE-A-2017-12902, a3-14",../../fichas/V2-0306.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,737,"V2-0311 · BOE-A-2017-12902, a3-44",../../fichas/V2-0311.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,738,"V2-0312 · BOE-A-2017-12902, a3-45",../../fichas/V2-0312.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,739,Ficha de cotejo 085,fichas/085_BOE-A-2017-12902_da_21.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,740,"V2-0313 · BOE-A-2017-12902, da-2",../../fichas/V2-0313.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,741,"V2-0314 · BOE-A-2017-12902, da-2",../../fichas/V2-0314.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,742,"V2-0318 · BOE-A-2017-12902, da-3",../../fichas/V2-0318.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,743,"V2-0319 · BOE-A-2017-12902, da-3",../../fichas/V2-0319.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,744,"V2-0320 · BOE-A-2017-12902, da-3",../../fichas/V2-0320.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,745,"V2-0321 · BOE-A-2017-12902, da-4",../../fichas/V2-0321.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,746,"V2-0323 · BOE-A-2017-12902, da-6",../../fichas/V2-0323.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,747,"V2-0325 · BOE-A-2017-12902, da-18",../../fichas/V2-0325.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,748,Ficha de cotejo 084,fichas/084_BOE-A-2017-12902_da-24_3.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,749,Datos tratados por contratistas públicos,fichas/EX-003-contratos-encargados.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,749,V2-0327,../../fichas/V2-0327.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,749,V2-0328,../../fichas/V2-0328.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,749,V2-0329,../../fichas/V2-0329.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,750,"V2-0330 · BOE-A-2017-12902, da-27",../../fichas/V2-0330.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,751,"V2-0332 · BOE-A-2017-12902, da-40",../../fichas/V2-0332.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,752,"V2-0336 · BOE-A-2017-12902, da-50",../../fichas/V2-0336.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,753,"V2-0337 · BOE-A-2017-12902, da-50",../../fichas/V2-0337.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,754,HUNOSA y sus filiales · Disposición adicional 55.4 de la Ley 9/2017,../contraste/HUNOSA.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,754,R0575,../../fichas/R0575.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,755,"V2-0340 · BOE-A-2017-12902, da-56",../../fichas/V2-0340.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,756,"V2-0342 · BOE-A-2017-12902, da-58",../../fichas/V2-0342.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,757,"V2-0343 · BOE-A-2017-12902, da-60",../../fichas/V2-0343.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,763,El decreto del registro de centros tecnológicos está fechado un día antes,fichas/P2568-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,764,Ayudas al almacenamiento de pesca: cita a un apartado suprimido,fichas/P0519-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,765,Dietas de ayudas pesqueras referidas a grupos de personal y a instrucciones de 2008,fichas/P2575-ambiguedad_documentada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,771,Ficha de cotejo 080,fichas/080_BOE-A-2017-10833_a7_16.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,777,Fecha equivocada de la Ley General de Subvenciones,fichas/P2647-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,778,Identificación electrónica en un programa FEDER cerrado,fichas/P2644-regimen_temporal.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,779,Certificados posteriores a obras FEDER y cambio del procedimiento,fichas/P2658-ambiguedad_documentada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,785,"V2-0581 · BOE-A-2017-5192, a5",../../fichas/V2-0581.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,791,"V2-0582 · BOE-A-2016-12605, au",../../fichas/V2-0582.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,792,"V2-0583 · BOE-A-2016-12605, au",../../fichas/V2-0583.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,798,Ficha de cotejo 079,fichas/079_BOE-A-2016-12115_pr-3_1.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,804,Comercialización eléctrica. Cambio del artículo remitido desde 2027,fichas/P0432-error_coordinacion_prospectivo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,810,Ficha de cotejo 078,fichas/078_BOE-A-2016-10461_ai-3_17.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,816,Presentación de solicitudes de ayuda al voluntariado en parques,fichas/P2548-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,817,Reuniones electrónicas de las comisiones de evaluación de ayudas para voluntariado en parques,fichas/P2538-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,823,Entrada en vigor escalonada de la Ley de Régimen Jurídico para el Consejo de Drogodependencias,fichas/P2531-regimen_temporal.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,829,Redistribución de posibilidades de pesca con artículos derogados,fichas/P0473-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,835,La cláusula de mediación del Código fecha la Ley 12/2013 el 3 en vez del 2 de agosto,fichas/P2423-error_material.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,836,Dos defectos de redacción en el apartado de difusión del Código alimentario,fichas/P2431-error_material.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,842,Ficha de cotejo 074,fichas/074_BOE-A-2015-12051_a1-3_8.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,848,Desestimación por silencio de las ayudas a la integración agroalimentaria,fichas/P2414-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,854,"V2-0243 · BOE-A-2015-11719, a33",../../fichas/V2-0243.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,855,"V2-0244 · BOE-A-2015-11719, a36",../../fichas/V2-0244.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,856,"V2-0245 · BOE-A-2015-11719, a39",../../fichas/V2-0245.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,857,"V2-0246 · BOE-A-2015-11719, a43",../../fichas/V2-0246.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,858,"V2-0248 · BOE-A-2015-11719, a49",../../fichas/V2-0248.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,859,"V2-0250 · BOE-A-2015-11719, a79",../../fichas/V2-0250.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,860,"V2-0251 · BOE-A-2015-11719, a82",../../fichas/V2-0251.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,861,"V2-0253 · BOE-A-2015-11719, a89",../../fichas/V2-0253.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,862,R0434 · Ley 7/1985,../../fichas/R0434.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,863,Ficha de cotejo 073,fichas/073_BOE-A-2015-11719_ddunica_5.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,869,La colaboración obligatoria de empresas remite a una letra desaparecida,fichas/EX-LGSS-102-colaboracion-empresas.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,875,"V2-0200 · BOE-A-2015-11430, a6",../../fichas/V2-0200.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,876,"V2-0202 · BOE-A-2015-11430, a11",../../fichas/V2-0202.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,877,R0375 · Ley 10/2021,../../fichas/R0375.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,878,"V2-0206 · BOE-A-2015-11430, a19",../../fichas/V2-0206.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,879,"V2-0207 · BOE-A-2015-11430, a32",../../fichas/V2-0207.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,880,"V2-0209 · BOE-A-2015-11430, a33",../../fichas/V2-0209.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,881,"V2-0210 · BOE-A-2015-11430, a33",../../fichas/V2-0210.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,882,"V2-0211 · BOE-A-2015-11430, a34",../../fichas/V2-0211.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,883,"V2-0212 · BOE-A-2015-11430, a36",../../fichas/V2-0212.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,884,"V2-0215 · BOE-A-2015-11430, a37",../../fichas/V2-0215.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,885,"V2-0218 · BOE-A-2015-11430, a48",../../fichas/V2-0218.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,886,"V2-0219 · BOE-A-2015-11430, a57",../../fichas/V2-0219.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,887,"V2-0221 · BOE-A-2015-11430, a64",../../fichas/V2-0221.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,888,"V2-0222 · BOE-A-2015-11430, a65",../../fichas/V2-0222.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,889,"V2-0228 · BOE-A-2015-11430, a87",../../fichas/V2-0228.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,890,"V2-0229 · BOE-A-2015-11430, a90",../../fichas/V2-0229.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,891,"V2-0230 · BOE-A-2015-11430, a90",../../fichas/V2-0230.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,892,R0407 · Ley 11/1994,../../fichas/R0407.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,893,"V2-0234 · BOE-A-2015-11430, dadecimoquinta",../../fichas/V2-0234.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,894,"V2-0235 · BOE-A-2015-11430, dadecimoctava",../../fichas/V2-0235.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,895,"V2-0236 · BOE-A-2015-11430, davigesima",../../fichas/V2-0236.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,896,"V2-0237 · BOE-A-2015-11430, da-3",../../fichas/V2-0237.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,897,"V2-0238 · BOE-A-2015-11430, da-4",../../fichas/V2-0238.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,903,Campo de aplicación del régimen del mar tras el texto refundido de la Seguridad Social,fichas/P2363-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,904,Procedimiento para los coeficientes reductores de jubilación en el sector marítimo-pesquero,fichas/P2364-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,910,Sustitución expresa de las referencias a la Ley 30/1992,fichas/SUST-001-ley-30-1992.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,916,"V2-0133 · BOE-A-2015-10566, a25",../../fichas/V2-0133.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,917,"V2-0134 · BOE-A-2015-10566, a27",../../fichas/V2-0134.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,918,Daños a terceros en ejecución de contratos con referencia derogada,fichas/P2337-desactualizada_confirmada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,919,"V2-0136 · BOE-A-2015-10566, a34",../../fichas/V2-0136.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,920,"V2-0137 · BOE-A-2015-10566, a48",../../fichas/V2-0137.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,921,"V2-0138 · BOE-A-2015-10566, a55",../../fichas/V2-0138.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,922,"V2-0140 · BOE-A-2015-10566, a55",../../fichas/V2-0140.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,923,"V2-0141 · BOE-A-2015-10566, a55",../../fichas/V2-0141.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,924,"V2-0142 · BOE-A-2015-10566, a61",../../fichas/V2-0142.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,925,"V2-0143 · BOE-A-2015-10566, a61",../../fichas/V2-0143.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,926,Autorización previa para contratar por organismos adscritos a una secretaría de Estado,fichas/P2338-desactualizada_confirmada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,927,"V2-0144 · BOE-A-2015-10566, a63",../../fichas/V2-0144.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,928,"V2-0145 · BOE-A-2015-10566, a64",../../fichas/V2-0145.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,929,"V2-0146 · BOE-A-2015-10566, a65",../../fichas/V2-0146.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,930,"V2-0147 · BOE-A-2015-10566, a65",../../fichas/V2-0147.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,931,"V2-0148 · BOE-A-2015-10566, a66",../../fichas/V2-0148.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,932,"V2-0149 · BOE-A-2015-10566, a67",../../fichas/V2-0149.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,933,"V2-0150 · BOE-A-2015-10566, a72",../../fichas/V2-0150.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,934,"V2-0151 · BOE-A-2015-10566, a73",../../fichas/V2-0151.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,935,R0310 · Ley 2/2014,../../fichas/R0310.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,936,"V2-0153 · BOE-A-2015-10566, a84",../../fichas/V2-0153.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,937,"V2-0154 · BOE-A-2015-10566, a85",../../fichas/V2-0154.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,938,"V2-0156 · BOE-A-2015-10566, a95",../../fichas/V2-0156.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,939,"V2-0157 · BOE-A-2015-10566, a99",../../fichas/V2-0157.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,940,Régimen de los organismos autónomos conserva la antigua ley de contratos,fichas/P2342-desactualizada_confirmada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,941,"V2-0158 · BOE-A-2015-10566, a100",../../fichas/V2-0158.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,942,"V2-0159 · BOE-A-2015-10566, a101",../../fichas/V2-0159.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,943,"V2-0160 · BOE-A-2015-10566, a102",../../fichas/V2-0160.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,944,"V2-0161 · BOE-A-2015-10566, a104",../../fichas/V2-0161.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,945,Régimen de contratación de las entidades públicas empresariales con referencia de 2011,fichas/P2331-desactualizada_confirmada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,946,"V2-0162 · BOE-A-2015-10566, a106",../../fichas/V2-0162.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,947,"V2-0163 · BOE-A-2015-10566, a107",../../fichas/V2-0163.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,948,"V2-0164 · BOE-A-2015-10566, a108",../../fichas/V2-0164.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,949,"V2-0167 · BOE-A-2015-10566, a110",../../fichas/V2-0167.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,950,"V2-0168 · BOE-A-2015-10566, a110",../../fichas/V2-0168.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,951,"V2-0169 · BOE-A-2015-10566, a110",../../fichas/V2-0169.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,952,Régimen supletorio de contratación de autoridades independientes con norma anterior,fichas/P2333-desactualizada_confirmada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,953,"V2-0170 · BOE-A-2015-10566, a111",../../fichas/V2-0170.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,954,"V2-0171 · BOE-A-2015-10566, a112",../../fichas/V2-0171.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,955,"V2-0172 · BOE-A-2015-10566, a113",../../fichas/V2-0172.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,956,"V2-0173 · BOE-A-2015-10566, a114",../../fichas/V2-0173.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,957,"V2-0174 · BOE-A-2015-10566, a116",../../fichas/V2-0174.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,958,"V2-0175 · BOE-A-2015-10566, a116",../../fichas/V2-0175.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,959,"V2-0176 · BOE-A-2015-10566, a116",../../fichas/V2-0176.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,960,"V2-0179 · BOE-A-2015-10566, a119",../../fichas/V2-0179.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,961,"V2-0180 · BOE-A-2015-10566, a119",../../fichas/V2-0180.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,962,"V2-0181 · BOE-A-2015-10566, a122",../../fichas/V2-0181.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,963,"V2-0182 · BOE-A-2015-10566, a124",../../fichas/V2-0182.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,964,"V2-0183 · BOE-A-2015-10566, a125",../../fichas/V2-0183.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,965,"V2-0184 · BOE-A-2015-10566, a125",../../fichas/V2-0184.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,966,"V2-0186 · BOE-A-2015-10566, a132",../../fichas/V2-0186.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,967,"V2-0187 · BOE-A-2015-10566, a139",../../fichas/V2-0187.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,968,"V2-0188 · BOE-A-2015-10566, a148",../../fichas/V2-0188.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,969,"V2-0189 · BOE-A-2015-10566, a151",../../fichas/V2-0189.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,970,"V2-0190 · BOE-A-2015-10566, a151",../../fichas/V2-0190.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,971,"V2-0191 · BOE-A-2015-10566, a153",../../fichas/V2-0191.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,972,"V2-0192 · BOE-A-2015-10566, a154",../../fichas/V2-0192.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,973,"V2-0194 · BOE-A-2015-10566, a157",../../fichas/V2-0194.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,974,"V2-0195 · BOE-A-2015-10566, daquinta",../../fichas/V2-0195.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,975,"V2-0196 · BOE-A-2015-10566, daduodecima",../../fichas/V2-0196.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,976,"V2-0197 · BOE-A-2015-10566, dadecimotercera",../../fichas/V2-0197.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,977,Ficha de cotejo 072,fichas/072_BOE-A-2015-10566_dfnovena_9.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,978,Ficha de cotejo 071,fichas/071_BOE-A-2015-10566_dfdecima_29.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,984,"V2-0584 · BOE-A-2015-9801, a1",../../fichas/V2-0584.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,985,"V2-0585 · BOE-A-2015-9801, a6",../../fichas/V2-0585.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,986,Permisos de empleados públicos: segunda disposición interpretativa de un límite suprimido,fichas/P0492-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,992,Desconcentración de competencias para compras informáticas con artículo derogado,fichas/P2504-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,998,Ficha de cotejo 077,fichas/077_BOE-A-2015-8343_a60_6.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,999,Confidencialidad en la tramitación de recetas,fichas/P2463-remision_parcialmente_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1000,El pago electrónico de las tasas de medicamentos tiene una regla de sustitución prevista,fichas/P2461-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1001,La comunicación de grupos empresariales a Sanidad mantiene la ley bursátil de 1988,fichas/P2469-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1002,Agrupaciones de productos sanitarios y anexos derogados en 2026,fichas/P2468-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1003,Excepciones al silencio administrativo en procedimientos de medicamentos,fichas/P2466-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1004,La exclusión de una excepción al silencio mantiene dos reglamentos de productos sanitarios de 2009,fichas/P2467-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1010,Ficha de cotejo 076,fichas/076_BOE-A-2015-7731_aunico_21.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1016,Definición de Administraciones Públicas en las ayudas para redes de banda ancha,fichas/P2451-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1017,Competencia para resolver conflictos de acceso mayorista a redes de banda ancha subvencionadas,fichas/P2452-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1023,"V2-0618 · BOE-A-2015-4282, a2",../../fichas/V2-0618.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1029,Lugares de presentación de las solicitudes para repoblar explotaciones tras un vaciado sanitario,fichas/P2443-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1030,Ficha de cotejo 075,fichas/075_BOE-A-2015-2050_a1-5_2.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1031,Intercambio electrónico de datos en las ayudas por vaciado sanitario,fichas/P2444-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1037,La tarjeta de estacionamiento mantiene el baremo de movilidad reducida derogado,fichas/P2234-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1043,"V2-0619 · BOE-A-2015-945, a1-15",../../fichas/V2-0619.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1044,La bonificación asturiana en Sucesiones cita el baremo del texto de la Seguridad Social de 1994,fichas/P2492-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1045,Beneficio fiscal asturiano de acogimiento familiar con referencia a la ley de menores derogada,fichas/P2493-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1046,Tipo autonómico de hidrocarburos integrado en el tipo estatal,fichas/P0489-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1047,La Ley asturiana 6/2003 cambió de título,fichas/P2497-derogacion_historica.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1053,El recurso de alzada se remite a la Ley 30/1982,fichas/P2220-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1054,Títulos habilitantes para mandar buques de recreo comerciales,fichas/P2221-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1055,Fecha equivocada del reglamento de inspección de buques,fichas/P2214-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1056,Equipos de navegación y telecomunicación con fecha errónea y referencias derogadas,fichas/P2218-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1057,Emisiones de motores y normas técnicas de embarcaciones de recreo,fichas/P2222-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1063,La ley del INVIED sigue citando los estatutos anteriores y la norma de organización derogada,fichas/P2281-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1064,La ley de patrimonio aparece fechada como si fuera de 26 de noviembre,fichas/P2282-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1065,Fecha errónea y ley derogada en el régimen de la Obra Pía,fichas/P2296-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1066,Contratación de la Obra Pía remitida al texto refundido de 2011,fichas/P2295-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1067,La ley de creación de ANECA mantiene referencias a la organización de 1997 y a la antigua ley universitaria,fichas/P2299-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1068,El Observatorio de Salud conserva la cita a la ley estatal de organización de 1997,fichas/P2280-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1069,El Consejo de Drogodependencias conserva la cita a la ley de organización administrativa de 1997,fichas/P2283-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1070,Tarifas de la FNMT remitidas al estatuto derogado de 1999,fichas/P2309-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1071,Límite histórico a permisos por asuntos particulares,fichas/P0452-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1072,Compras energéticamente eficientes con remisiones a la ley contractual derogada,fichas/P2305-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1073,Certificados de eficiencia energética en la adquisición de edificios públicos,fichas/P2304-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1079,Referencias al procedimiento y al régimen jurídico común,fichas/P2263-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1080,Obligaciones en la ampliación de ayudas a comarcas mineras,fichas/P0442-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1086,"V2-0620 · BOE-A-2015-944, datercera",../../fichas/V2-0620.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1092,RTPA conserva para su dirección el reenvío a la antigua ley de incompatibilidades,fichas/P2229-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1098,Bingo de clubes deportivos básicos en Asturias y ley deportiva derogada,fichas/P2269-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1099,Incompatibilidades de los altos cargos en la Ley asturiana de Juego,fichas/P2268-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1105,"V2-0621 · BOE-A-2014-9264, dasegunda",../../fichas/V2-0621.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1106,"V2-0622 · BOE-A-2014-9264, dasegunda",../../fichas/V2-0622.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1112,Suspensión de electricidad por impago y contrato con comercializadora de referencia,fichas/P0435-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1113,La lectura y facturación del PVPC remiten a un reglamento derogado en 2026,fichas/P2248-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1114,M011 · Peaje de acceso en el suministro transitorio de último recurso,../muestra/fichas/M011.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1115,Ficha de cotejo 070,fichas/070_BOE-A-2014-3376_a1-11_21.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1116,Comercialización eléctrica. Cambio del artículo remitido desde 2027,fichas/P0432-error_coordinacion_prospectivo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1117,Facturación de energía reactiva de pequeños suministros,fichas/P0441-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1123,Referencias al procedimiento y al régimen jurídico común,fichas/P2256-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1129,Autorización de formación para empresas con centros en varias comunidades,fichas/P0430-desajuste_historico.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1135,Prioridad 1 · posición 63,fichas/P063-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1136,Prioridad 1 · posición 64,fichas/P064-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1137,Prioridad 1 · posición 61,fichas/P061-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1138,Prioridad 1 · posición 62,fichas/P062-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1139,Prioridad 1 · posición 65,fichas/P065-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1140,Ficha de cotejo 066,fichas/066_BOE-A-2013-13811_dfprimera_1.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1146,Referencias al procedimiento y al régimen jurídico común,fichas/P2168-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1152,Prioridad 1 · posición 59,fichas/P059-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1153,Prioridad 1 · posición 60,fichas/P060-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1159,Referencias al procedimiento y al régimen jurídico común,fichas/P2132-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1160,"V2-0095 · BOE-A-2013-12887, a7",../../fichas/V2-0095.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1161,"V2-0097 · BOE-A-2013-12887, a11",../../fichas/V2-0097.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1162,"V2-0099 · BOE-A-2013-12887, a15",../../fichas/V2-0099.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1163,"V2-0101 · BOE-A-2013-12887, a28",../../fichas/V2-0101.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1164,"V2-0102 · BOE-A-2013-12887, a28",../../fichas/V2-0102.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1165,"V2-0103 · BOE-A-2013-12887, a28",../../fichas/V2-0103.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1166,"V2-0104 · BOE-A-2013-12887, a28",../../fichas/V2-0104.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1167,"V2-0107 · BOE-A-2013-12887, a28",../../fichas/V2-0107.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1168,"V2-0108 · BOE-A-2013-12887, a28",../../fichas/V2-0108.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1169,"V2-0109 · BOE-A-2013-12887, a28",../../fichas/V2-0109.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1170,"V2-0110 · BOE-A-2013-12887, a28",../../fichas/V2-0110.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1171,"V2-0111 · BOE-A-2013-12887, a28",../../fichas/V2-0111.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1172,"V2-0112 · BOE-A-2013-12887, a28",../../fichas/V2-0112.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1173,"V2-0113 · BOE-A-2013-12887, a28",../../fichas/V2-0113.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1174,"V2-0114 · BOE-A-2013-12887, a28",../../fichas/V2-0114.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1175,"V2-0115 · BOE-A-2013-12887, a28",../../fichas/V2-0115.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1176,"V2-0116 · BOE-A-2013-12887, a30",../../fichas/V2-0116.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1177,"V2-0117 · BOE-A-2013-12887, a30",../../fichas/V2-0117.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1178,"V2-0118 · BOE-A-2013-12887, a33",../../fichas/V2-0118.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1179,"V2-0120 · BOE-A-2013-12887, a39",../../fichas/V2-0120.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1180,"V2-0122 · BOE-A-2013-12887, a39",../../fichas/V2-0122.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1181,"V2-0123 · BOE-A-2013-12887, a39",../../fichas/V2-0123.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1182,Prioridad 1 · posición 58,fichas/P058-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1182,V2-0124,../../fichas/V2-0124.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1188,Lectura de las referencias tras la refundición de las leyes de discapacidad,fichas/P2121-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1194,El título citado del decreto de construcción naval incorpora una palabra errónea,fichas/P2206-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1200,Ficha de cotejo 067,fichas/067_BOE-A-2013-6732_a39_38.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1201,Ficha de cotejo 068,fichas/068_BOE-A-2013-6732_a62_1.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1207,"V2-0586 · BOE-A-2013-5873, a1",../../fichas/V2-0586.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1213,Ficha de cotejo 069,fichas/069_BOE-A-2013-755_a3_2.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1219,M028 · Días por cuidado de hijos o menores,../muestra/fichas/M028.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1225,Transmisión de activos de SAREB a fondos de activos bancarios,fichas/P0386-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1226,La calificación de los títulos de SAREB conserva un reenvío a la antigua ley hipotecaria,fichas/P2084-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1232,Prioridad 2 · posición absoluta 379,fichas/P379-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1233,Indemnización por espera durante la descarga,fichas/P0382-desajuste_reglamentario.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1233,P380-cotejo,fichas/P380-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1234,Descarga de mercancías,fichas/P0381-desajuste_reglamentario.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1235,Formalización del contrato de transporte continuado,fichas/P0383-desajuste_reglamentario.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1236,Descarga de combustible doméstico: reglamento derogado,fichas/P2054-desactualizada_confirmada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1242,La fecha de la Ley de Dinero Electrónico se da como 26 de junio,fichas/P2103-error_material.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1243,Dos referencias a la antigua ley de modificaciones estructurales,fichas/P2795-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1244,Prioridad 1 · posición 54,fichas/P054-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1245,Identificación del reglamento europeo para agentes de dinero electrónico,fichas/EST-dinero-electronico-reglamento-2017-2055.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1246,Prioridad 1 · posición 55,fichas/P055-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1247,Prioridad 1 · posición 56,fichas/P056-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1248,Prioridad 1 · posición 57,fichas/P057-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1249,Erratas en el artículo sobre separación de actividades de una entidad híbrida,fichas/P2104-error_material.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1250,Secreto profesional en el Banco de España,fichas/P0397-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1256,Presidencia de la Comisión para la Ordenación Alimentaria con denominación y reglamento anteriores,fichas/P2044-desactualizada_confirmada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1262,"V2-0524 · BOE-A-2011-17887, a41",../../fichas/V2-0524.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1263,"V2-0525 · BOE-A-2011-17887, a60",../../fichas/V2-0525.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1264,"V2-0526 · BOE-A-2011-17887, a89",../../fichas/V2-0526.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1265,"V2-0527 · BOE-A-2011-17887, a259",../../fichas/V2-0527.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1266,"V2-0523 · BOE-A-2011-17887, daunica",../../fichas/V2-0523.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1272,Prioridad 2 · posición absoluta 357,fichas/P357-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1273,Prioridad 1 · posición 50,fichas/P050-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1274,Lectura de las referencias tras la refundición de las leyes de discapacidad,fichas/P1994-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1275,Prioridad 1 · posición 51,fichas/P051-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1276,Referencias al procedimiento y al régimen jurídico común,fichas/P1995-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1277,Prioridad 2 · posición absoluta 360,fichas/P360-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1278,Prioridad 2 · posición absoluta 361,fichas/P361-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1278,P362-cotejo,fichas/P362-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1278,P363-cotejo,fichas/P363-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1279,Acceso a documentos con datos personales remitido a un apartado eliminado en 2013,fichas/P1993-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1280,Prioridad 2 · posición absoluta 364,fichas/P364-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1281,Prioridad 1 · posición 52,fichas/P052-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1287,"V2-0587 · BOE-A-2011-16819, daprimera",../../fichas/V2-0587.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1293,Prioridad 1 · posición 48,fichas/P048-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1294,Referencias al procedimiento y al régimen jurídico común,fichas/P1979-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1295,Prioridad 1 · posición 49,fichas/P049-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1301,Régimen de la antigua colaboración público-privada en defensa,fichas/P1918-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1302,Ámbito y supletoriedad de la ley especial de contratos de defensa,fichas/P1928-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1303,Valor estimado de los contratos de defensa,fichas/P1945-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1304,"Aptitud, solvencia y registros en contratos de defensa",fichas/P1907-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1305,Contratación de defensa. Prohibiciones de contratar,fichas/P1908-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1306,Contratación de defensa. Apreciación de la prohibición de contratar,fichas/P1909-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1307,Prescripciones técnicas y condiciones de ejecución en contratos de defensa,fichas/P1914-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1308,"Presentación, valoración y adjudicación en contratos de defensa",fichas/P1917-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1309,Invalidez y recursos de contratos de defensa,fichas/P1924-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1310,Notificaciones y comunicaciones en contratos de defensa,fichas/P1922-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1311,Contratación de defensa. Ofertas anormalmente bajas,fichas/P1925-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1312,Contratación de defensa. Decisión de no adjudicar y desistimiento,fichas/P1926-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1313,Prioridad 1 · posición 44,fichas/P044-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1314,Plazos de pago en la ley de contratos de defensa,fichas/P1944-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1315,Prioridad 1 · posición 45,fichas/P045-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1316,Prioridad 1 · posición 46,fichas/P046-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1322,Prioridad 1 · posición 47,fichas/P047-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1328,Prioridad 1 · posición 43,fichas/P043-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1334,Referencias al procedimiento y al régimen jurídico común,fichas/P1904-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1340,Referencias al procedimiento y al régimen jurídico común,fichas/P1905-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1346,Prioridad 2 · posición absoluta 348,fichas/P348-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1346,P345-cotejo,fichas/P345-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1346,P346-cotejo,fichas/P346-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1352,Prioridad 2 · posición absoluta 370,fichas/P370-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1358,Prioridad 2 · posición absoluta 368,fichas/P368-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1359,Prioridad 2 · posición absoluta 369,fichas/P369-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1360,Decisión de solicitudes de dependencia y remisión al procedimiento administrativo,fichas/P2019-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1361,El manual de valoración infantil mantiene citas al baremo derogado por su propio real decreto,fichas/P2020-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1367,Prioridad 1 · posición 53,fichas/P053-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1368,Referencias al procedimiento y al régimen jurídico común,fichas/P2007-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1374,Máquinas de tabaco en tiendas de conveniencia,fichas/P240-renumeracion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1374,P344-cotejo,fichas/P344-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1380,La Ley asturiana de Comercio Interior fecha mal la ley estatal de servicios,fichas/P2012-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1381,Declaración de vendedores ambulantes remitida a un reglamento derogado,fichas/P2013-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1387,Exención de operaciones societarias de las cajas referida a normativa bancaria anterior,fichas/P1870-desactualizada_confirmada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1388,Opción al régimen especial de IVA para sistemas de protección con cita de solvencia derogada,fichas/P1863-desactualizada_confirmada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1389,Régimen fiscal canario de grupos con cita de solvencia derogada,fichas/P1864-desactualizada_confirmada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1390,La redacción histórica cita julio en vez de junio en el decreto-ley del FROB,fichas/P1868-error_material.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1391,Prioridad 2 · posición absoluta 340,fichas/P340-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1392,Prioridad 2 · posición absoluta 341,fichas/P341-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1393,Prioridad 1 · posición 41,fichas/P041-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1399,Tarifas y contratos de inversión remitidos al reglamento de 2008 derogado,fichas/P1896-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1400,"V2-0588 · BOE-A-2010-9961, daunica",../../fichas/V2-0588.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1406,Prioridad 1 · posición 42,fichas/P042-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1412,Referencias al procedimiento y al régimen jurídico común,fichas/P1889-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1418,Referencias al procedimiento y al régimen jurídico común,fichas/P1881-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1424,La acreditación del mantenimiento de la solvencia cita la ley de 2007,fichas/P1852-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1425,"V2-0589 · BOE-A-2009-8053, a14",../../fichas/V2-0589.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1426,Fecha errónea del texto refundido de la Ley de Aguas en contratación,fichas/P1842-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1427,Prohibición de contratar por retirada de oferta o falta de documentación,fichas/P1844-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1428,Prohibición de contratar por incumplir condiciones especiales de ejecución,fichas/P1841-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1429,Denegación presunta de inscripción en el Registro de Licitadores,fichas/P1845-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1430,Publicidad del Registro de Licitadores y acceso a la información,fichas/P1847-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1431,El certificado del Registro de Licitadores remite a la documentación de la ley de 2007,fichas/P1848-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1432,La publicidad de la composición de la mesa remite a documentación de la ley de 2007,fichas/P1849-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1433,Las funciones de valoración de las mesas siguen citando la ley de 2007,fichas/P1850-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1434,La mesa especial del diálogo competitivo sigue remitiendo a la ley de 2007,fichas/P1851-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1435,Las comunicaciones al Registro de Contratos remiten a la ley de 2007,fichas/P1853-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1441,La derogatoria de condecoraciones dice «normas de regulan»,fichas/P1840-error_material.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1447,"V2-0590 · BOE-A-2009-5391, a1",../../fichas/V2-0590.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1448,"V2-0591 · BOE-A-2009-5391, a1",../../fichas/V2-0591.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1454,La definición de las situaciones protegidas conserva los textos anteriores del Estatuto laboral y del empleo público,fichas/P1819-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1454,P1821-remision_desactualizada,fichas/P1821-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1454,P3589-error_de_coordinacion,fichas/P3589-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1455,La definición reglamentaria de discapacidad en supuestos de adopción sigue citando el baremo de 1999,fichas/P1820-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1456,La opción de ceder descanso por maternidad permanece en el reglamento de 2009,fichas/P1828-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1457,La regla de cotizaciones remite a la disposición del texto refundido de 1994,fichas/P1826-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1458,"V2-0592 · BOE-A-2009-4724, a8",../../fichas/V2-0592.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1459,La ampliación por discapacidad del menor cita el baremo de 1999,fichas/P1832-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1460,La acreditación de la discapacidad para el subsidio especial conserva el procedimiento derogado,fichas/P1813-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1461,La regulación de la antigua paternidad mantiene referencias al procedimiento de discapacidad de 1999,fichas/P1815-transitoria_historica.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1461,P1817-transitoria_historica,fichas/P1817-transitoria_historica.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1461,P1818-transitoria_historica,fichas/P1818-transitoria_historica.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1461,P1822-transitoria_historica,fichas/P1822-transitoria_historica.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1461,P1824-transitoria_historica,fichas/P1824-transitoria_historica.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1462,Prioridad 1 · posición 40,fichas/P040-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1468,Prioridad 1 · posición 39,fichas/P039-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1474,Referencias al procedimiento y al régimen jurídico común,fichas/P1806-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1480,Reserva del título de especialista remite a la ley universitaria derogada,fichas/P1786-desactualizada_confirmada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1481,Prioridad 2 · posición absoluta 330,fichas/P330-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1482,Presidencia de la comisión de revisión de evaluaciones,fichas/P1781-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1483,Equivalencia en Radiofísica Hospitalaria remite al reglamento de 1990 derogado,fichas/P1790-desactualizada_confirmada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1484,Sustitución del reglamento de radiaciones en la formación de Radiofísica Hospitalaria,fichas/P1791-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1490,Edición electrónica del BOE y referencias a la Ley 11/2007,fichas/P1768-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1491,El reglamento del BOE conserva cuatro citas a la antigua ley de justicia electrónica,fichas/P1767-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1492,"V2-0554 · BOE-A-2008-2389, a10",../../fichas/V2-0554.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1493,El sistema de publicación de anuncios de notificación tiene sucesor expreso,fichas/P1774-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1499,Prioridad 2 · posición absoluta 319,fichas/P319-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1505,Entidades acreedoras de la hipoteca de máximo tras la derogación de la Ley 2/1981,fichas/P1676-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1506,Prioridad 1 · posición 33,fichas/P033-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1507,Tasación y seguro de la hipoteca inversa tras el cambio del marco hipotecario,fichas/P1710-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1508,Prioridad 2 · posición absoluta 303,fichas/P303-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1509,Prioridad 1 · posición 34,fichas/P034-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1510,Gestión autonómica de Sucesiones y Donaciones remitida al sistema de financiación de 2001,fichas/P1717-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1516,Lectura de las referencias tras la refundición de las leyes de discapacidad,fichas/P1672-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1522,Correspondencia con el texto refundido de puertos y marina mercante,fichas/P1665-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1528,Lectura de las referencias tras la refundición de las leyes de discapacidad,fichas/P1661-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1529,Requisitos de accesibilidad de terminales vinculados al marco radioeléctrico derogado,fichas/P1663-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1535,Prioridad 1 · posición 32,fichas/P032-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1536,El derecho del fabricante de una base de datos se cita en la ley modificadora y no en el texto refundido,fichas/P3178-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1537,La reutilización de sentencias remite al antiguo artículo 107.10 de la LOPJ,fichas/P1660-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1543,Prioridad 1 · posición 29,fichas/P029-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1544,Prioridad 1 · posición 28,fichas/P028-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1545,Prioridad 1 · posición 30,fichas/P030-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1546,Prioridad 1 · posición 31,fichas/P031-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1552,"V2-0528 · BOE-A-2007-18874, a49",../../fichas/V2-0528.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1553,"V2-0529 · BOE-A-2007-18874, a49",../../fichas/V2-0529.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1554,"V2-0530 · BOE-A-2007-18874, a311",../../fichas/V2-0530.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1560,Lectura de las referencias tras la refundición de las leyes de discapacidad,fichas/P1650-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1561,Régimen supletorio de igualdad y accesibilidad en la Ley de lenguas de signos,fichas/P1654-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1567,Referencias al procedimiento y al régimen jurídico común,fichas/P1638-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1568,Firma automatizada del Registro de Empresas Acreditadas vinculada a la ley electrónica de 2007,fichas/P1649-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1574,Lectura de las referencias tras la refundición de las leyes de discapacidad,fichas/P1631-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1575,Prioridad 2 · posición absoluta 288,fichas/P288-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1576,Programas reservados al servicio estatal de empleo con referencia a la ley de 2003,fichas/P1633-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1577,Intercambio de datos de empleo con referencia al sistema común de 2003,fichas/P1634-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1583,"V2-0062 · BOE-A-2007-13409, a1",../../fichas/V2-0062.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1584,"V2-0064 · BOE-A-2007-13409, a2",../../fichas/V2-0064.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1585,"V2-0065 · BOE-A-2007-13409, a2",../../fichas/V2-0065.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1586,"V2-0066 · BOE-A-2007-13409, a2",../../fichas/V2-0066.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1587,"V2-0067 · BOE-A-2007-13409, a3",../../fichas/V2-0067.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1588,"V2-0068 · BOE-A-2007-13409, a4",../../fichas/V2-0068.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1589,"V2-0070 · BOE-A-2007-13409, a8",../../fichas/V2-0070.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1590,"V2-0071 · BOE-A-2007-13409, a8",../../fichas/V2-0071.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1591,"V2-0072 · BOE-A-2007-13409, a9",../../fichas/V2-0072.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1592,"V2-0074 · BOE-A-2007-13409, a10",../../fichas/V2-0074.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1593,"V2-0078 · BOE-A-2007-13409, a20",../../fichas/V2-0078.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1594,"V2-0079 · BOE-A-2007-13409, a20",../../fichas/V2-0079.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1595,"V2-0080 · BOE-A-2007-13409, a20",../../fichas/V2-0080.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1596,"V2-0081 · BOE-A-2007-13409, a22",../../fichas/V2-0081.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1597,Correspondencia con el texto refundido de la Seguridad Social,fichas/P1616-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1598,Prioridad 1 · posición 27,fichas/P027-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1599,Prioridad 1 · posición 26,fichas/P026-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1600,"V2-0084 · BOE-A-2007-13409, a33",../../fichas/V2-0084.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1601,"V2-0085 · BOE-A-2007-13409, a34",../../fichas/V2-0085.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1602,"V2-0088 · BOE-A-2007-13409, a39",../../fichas/V2-0088.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1603,"V2-0090 · BOE-A-2007-13409, a39",../../fichas/V2-0090.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1604,"V2-0091 · BOE-A-2007-13409, daprimera",../../fichas/V2-0091.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1605,"V2-0092 · BOE-A-2007-13409, daquinta",../../fichas/V2-0092.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1606,Prioridad 2 · posición absoluta 285,fichas/P285-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1607,"V2-0093 · BOE-A-2007-13409, daundecima",../../fichas/V2-0093.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1608,"V2-0094 · BOE-A-2007-13409, dadecimoctava",../../fichas/V2-0094.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1614,Modelo de informe de justificación de subvenciones cita ley de auditoría de 1988,fichas/P1607-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1620,Prioridad 1 · posición 35,fichas/P035-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1621,Prioridad 2 · posición absoluta 321,fichas/P321-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1622,Prioridad 1 · posición 36,fichas/P036-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1623,Prioridad 1 · posición 37,fichas/P037-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1629,Marco sancionador de la accesibilidad de espacios urbanizados y edificios,fichas/P1737-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1635,Lectura de las referencias tras la refundición de las leyes de discapacidad,fichas/P1731-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1641,Lectura de las referencias tras la refundición de las leyes de discapacidad,fichas/P1599-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1642,La acreditación de discapacidad de 2006 conserva la referencia al procedimiento de 1999,fichas/P1604-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1648,"V2-0043 · BOE-A-2006-21990, a4",../../fichas/V2-0043.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1649,"V2-0053 · BOE-A-2006-21990, a38",../../fichas/V2-0053.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1650,Prioridad 1 · posición 24,fichas/P024-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1651,Prioridad 1 · posición 25,fichas/P025-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1652,"V2-0054 · BOE-A-2006-21990, danovena",../../fichas/V2-0054.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1653,"V2-0056 · BOE-A-2006-21990, dadecimocuarta",../../fichas/V2-0056.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1654,"V2-0058 · BOE-A-2006-21990, dadecimosexta",../../fichas/V2-0058.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1660,Lectura de las referencias tras la refundición de las leyes de discapacidad,fichas/P1593-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1661,Fecha errónea y remisión antigua en protección de datos del arbitraje por discapacidad,fichas/P1594-error_formal.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1667,Prioridad 1 · posición 38,fichas/P038-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1668,Referencias al procedimiento y al régimen jurídico común,fichas/P1754-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1669,Prioridad 2 · posición absoluta 323,fichas/P323-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1675,Las sanciones del personal estadístico del Principado remiten a la ley de función pública derogada,fichas/P1743-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1681,Obras públicas de construcción remitidas al texto contractual de 2000,fichas/P1591-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1687,Prioridad 1 · posición 23,fichas/P023-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1688,Prioridad 1 · posición 21,fichas/P021-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1689,Prioridad 1 · posición 22,fichas/P022-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1690,Año erróneo de la Ley del Mercado de Valores en la Ley de Medicamentos de 2006,fichas/P1577-error_formal_historico.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1696,Participación de Asturias en una comisión de cooperación sustituida,fichas/P1551-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1697,Estatuto del cooperante remitido a la ley estatal de 1998,fichas/P1552-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1698,Servicios especiales de cooperantes referidos a la ley asturiana de 1985,fichas/P1553-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1704,Referencias al procedimiento y al régimen jurídico común,fichas/P1605-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1710,Correspondencia con el texto refundido de la Seguridad Social,fichas/P1497-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1716,Máquinas de tabaco en tiendas de conveniencia,fichas/P240-renumeracion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1716,P344-cotejo,fichas/P344-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1717,Competencia sancionadora audiovisual del tabaco con una remisión derogada,fichas/P1493-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1718,Concepto de publicidad audiovisual remitido a la ley de 2010 derogada,fichas/P1494-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1724,"V2-0593 · BOE-A-2005-19151, a14",../../fichas/V2-0593.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1725,Inicio del procedimiento de reconocimiento de prestaciones familiares,fichas/P1480-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1726,La acreditación de la residencia para prestaciones familiares conserva dos reglamentos derogados,fichas/P1481-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1727,"V2-0594 · BOE-A-2005-19151, a30",../../fichas/V2-0594.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1728,"V2-0595 · BOE-A-2005-19151, a30",../../fichas/V2-0595.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1729,Comunicación a la Seguridad Social de suspensión por violencia de género,fichas/P1484-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1730,Correspondencia con el texto refundido de la Seguridad Social,fichas/P1489-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1736,Régimen orgánico del IMSERSO remitido a la LOFAGE derogada,fichas/P1468-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1737,Lectura de las referencias tras la refundición de las leyes de discapacidad,fichas/P1470-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1738,Adscripción y coordinación del IMSERSO remitidas al organigrama ministerial de 2004,fichas/P1469-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1744,"V2-0596 · BOE-A-2005-16999, a1",../../fichas/V2-0596.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1745,"V2-0597 · BOE-A-2005-16999, a1",../../fichas/V2-0597.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1751,Referencias al procedimiento y al régimen jurídico común,fichas/P1467-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1752,La presidencia del Sepepa remite a un apartado inexistente para autorizar gastos,fichas/P1465-error_de_remision.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1758,Referencias al procedimiento y al régimen jurídico común,fichas/P1464-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1759,Informe previo en modificaciones presupuestarias de mutuas,fichas/P0238-desajuste_reglamentario.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1765,Clasificación del Consejo Tripartito remitida a la LOFAGE,fichas/P1462-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1771,Ámbito material de la orden de contratación electrónica remitido al refundido de 2000,fichas/P1541-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1772,Referencias al procedimiento y al régimen jurídico común,fichas/P1542-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1773,Firma reconocida en la contratación electrónica de 2005,fichas/P1540-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1774,Contratación electrónica remitida a reglamentos anteriores de notificación y registro,fichas/P1539-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1780,La compensación de instrumentos financieros conserva la numeración de la ley de 1988,fichas/P1520-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1781,La compensación contractual conserva la categoría de operaciones de contado definida por la ley de 1988,fichas/P1519-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1782,La calificación de ciertas garantías como operaciones de mercado remite a la ley de 1988,fichas/P1523-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1783,Los valores e instrumentos admisibles como garantía mantienen la cita a la ley de 1988,fichas/P1521-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1784,Rescisión de garantías y operaciones financieras,fichas/EST-concursal-253.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1785,Vigencia de acuerdos y obligaciones en concurso,fichas/EST-concursal-254.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1786,Referencias derogadas en la regulación del mercado ibérico de electricidad,fichas/P0258-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1787,La referencia concursal en las garantías del Banco de España,fichas/EST-privilegio-concursal-Banco-Espana.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1793,Referencias al procedimiento y al régimen jurídico común,fichas/P1503-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1799,Programa asturiano de prevención remitido a la antigua Comisión Territorial de Inspección,fichas/P1546-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1805,Montes catalogados. Excepción autonómica y trámite estatal de coordinación,fichas/P0244-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1806,Estadísticas de las empresas forestales,fichas/P250-renumeracion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1812,Referencias al procedimiento y al régimen jurídico común,fichas/P1453-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1813,La transitoria urbanística cita 29 de abril en vez de 22 de abril,fichas/P1459-error_material.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1819,Régimen de incompatibilidades de Sindicatura de Cuentas y Consejo Consultivo de Asturias,fichas/P2726-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1825,Prioridad 2 · posición absoluta 233,fichas/P233-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1826,"V2-0623 · BOE-A-2004-10070, a18",../../fichas/V2-0623.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1827,Información urbanística sobre compromisos que se remite a la ley de suelo de 1998,fichas/P1420-desactualizada_confirmada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1827,V2-0624,../../fichas/V2-0624.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1827,V2-0625,../../fichas/V2-0625.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1828,Silencio en la evaluación de idoneidad urbanística bajo referencias de 1992 y 1999,fichas/P1423-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1829,No respuesta municipal a propuesta de convenio urbanístico con norma derogada,fichas/P1424-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1830,Prioridad 2 · posición absoluta 232,fichas/P232-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1831,Prioridad 2 · posición absoluta 234,fichas/P234-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1831,M003,../muestra/fichas/M003.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1832,Enajenación de terrenos y determinaciones urbanísticas con cita al suelo de 1998,fichas/P1412-desactualizada_confirmada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1832,V2-0627,../../fichas/V2-0627.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1833,"V2-0626 · BOE-A-2004-10070, a145",../../fichas/V2-0626.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1834,"V2-0628 · BOE-A-2004-10070, a146",../../fichas/V2-0628.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1835,Prioridad 2 · posición absoluta 235,fichas/P235-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1836,"V2-0629 · BOE-A-2004-10070, a187",../../fichas/V2-0629.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1837,"V2-0630 · BOE-A-2004-10070, a192",../../fichas/V2-0630.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1838,La referencia al apartado 228.2 en dos trámites de disciplina urbanística,fichas/AST-urbanismo-228.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1839,Errata menor en la transitoria de edificación forzosa,fichas/P1431-error_material.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1845,Prioridad 2 · posición absoluta 227,fichas/P227-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1846,Referencias al procedimiento y al régimen jurídico común,fichas/P1353-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1847,Correspondencia con el texto refundido de la Seguridad Social,fichas/P1354-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1848,Excepción estatutaria a una extensión derogada de la incapacidad temporal,fichas/EST-incapacidad-temporal-estatutarios.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1849,La derogatoria sanitaria dice «personal estatuario»,fichas/P1357-error_material.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1850,El Estatuto Marco sanitario conserva la cita al sistema de financiación de 2001,fichas/P1360-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1856,"V2-0532 · BOE-A-2003-21615, a22",../../fichas/V2-0532.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1857,"V2-0533 · BOE-A-2003-21615, a41",../../fichas/V2-0533.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1858,"V2-0534 · BOE-A-2003-21615, a65",../../fichas/V2-0534.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1859,"V2-0535 · BOE-A-2003-21615, a70",../../fichas/V2-0535.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1860,"V2-0536 · BOE-A-2003-21615, a133",../../fichas/V2-0536.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1861,"V2-0537 · BOE-A-2003-21615, a145",../../fichas/V2-0537.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1862,"V2-0538 · BOE-A-2003-21615, a147",../../fichas/V2-0538.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1863,"V2-0539 · BOE-A-2003-21615, octava",../../fichas/V2-0539.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1864,"V2-0540 · BOE-A-2003-21615, octava",../../fichas/V2-0540.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1865,"V2-0541 · BOE-A-2003-21615, decima",../../fichas/V2-0541.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1866,"V2-0542 · BOE-A-2003-21615, primera-2",../../fichas/V2-0542.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1867,"V2-0543 · BOE-A-2003-21615, segunda-2",../../fichas/V2-0543.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1868,"V2-0544 · BOE-A-2003-21615, decima-2",../../fichas/V2-0544.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1869,"V2-0545 · BOE-A-2003-21615, decima-2",../../fichas/V2-0545.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1870,"V2-0546 · BOE-A-2003-21615, decima-2",../../fichas/V2-0546.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1871,"V2-0547 · BOE-A-2003-21615, sexta-3",../../fichas/V2-0547.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1872,"V2-0548 · BOE-A-2003-21615, sexta-3",../../fichas/V2-0548.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1873,"V2-0549 · BOE-A-2003-21615, sexta-3",../../fichas/V2-0549.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1879,Títulos sanitarios de formación profesional remitidos a la ley de 2002,fichas/P1340-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1880,Prioridad 2 · posición absoluta 221,fichas/P221-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1881,Conciertos de docencia sanitaria con habilitación universitaria derogada,fichas/P1335-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1882,Informe sanitario para títulos oficiales remitido a la legislación universitaria de 2001,fichas/P1336-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1883,Lectura de las referencias tras la refundición de las leyes de discapacidad,fichas/P1337-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1884,Prioridad 2 · posición absoluta 220,fichas/P220-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1885,Publicidad de profesiones sanitarias remitida a la Ley de Consumidores derogada,fichas/P1342-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1886,Prioridad 2 · posición absoluta 222,fichas/P222-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1887,Prioridad 2 · posición absoluta 223,fichas/P223-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1888,Prioridad 2 · posición absoluta 224,fichas/P224-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1889,Prioridad 2 · posición absoluta 225,fichas/P225-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1890,Prioridad 2 · posición absoluta 226,fichas/P226-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1891,La ley de profesiones sanitarias conserva la cita al sistema de financiación de 2001,fichas/P1347-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1897,Prioridad 2 · posición absoluta 216,fichas/P216-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1898,Prioridad 2 · posición absoluta 217,fichas/P217-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1899,Prioridad 2 · posición absoluta 218,fichas/P218-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1900,Prioridad 2 · posición absoluta 219,fichas/P219-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1901,Prioridad 2 · posición absoluta 213,fichas/P213-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1902,Prioridad 2 · posición absoluta 214,fichas/P214-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1903,Prioridad 2 · posición absoluta 215,fichas/P215-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1909,"V2-0007 · BOE-A-2003-20977, a2",../../fichas/V2-0007.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1910,R0062 · Ley Orgánica 3/1987,../../fichas/R0062.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1911,"V2-0011 · BOE-A-2003-20977, a4",../../fichas/V2-0011.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1912,Referencias al procedimiento y al régimen jurídico común,fichas/P1299-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1913,"V2-0012 · BOE-A-2003-20977, a12",../../fichas/V2-0012.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1914,R0079 · Real Decreto Legislativo 2/2002,../../fichas/R0079.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1915,"V2-0013 · BOE-A-2003-20977, a13",../../fichas/V2-0013.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1916,"V2-0016 · BOE-A-2003-20977, a13",../../fichas/V2-0016.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1917,"V2-0017 · BOE-A-2003-20977, a13",../../fichas/V2-0017.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1918,"V2-0018 · BOE-A-2003-20977, a13",../../fichas/V2-0018.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1919,"V2-0019 · BOE-A-2003-20977, a13",../../fichas/V2-0019.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1920,"V2-0020 · BOE-A-2003-20977, a13",../../fichas/V2-0020.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1921,"V2-0021 · BOE-A-2003-20977, a13",../../fichas/V2-0021.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1922,"V2-0023 · BOE-A-2003-20977, a13",../../fichas/V2-0023.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1923,"V2-0024 · BOE-A-2003-20977, a13",../../fichas/V2-0024.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1924,"V2-0026 · BOE-A-2003-20977, a14",../../fichas/V2-0026.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1925,Prioridad 2 · posición absoluta 198,fichas/P198-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1926,Prioridad 2 · posición absoluta 199,fichas/P199-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1927,Prioridad 2 · posición absoluta 200,fichas/P200-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1928,Selección contractual de entidades colaboradoras de subvenciones,fichas/P1300-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1929,Bases reguladoras de las subvenciones estatales · Artículo 17.1 de la Ley 38/2003,../contraste/SUBVENCIONES.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1929,V2-0027,../../fichas/V2-0027.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1930,Cesión de datos de subvenciones a la Intervención General,fichas/EX-004-subvenciones-bdns-cesion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1930,V2-0028,../../fichas/V2-0028.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1931,Principios del procedimiento de concesión,fichas/LGS-a23-2.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1932,Notificación y publicación de la convocatoria,fichas/LGS-a23-18.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1933,Documentos que ya obran en la Administración,fichas/LGS-a23-19.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1934,Subsanación de solicitudes de subvención,fichas/LGS-a23-24.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1935,Prioridad 2 · posición absoluta 203,fichas/P203-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1936,Resolución de concesión,fichas/LGS-a25-1.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1937,Notificación de la resolución de concesión,fichas/LGS-a26-1.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1938,Prioridad 2 · posición absoluta 204,fichas/P204-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1939,Prioridad 2 · posición absoluta 205,fichas/P205-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1940,Prioridad 2 · posición absoluta 206,fichas/P206-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1941,"V2-0033 · BOE-A-2003-20977, a31",../../fichas/V2-0033.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1942,Tres ofertas en subvenciones. Umbrales de una ley de contratos derogada,fichas/EX-008-subvenciones-tres-ofertas-contrato-menor.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1943,"V2-0034 · BOE-A-2003-20977, a34",../../fichas/V2-0034.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1944,Nulidad de la concesión,fichas/LGS-a36-2.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1945,Anulabilidad de la concesión,fichas/LGS-a36-4.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1946,Revisión de oficio y declaración de lesividad,fichas/LGS-a36-5.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1947,Prioridad 2 · posición absoluta 208,fichas/P208-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1948,Prioridad 2 · posición absoluta 207,fichas/P207-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1949,Prioridad 2 · posición absoluta 209,fichas/P209-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1950,Prioridad 2 · posición absoluta 210,fichas/P210-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1951,Procedimiento de reintegro,fichas/LGS-a42-1.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1952,Suspensión y ampliación del plazo de reintegro,fichas/LGS-a42-4.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1953,Cesión de datos para el control financiero de subvenciones,fichas/EX-005-subvenciones-control-cesion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1953,V2-0035,../../fichas/V2-0035.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1954,Interrupción de la prescripción sancionadora,fichas/LGS-a65-3.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1955,Tramitación de sanciones en subvenciones,fichas/LGS-a67-1.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1956,"V2-0037 · BOE-A-2003-20977, daprimera",../../fichas/V2-0037.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1957,R0157 · Real Decreto 1535/1987,../../fichas/R0157.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1958,"V2-0038 · BOE-A-2003-20977, danovena",../../fichas/V2-0038.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1959,"V2-0039 · BOE-A-2003-20977, danovena",../../fichas/V2-0039.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1960,R0159 · Ley 20/1992,../../fichas/R0159.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1961,"V2-0040 · BOE-A-2003-20977, daundecima",../../fichas/V2-0040.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1962,Prioridad 2 · posición absoluta 212,fichas/P212-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1963,R0162 · Ley 39/1988,../../fichas/R0162.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1964,Prioridad 2 · posición absoluta 211,fichas/P211-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1964,V2-0041,../../fichas/V2-0041.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1965,"V2-0042 · BOE-A-2003-20977, davigesimasegunda",../../fichas/V2-0042.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1971,Régimen del silencio en la autorización de operaciones con el exterior,fichas/P1275-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1972,La ley de inversiones extranjeras mantiene la referencia a la ley audiovisual derogada,fichas/P1276-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1978,La ley de cohesión sanitaria conserva citas al sistema autonómico de financiación de 2001,fichas/P1257-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1979,La prestación farmacéutica conserva tres referencias a la Ley del Medicamento de 1990,fichas/P1259-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1980,La identificación del Fondo de Cohesión Sanitaria sigue remitiendo al sistema autonómico de 2001,fichas/P1260-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1981,Prioridad 2 · posición absoluta 197,fichas/P197-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1987,Calificación urbanística de obras estatales enlaza con la ley de suelo de 1998 derogada,fichas/P1255-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1988,Prioridad 2 · posición absoluta 196,fichas/P196-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1994,Competencia estatal sanitaria remite a la antigua Ley del Medicamento,fichas/P1397-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1995,Programas públicos de investigación identificados mediante la ley científica derogada,fichas/P1398-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1996,Examen técnico de variedades remitido a la ley de semillas de 1971,fichas/P1399-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,1997,Exención de tasas para investigación pública remitida a la ley científica de 1986,fichas/P1396-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2003,Infracciones de tasas de sanidad animal referidas a la ley tributaria de 1963,fichas/P1388-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2004,Responsables de tasas de sanidad animal referidos a la ley tributaria de 1963,fichas/P1386-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2005,Referencias al procedimiento y al régimen jurídico común,fichas/P1389-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2006,Prioridad 2 · posición absoluta 228,fichas/P228-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2012,Prioridad 2 · posición absoluta 229,fichas/P229-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2013,Régimen de incompatibilidades de Sindicatura de Cuentas y Consejo Consultivo de Asturias,fichas/P2726-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2014,Prioridad 2 · posición absoluta 230,fichas/P230-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2015,Prioridad 2 · posición absoluta 231,fichas/P231-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2016,Sindicatura de Cuentas de Asturias · Disposición final 2.2 de la Ley 3/2003,../contraste/SINDICATURA.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2016,P1408-sustitucion_expresa,fichas/P1408-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2022,Referencias al procedimiento y al régimen jurídico común,fichas/P1380-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2023,"V2-0601 · BOE-A-2003-2905, a11",../../fichas/V2-0601.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2024,"V2-0602 · BOE-A-2003-2905, a11",../../fichas/V2-0602.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2030,Autorización de liberar fitosanitarios según una ley derogada,fichas/P1220-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2036,Charcas de predios privados en la ley asturiana de pesca,fichas/P1197-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2042,Definición de residuos prohibidos en el saneamiento asturiano,fichas/P1195-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2048,Registro contable de garantías en valores anotados,fichas/P1172-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2049,Clasificación de contratos y productos citada con nomenclaturas sustituidas,fichas/P1173-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2050,Excepción en especificaciones técnicas basada en la antigua ley de telecomunicaciones,fichas/P1174-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2051,Requisitos de factura de contratos menores remitidos al reglamento de 1985,fichas/P1175-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2052,Comunicaciones al Registro Público de Contratos con referencia sectorial de 1998,fichas/P1169-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2053,Prioridad 2 · posición absoluta 195,fichas/P195-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2054,Una derogatoria sobre revisión de precios fecha mal el Decreto-ley 2/1964,fichas/P1183-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2060,Prioridad 2 · posición absoluta 192,fichas/P192-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2061,Prioridad 2 · posición absoluta 191,fichas/P191-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2062,Prioridad 2 · posición absoluta 193,fichas/P193-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2063,Prioridad 2 · posición absoluta 194,fichas/P194-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2069,Ámbito de contratación de telecomunicaciones de organismos públicos,fichas/P1161-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2070,Definición de servicios de telecomunicaciones en el reglamento de contratación de 2001,fichas/P1162-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2071,Deberes de protección de datos del adjudicatario de servicios de telecomunicación,fichas/P1160-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2077,Prioridad 2 · posición absoluta 190,fichas/P190-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2083,Pérdida de control de una caja ligada al régimen anterior de intervención,fichas/P1144-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2084,Régimen de segregación financiera de cajas remite a ley derogada,fichas/P1145-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2085,Prioridad 2 · posición absoluta 185,fichas/P185-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2086,Prioridad 2 · posición absoluta 186,fichas/P186-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2087,Prioridad 2 · posición absoluta 187,fichas/P187-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2088,Prioridad 2 · posición absoluta 188,fichas/P188-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2089,Funciones ejecutivas de cajas de ahorros referidas a la Ley 31/1985,fichas/P1135-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2090,Funciones de auditoría que apuntan a la antigua disposición decimoctava,fichas/P1136-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2091,Infracciones por participaciones significativas en cajas remiten al título VI derogado,fichas/P1139-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2092,Tipo sancionador de cajas referido a habilitación derogada,fichas/P1140-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2093,Prioridad 2 · posición absoluta 189,fichas/P189-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2099,Invenciones laborales citadas por la ley de obtenciones vegetales,fichas/P1146-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2100,Límites al derecho del obtentor y régimen derogado de organismos modificados genéticamente,fichas/P1147-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2101,Procedimiento de licencia obligatoria de una patente citado por la ley de obtenciones vegetales,fichas/P1148-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2102,Referencias al procedimiento y al régimen jurídico común,fichas/P1152-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2108,Protección de datos del registro de animales potencialmente peligrosos,fichas/P1123-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2114,Firma de remisiones telemáticas al Registro de Condiciones Generales,fichas/P1121-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2115,Índice registral de cláusulas abusivas según el listado derogado,fichas/P1122-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2121,Clasificación de puestos en el SERIDA remitida a la ley asturiana de función pública de 1985,fichas/P1120-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2127,Prioridad 2 · posición absoluta 182,fichas/P182-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2128,Prioridad 2 · posición absoluta 183,fichas/P183-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2129,Prioridad 2 · posición absoluta 178,fichas/P178-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2130,Prioridad 2 · posición absoluta 179,fichas/P179-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2131,Prioridad 2 · posición absoluta 180,fichas/P180-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2132,Prioridad 2 · posición absoluta 181,fichas/P181-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2133,"V2-0004 · BOE-A-1998-23234, daprimera",../../fichas/V2-0004.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2134,"V2-0005 · BOE-A-1998-23234, daprimera",../../fichas/V2-0005.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2135,"V2-0006 · BOE-A-1998-23234, daprimera",../../fichas/V2-0006.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2136,Prioridad 2 · posición absoluta 184,fichas/P184-cotejo.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2137,R0055 · Ley Orgánica 10/2002,../../fichas/R0055.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2143,Referencia al régimen presupuestario anterior en el texto asturiano de tasas,fichas/P1084-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2144,La tasa asturiana por expedición de certificados sigue citando el reglamento de 2008,fichas/P1088-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2145,La definición de promotor en la tasa asturiana de ensayos clínicos,fichas/AST-tasas-ensayos-promotor.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2151,La Ley de Condiciones Generales conserva una remisión a la ley de consumidores derogada,fichas/P2924-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2152,Legitimación en condiciones generales remitida a la Ley de Consumidores derogada,fichas/P1109-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2158,Modificaciones del presupuesto universitario remitidas a la Ley asturiana 6/1986,fichas/P1053-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2159,Compras de investigación de la Universidad de Oviedo remitidas a un procedimiento contractual derogado,fichas/P1052-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2165,Obras con abono total del precio,fichas/P0154-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2166,Programación de obras con abono total del precio,fichas/P0155-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2167,"V2-0558 · BOE-A-1997-11005, daprimera",../../fichas/V2-0558.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2168,Supletoriedad en obras con abono total del precio,fichas/P0156-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2168,V2-0559,../../fichas/V2-0559.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2174,Servicios de farmacia y planificación territorial remitidos a la antigua Ley del Medicamento,fichas/P1068-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2180,El reglamento del profesorado especialista conserva la remisión a la LOGSE,fichas/P1040-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2181,Requisitos de contratación docente remitidos a un reglamento de ingreso derogado,fichas/P1041-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2182,Profesorado extranjero remitido a la legislación laboral y de extranjería anterior,fichas/P1043-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2188,Cesión de datos en seguros vinculados a préstamos bajo una ley derogada,fichas/P1036-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2194,"Dos boletines, dos números distintos para la misma ley asturiana",../fichas/AST-1995-derogatoria.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2194,P1035-error_confirmado,fichas/P1035-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2200,"V2-0560 · BOE-A-1994-18021, a1",../../fichas/V2-0560.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2201,"V2-0561 · BOE-A-1994-18021, a1",../../fichas/V2-0561.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2202,"V2-0562 · BOE-A-1994-18021, a1",../../fichas/V2-0562.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2203,Procedimientos de prestaciones militares definidos mediante dos reglamentos derogados,fichas/P1006-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2204,Cambio de régimen de la Asociación Mutua Benéfica de la Armada,fichas/P1008-regimen_temporal.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2205,Un decreto de 1994 conserva un certificado constitutivo del silencio,fichas/P1014-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2211,Facultad para cambiar el mínimo de capital de sociedades de garantía recíproca,fichas/P1019-ambiguedad_documentada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2212,Régimen sancionador de sociedades de garantía recíproca,fichas/P1018-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2213,La exención fiscal de las sociedades de garantía recíproca,fichas/EST-garantia-reciproca-exencion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2219,Requerimiento a entidades locales y errata en la denominación del Principado,fichas/P1003-correspondencia_comprobada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2220,La reforma de 2000 citaba la Ley 260/1963 en lugar de la Ley General Tributaria,fichas/P1001-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2221,El canon de vertido remite a una confederación dividida y una ley derogada,fichas/P1004-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2227,Errata en la referencia al tráfico marítimo,fichas/P0936-error_confirmado.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2228,Dos porcentajes para los méritos generales de habilitación nacional,fichas/EST-baremo-habilitacion-local.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2234,"V2-0531 · BOE-A-1992-26318, dasexta",../../fichas/V2-0531.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2240,Consejerías asturianas. Regla expresa de cambio de referencias de 1991,fichas/P0922-sustitucion_expresa.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2246,Régimen presupuestario del organismo de residencias asturiano,fichas/P0913-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2247,Ayudas de alojamiento de mayores remitidas a un programa de 1990,fichas/P0914-remision_desactualizada.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2253,Evaluación ambiental en espacios naturales asturianos. Dos referencias derogadas,fichas/P0911-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2259,Funciones de la Junta de Contratación remitidas al Decreto-ley 2/1964,fichas/P0916-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2265,"V2-0603 · BOE-A-1991-6088, a3",../../fichas/V2-0603.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2266,"V2-0604 · BOE-A-1991-6088, a4",../../fichas/V2-0604.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2267,"V2-0605 · BOE-A-1991-6088, a5",../../fichas/V2-0605.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2268,"V2-0606 · BOE-A-1991-6088, a5",../../fichas/V2-0606.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2269,"V2-0607 · BOE-A-1991-6088, a6",../../fichas/V2-0607.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2270,"V2-0608 · BOE-A-1991-6088, a6",../../fichas/V2-0608.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2271,"V2-0609 · BOE-A-1991-6088, a2-5",../../fichas/V2-0609.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2272,"V2-0610 · BOE-A-1991-6088, a2-5",../../fichas/V2-0610.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2273,"V2-0611 · BOE-A-1991-6088, a2-8",../../fichas/V2-0611.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2279,Cierres sanitarios. Garantías laborales remitidas a un estatuto derogado,fichas/P0889-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2280,Información contable sanitaria. Firma electrónica con ley derogada,fichas/P0903-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2286,"V2-0599 · BOE-A-1986-6539, quintabis",../../fichas/V2-0599.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2287,"V2-0600 · BOE-A-1986-6539, quintabis",../../fichas/V2-0600.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2293,Solicitud asturiana de dictamen al Consejo de Estado. Artículo renumerado,fichas/P0883-error_de_coordinacion.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2299,Cita histórica incompleta sobre remisión de comunicaciones agrícolas,fichas/P0880-error_tipografico.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2305,Iniciativa legislativa popular asturiana. Año incorrecto de la ley del Tribunal Constitucional,fichas/P0881-error_tipografico.md,existe
+ampliacion_500/cotejo/INDICE_POR_NORMA.md,2311,Regla procesal histórica sobre delitos monetarios,fichas/P0878-regimen_temporal.md,existe
+ampliacion_500/cotejo/fichas/P1035-error_confirmado.md,5,"Dos boletines, dos números distintos para la misma ley asturiana",../../fichas/AST-1995-derogatoria.md,existe
+ampliacion_500/muestra/RESULTADO.md,3,"M003, urbanismo",fichas/M003.md,existe
+ampliacion_500/muestra/RESULTADO.md,3,"M011, peajes",fichas/M011.md,existe
+ampliacion_500/muestra/RESULTADO.md,3,"M028, LGSS",fichas/M028.md,existe
+ampliacion_500/muestra/RESULTADO.md,3,"M050, título",fichas/M050.md,existe
+ampliacion_500/muestra/RESULTADO.md,18,Tabla de juicios y fuentes por pasaje,revision_50.csv,existe
+ampliacion_500/muestra/RESULTADO.md,20,Sorteo congelado,../base200/muestra_50.csv,existe
+ampliacion_500/muestra/RESULTADO.md,20,Juicios manuales,dictamenes.tsv,existe
+ampliacion_500/muestra/RESULTADO.md,20,Método,METODO.md,existe
+ampliacion_500/muestra/RESULTADO.md,22,Comprobación reproducible,verificar_muestra.py,existe
+ampliacion_500/muestra/RESULTADO.md,22,Fuentes auxiliares y hashes descomprimidos,fuentes/SHA256_XML.tsv,existe
+ampliacion_500/muestra/RESULTADO.md,26,Ficha y publicaciones oficiales,seguimiento/A01_productos_inmovilizados.md,existe
+ampliacion_500/muestra/seguimiento/A01_productos_inmovilizados.md,9,PDF cotejado,../fuentes/BOPA-2019-02176.pdf,existe
+ampliacion_500/muestra/seguimiento/A01_productos_inmovilizados.md,9,Registro inicial de menciones,../../base200/remisiones.csv,existe

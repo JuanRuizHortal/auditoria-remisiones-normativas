@@ -2,7 +2,13 @@
 
 Piloto independiente con fecha de corte del **9 de diciembre de 2026**. Examina qué sucede cuando una disposición remite a otra y la referencia contiene una errata, apunta a un precepto modificado o conserva una función histórica o transitoria.
 
-## Qué se revisó
+## Edición ampliada de 500 normas
+
+El [índice por norma](repertorio/ampliacion_500/cotejo/INDICE_POR_NORMA.md) permite localizar cada ficha y sus antecedentes. La ampliación reúne 4.238 pasajes con dictamen. Entre el piloto y la ampliación hay 1.045 fichas principales y 51 antecedentes. Cuatro fichas mantienen abierta la conclusión jurídica.
+
+El [informe de control de calidad](repertorio/control_calidad/INFORME_CONTROL_CALIDAD.md) detalla las comprobaciones, las excepciones documentales y los criterios de importancia. Para comprobar los archivos de esta edición desde la raíz, ejecuta `python3 repertorio/control_calidad/verificar_control.py`. La prueba usa los registros archivados y funciona sin conexión.
+
+## Piloto inicial de 200 normas
 
 - **200 normas principales**, 130 estatales y 70 asturianas, seleccionadas por materias.
 - **2.765 menciones externas numeradas** detectadas por el extractor. El seguimiento reúne **630 pasajes distintos** de las dos colas de revisión.
@@ -13,7 +19,7 @@ Piloto independiente con fecha de corte del **9 de diciembre de 2026**. Examina 
 - [Índice de hallazgos](repertorio/INDICE_HALLAZGOS.md)
 - [Registro de pasajes revisados](repertorio/estado_segunda_revision.csv)
 - [Revisión de los dos casos prioritarios](repertorio/REVISION_PARA_PUBLICAR.md)
-- [Paquete reproducible con informe Word, fuentes y código](Repertorio_remisiones_Estado_Asturias.tar.gz)
+- [Paquete histórico del piloto de 200 normas con informe Word, fuentes y código](Repertorio_remisiones_Estado_Asturias.tar.gz)
 
 Descomprime el paquete y ejecuta `bash reproducir_edicion.sh`. El paquete contiene los XML archivados y sus huellas SHA-256. Para ejecutar además las pruebas formales del primer piloto, usa `bash reproducir_edicion.sh --lean` con Lean 4.19.0.
 
@@ -21,7 +27,7 @@ Descomprime el paquete y ejecuta `bash reproducir_edicion.sh`. El paquete contie
 
 La selección es temática. Los recuentos describen el corpus y el método de extracción. El extractor detecta referencias numeradas en bloques seleccionados y excluye como origen determinados bloques y texto entrecomillado. Las disposiciones finales, transitorias y derogatorias se consultaron como evidencia cuando procedía.
 
-Lean se aplicó al primer piloto. Comprueba que las clasificaciones codificadas se deducen de los hechos y reglas introducidos. El rastreo ampliado se hizo con Python y el cotejo con las publicaciones oficiales. La aplicación a un expediente puede depender de sus fechas, hechos y legislación especial. Los textos consolidados del BOE facilitan la consulta y las fichas enlazan con las fuentes oficiales de contraste.
+Lean se aplicó al piloto inicial y a cuatro pruebas específicas de la ampliación. Comprueba que las clasificaciones codificadas se deducen de los hechos y reglas introducidos. El rastreo ampliado se hizo con Python y el cotejo con las publicaciones oficiales. La aplicación a un expediente puede depender de sus fechas, hechos y legislación especial. Los textos consolidados del BOE facilitan la consulta y las fichas enlazan con las fuentes oficiales de contraste.
 
 Para comunicar una incidencia, indica el artículo, la versión y el enlace oficial. El historial del repositorio conserva los cambios.
 

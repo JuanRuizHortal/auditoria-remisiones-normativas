@@ -1,0 +1,30 @@
+{
+  "normas": 200,
+  "menciones": 4628,
+  "pasajes": 3873,
+  "pasajes_sin_aviso": 2250,
+  "menciones_con_destino": 4333,
+  "entrecomilladas": 417,
+  "estados": {
+    "identidad_documental": 2019,
+    "articulo_no_localizado": 46,
+    "destino_historico": 650,
+    "articulo_estable": 775,
+    "apartado_pendiente_de_cotejo": 243,
+    "cambio_de_contenido": 192,
+    "fecha_sin_coincidencia": 37,
+    "norma_modificada_por_identificar": 42,
+    "varios_candidatos": 24,
+    "fecha_discordante": 12,
+    "articulo_suprimido": 11,
+    "sin_xml_destino": 383,
+    "fuera_del_indice": 192,
+    "sin_redaccion_al_origen": 2
+  },
+  "bloques": {
+    "ordinaria": 3893,
+    "transitoria": 164,
+    "derogatoria": 155,
+    "final": 416
+  }
+}

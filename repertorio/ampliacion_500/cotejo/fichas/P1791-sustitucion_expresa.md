@@ -1,0 +1,7 @@
+# Sustitución del reglamento de radiaciones en la formación de Radiofísica Hospitalaria
+
+El Real Decreto 1029/2022 deroga el reglamento de 2001 y dispone que las referencias de otras disposiciones se entiendan hechas a sus preceptos correspondientes. La cláusula opera tanto en la referencia para incorporar especialistas como en la referencia al informar el programa. La vigencia de la Instrucción IS-08 se comprueba por separado de esta sustitución.
+
+- https://www.boe.es/buscar/act.php?id=BOE-A-2008-3176#datercera
+- https://www.boe.es/buscar/act.php?id=BOE-A-2001-14555
+- https://www.boe.es/buscar/act.php?id=BOE-A-2022-21682

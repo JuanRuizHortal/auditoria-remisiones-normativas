@@ -1,0 +1,618 @@
+{
+  "corte": 20261209,
+  "fuentes": {
+    "lcsp": {
+      "id": "BOE-A-2017-12902",
+      "archivo": "fuentes/BOE-A-2017-12902.xml",
+      "sha256": "0c052dd56b2ac43d0e502ddbf0069d038a6894f3c45165edaf73045fd82fd05b",
+      "xml": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2017-12902/texto"
+    },
+    "hunosa_2020": {
+      "id": "BOE-A-2020-4208",
+      "archivo": "repertorio/ampliacion_500/contraste/fuentes/BOE-A-2020-4208.xml",
+      "sha256": "3b2961b14d3306dc89503776e7ddc00901f485799f6e5247d0a2a9d3d987eebe",
+      "xml": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2020-4208/texto"
+    },
+    "hunosa_2022": {
+      "id": "BOE-A-2022-22128",
+      "archivo": "repertorio/ampliacion_500/contraste/fuentes/BOE-A-2022-22128.xml",
+      "sha256": "33e86a225ab5c0699d9615a2dcb50329858ea976617c5e48f771b1412e361fe5",
+      "xml": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2022-22128/texto"
+    },
+    "lgs": {
+      "id": "BOE-A-2003-20977",
+      "archivo": "fuentes/BOE-A-2003-20977.xml",
+      "sha256": "191cfd5077a323c9498943d789da396861e2ee164c98709ff70a40203d614a92",
+      "xml": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2003-20977/texto"
+    },
+    "gobierno": {
+      "id": "BOE-A-1997-25336",
+      "archivo": "ampliacion/fuentes/BOE-A-1997-25336.xml",
+      "sha256": "f9a147b06884d18295b234948fa20f3bc2ecd2b73c3edd126452e8e590c2d91a",
+      "xml": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-1997-25336/texto"
+    },
+    "lrjsp": {
+      "id": "BOE-A-2015-10566",
+      "archivo": "fuentes/BOE-A-2015-10566.xml",
+      "sha256": "f4a23da1691bd5254b675a4d3c0aebf223c880e094453d14ef380bb5eb208b05",
+      "xml": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-10566/texto"
+    },
+    "orden": {
+      "id": "BOE-A-2019-4809",
+      "archivo": "repertorio/ampliacion_500/contraste/fuentes/BOE-A-2019-4809.xml",
+      "sha256": "0d1325f250ea0615acaf58fdcf206197d160bfe70aed77a88f3f6d6e146cb534",
+      "xml": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2019-4809/texto"
+    },
+    "lec": {
+      "id": "BOE-A-2000-323",
+      "archivo": "ampliacion/fuentes/BOE-A-2000-323.xml",
+      "sha256": "0f9ffb495af07a8dee7d111dccfc48ffa603cfcece6b64bc161877272af92cb2",
+      "xml": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2000-323/texto"
+    },
+    "lo": {
+      "id": "BOE-A-2025-76",
+      "archivo": "repertorio/ampliacion_500/contraste/fuentes/BOE-A-2025-76.xml",
+      "sha256": "fa62269a5b34f9e04b6507993dd15b0d44defe375e87aa06530cb62f0fbdc908",
+      "xml": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2025-76/texto"
+    },
+    "sindicatura": {
+      "id": "BOE-A-2003-9510",
+      "archivo": "ampliacion/fuentes/BOE-A-2003-9510.xml",
+      "sha256": "0d9bf7fe702d3bed8f0436e796ba485bbb49c615d7a368a2a70bb41cbf7293f4",
+      "xml": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2003-9510/texto"
+    },
+    "lpac": {
+      "id": "BOE-A-2015-10565",
+      "archivo": "fuentes/BOE-A-2015-10565.xml",
+      "sha256": "82c39ae4324777720a905113853706a21ec7fdf2ffba3df06195ff55d8a7ca87",
+      "xml": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-10565/texto"
+    }
+  },
+  "versiones": {
+    "lcsp#da-55@20230101": {
+      "fuente": "lcsp",
+      "bloque": "da-55",
+      "publicación": 20221224,
+      "vigencia": 20230101,
+      "acto": "BOE-A-2022-22128",
+      "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#da-55"
+    },
+    "lcsp#da-55@20200402": {
+      "fuente": "lcsp",
+      "bloque": "da-55",
+      "publicación": 20200401,
+      "vigencia": 20200402,
+      "acto": "BOE-A-2020-4208",
+      "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#da-55"
+    },
+    "hunosa_2020#df-7@20200402": {
+      "fuente": "hunosa_2020",
+      "bloque": "df-7",
+      "publicación": 20200401,
+      "vigencia": 20200402,
+      "acto": "BOE-A-2020-4208",
+      "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-4208#df-7"
+    },
+    "hunosa_2022#df-27@20230101": {
+      "fuente": "hunosa_2022",
+      "bloque": "df-27",
+      "publicación": 20221224,
+      "vigencia": 20230101,
+      "acto": "BOE-A-2022-22128",
+      "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-22128#df-27"
+    },
+    "lcsp#a3-4@20210101": {
+      "fuente": "lcsp",
+      "bloque": "a3-4",
+      "publicación": 20201231,
+      "vigencia": 20210101,
+      "acto": "BOE-A-2020-17339",
+      "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-4"
+    },
+    "lcsp#a3-5@20210101": {
+      "fuente": "lcsp",
+      "bloque": "a3-5",
+      "publicación": 20201231,
+      "vigencia": 20210101,
+      "acto": "BOE-A-2020-17339",
+      "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-5"
+    },
+    "lgs#a17@20180522": {
+      "fuente": "lgs",
+      "bloque": "a17",
+      "publicación": 20180522,
+      "vigencia": 20180522,
+      "acto": "BOE-A-2018-6825",
+      "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a17"
+    },
+    "lgs#a17@20040218": {
+      "fuente": "lgs",
+      "bloque": "a17",
+      "publicación": 20031118,
+      "vigencia": 20040218,
+      "acto": "BOE-A-2003-20977",
+      "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a17"
+    },
+    "gobierno#a24@20031015": {
+      "fuente": "gobierno",
+      "bloque": "a24",
+      "publicación": 20031014,
+      "vigencia": 20031015,
+      "acto": "BOE-A-2003-18920",
+      "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a24"
+    },
+    "gobierno#a24@20161002": {
+      "fuente": "gobierno",
+      "bloque": "a24",
+      "publicación": 20151002,
+      "vigencia": 20161002,
+      "acto": "BOE-A-2015-10566",
+      "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a24"
+    },
+    "gobierno#a26@20161002": {
+      "fuente": "gobierno",
+      "bloque": "a26",
+      "publicación": 20151002,
+      "vigencia": 20161002,
+      "acto": "BOE-A-2015-10566",
+      "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26"
+    },
+    "gobierno#a26@20250403": {
+      "fuente": "gobierno",
+      "bloque": "a26",
+      "publicación": 20250103,
+      "vigencia": 20250403,
+      "acto": "BOE-A-2025-76",
+      "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26"
+    },
+    "lrjsp#dftercera@20161002": {
+      "fuente": "lrjsp",
+      "bloque": "dftercera",
+      "publicación": 20151002,
+      "vigencia": 20161002,
+      "acto": "BOE-A-2015-10566",
+      "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#dftercera"
+    },
+    "gobierno#dt@20250403": {
+      "fuente": "gobierno",
+      "bloque": "dt",
+      "publicación": 20250103,
+      "vigencia": 20250403,
+      "acto": "BOE-A-2025-76",
+      "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#dt"
+    },
+    "orden#pr@20190402": {
+      "fuente": "orden",
+      "bloque": "pr",
+      "publicación": 20190401,
+      "vigencia": 20190402,
+      "acto": "BOE-A-2019-4809",
+      "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-4809#pr"
+    },
+    "lcsp#a2-87@20180309": {
+      "fuente": "lcsp",
+      "bloque": "a2-87",
+      "publicación": 20171109,
+      "vigencia": 20180309,
+      "acto": "BOE-A-2017-12902",
+      "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-87"
+    },
+    "lec#a671@20250403": {
+      "fuente": "lec",
+      "bloque": "a671",
+      "publicación": 20250103,
+      "vigencia": 20250403,
+      "acto": "BOE-A-2025-76",
+      "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-323#a671"
+    },
+    "lec#a671@20151015": {
+      "fuente": "lec",
+      "bloque": "a671",
+      "publicación": 20151006,
+      "vigencia": 20151015,
+      "acto": "BOE-A-2015-10727",
+      "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-323#a671"
+    },
+    "lo#dt-9@20250403": {
+      "fuente": "lo",
+      "bloque": "dt-9",
+      "publicación": 20250103,
+      "vigencia": 20250403,
+      "acto": "BOE-A-2025-76",
+      "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-76#dt-9"
+    },
+    "lo#df-38@20250403": {
+      "fuente": "lo",
+      "bloque": "df-38",
+      "publicación": 20250103,
+      "vigencia": 20250403,
+      "acto": "BOE-A-2025-76",
+      "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-76#df-38"
+    },
+    "lo#a2-4@20250403": {
+      "fuente": "lo",
+      "bloque": "a2-4",
+      "publicación": 20250103,
+      "vigencia": 20250403,
+      "acto": "BOE-A-2025-76",
+      "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-76#a2-4"
+    },
+    "sindicatura#dfsegunda@20030423": {
+      "fuente": "sindicatura",
+      "bloque": "dfsegunda",
+      "publicación": 20030403,
+      "vigencia": 20030423,
+      "acto": "BOE-A-2003-9510",
+      "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-9510#dfsegunda"
+    },
+    "lpac#ddunica@20161002": {
+      "fuente": "lpac",
+      "bloque": "ddunica",
+      "publicación": 20151002,
+      "vigencia": 20161002,
+      "acto": "BOE-A-2015-10565",
+      "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#ddunica"
+    },
+    "lpac#dfcuaa@20161002": {
+      "fuente": "lpac",
+      "bloque": "dfcuaa",
+      "publicación": 20151002,
+      "vigencia": 20161002,
+      "acto": "BOE-A-2015-10565",
+      "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#dfcuaa"
+    },
+    "lpac#dttercera@20161002": {
+      "fuente": "lpac",
+      "bloque": "dttercera",
+      "publicación": 20151002,
+      "vigencia": 20161002,
+      "acto": "BOE-A-2015-10565",
+      "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#dttercera"
+    },
+    "lpac#daquinta@20161002": {
+      "fuente": "lpac",
+      "bloque": "daquinta",
+      "publicación": 20151002,
+      "vigencia": 20161002,
+      "acto": "BOE-A-2015-10565",
+      "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#daquinta"
+    },
+    "lrjsp#davigesimosegunda@20161002": {
+      "fuente": "lrjsp",
+      "bloque": "davigesimosegunda",
+      "publicación": 20151002,
+      "vigencia": 20161002,
+      "acto": "BOE-A-2015-10566",
+      "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#davigesimosegunda"
+    }
+  },
+  "hechos": [
+    {
+      "nombre": "hunosaReceptora2020",
+      "valor": 2007,
+      "versión": "lcsp#da-55@20200402",
+      "evidencia": "4. En lo no previsto en los apartados anteriores se estará a los términos previstos en los artículos 32 y 33 de la ley 9/2007, de 8 de noviembre"
+    },
+    {
+      "nombre": "hunosaPortadora2020",
+      "valor": 2017,
+      "versión": "hunosa_2020#df-7@20200402",
+      "evidencia": "4. En lo no previsto en los apartados anteriores se estará a los términos previstos en los artículos 32 y 33 de la ley 9/2017, de 8 de noviembre"
+    },
+    {
+      "nombre": "hunosaReceptoraActual",
+      "valor": 2007,
+      "versión": "lcsp#da-55@20230101",
+      "evidencia": "4. En lo no previsto en los apartados anteriores se estará a los términos previstos en los artículos 32 y 33 de la Ley 9/2007, de 8 de noviembre"
+    },
+    {
+      "nombre": "hunosaPortadora2022",
+      "valor": 2007,
+      "versión": "hunosa_2022#df-27@20230101",
+      "evidencia": "4. En lo no previsto en los apartados anteriores se estará a los términos previstos en los artículos 32 y 33 de la Ley 9/2007, de 8 de noviembre"
+    },
+    {
+      "nombre": "hunosaArticulosActuales",
+      "valor": [
+        32,
+        33
+      ],
+      "versión": "lcsp#da-55@20230101",
+      "evidencia": "4. En lo no previsto en los apartados anteriores se estará a los términos previstos en los artículos 32 y 33 de la Ley 9/2007, de 8 de noviembre"
+    },
+    {
+      "nombre": "hunosaLeyDeLosEncargos",
+      "valor": 2017,
+      "versión": "lcsp#da-55@20230101",
+      "evidencia": "artículo 33 de la Ley 9/2017, de 8 de noviembre"
+    },
+    {
+      "nombre": "hunosaObjeto32",
+      "valor": "Artículo 32. Encargos de los poderes adjudicadores a medios propios personificados.",
+      "versión": "lcsp#a3-4@20210101",
+      "evidencia": "Artículo 32. Encargos de los poderes adjudicadores a medios propios personificados."
+    },
+    {
+      "nombre": "hunosaObjeto33",
+      "valor": "Artículo 33. Encargos de entidades pertenecientes al sector público que no tengan la consideración de poder adjudicador a medios propios personificados.",
+      "versión": "lcsp#a3-5@20210101",
+      "evidencia": "Artículo 33. Encargos de entidades pertenecientes al sector público que no tengan la consideración de poder adjudicador a medios propios personificados."
+    },
+    {
+      "nombre": "hunosaVigenciaInicial",
+      "valor": 20200402,
+      "versión": "lcsp#da-55@20200402",
+      "evidencia": "Atributo fecha_vigencia de la versión"
+    },
+    {
+      "nombre": "hunosaVigenciaActual",
+      "valor": 20230101,
+      "versión": "lcsp#da-55@20230101",
+      "evidencia": "Atributo fecha_vigencia de la versión"
+    },
+    {
+      "nombre": "hunosaAdicion",
+      "valor": "Con vigencia indefinida se añade una disposición adicional a la Ley 9/2017",
+      "versión": "hunosa_2020#df-7@20200402",
+      "evidencia": "Con vigencia indefinida se añade una disposición adicional a la Ley 9/2017"
+    },
+    {
+      "nombre": "hunosaModificacion",
+      "valor": "Catorce. Se modifica la disposición adicional quincuagésima quinta",
+      "versión": "hunosa_2022#df-27@20230101",
+      "evidencia": "Catorce. Se modifica la disposición adicional quincuagésima quinta"
+    },
+    {
+      "nombre": "lgsArticuloInicial",
+      "valor": 24,
+      "versión": "lgs#a17@20040218",
+      "evidencia": "orden ministerial, de acuerdo con el procedimiento previsto en el artículo 24 de la Ley 50/1997"
+    },
+    {
+      "nombre": "lgsArticuloActual",
+      "valor": 24,
+      "versión": "lgs#a17@20180522",
+      "evidencia": "orden ministerial, de acuerdo con el procedimiento previsto en el artículo 24 de la Ley 50/1997"
+    },
+    {
+      "nombre": "lgsInformes",
+      "valor": "previo informe de los servicios jurídicos y de la Intervención Delegada correspondiente",
+      "versión": "lgs#a17@20180522",
+      "evidencia": "previo informe de los servicios jurídicos y de la Intervención Delegada correspondiente"
+    },
+    {
+      "nombre": "lgsPublicacion",
+      "valor": "serán objeto de publicación en el \"Boletín Oficial del Estado\"",
+      "versión": "lgs#a17@20180522",
+      "evidencia": "serán objeto de publicación en el \"Boletín Oficial del Estado\""
+    },
+    {
+      "nombre": "lgsExcepcionSectorial",
+      "valor": "No será necesaria la promulgación de orden ministerial cuando las normas sectoriales específicas",
+      "versión": "lgs#a17@20180522",
+      "evidencia": "No será necesaria la promulgación de orden ministerial cuando las normas sectoriales específicas"
+    },
+    {
+      "nombre": "gobiernoRubro24Antes",
+      "valor": "Artículo 24. Del procedimiento de elaboración de los reglamentos.",
+      "versión": "gobierno#a24@20031015",
+      "evidencia": "Artículo 24. Del procedimiento de elaboración de los reglamentos."
+    },
+    {
+      "nombre": "gobiernoRubro24Ahora",
+      "valor": "Artículo 24. De la forma y jerarquía de las disposiciones y resoluciones del Gobierno de la Nación y de sus miembros.",
+      "versión": "gobierno#a24@20161002",
+      "evidencia": "Artículo 24. De la forma y jerarquía de las disposiciones y resoluciones del Gobierno de la Nación y de sus miembros."
+    },
+    {
+      "nombre": "gobiernoRubro26Inicial",
+      "valor": "Artículo 26. Procedimiento de elaboración de normas con rango de Ley y reglamentos.",
+      "versión": "gobierno#a26@20161002",
+      "evidencia": "Artículo 26. Procedimiento de elaboración de normas con rango de Ley y reglamentos."
+    },
+    {
+      "nombre": "gobiernoRubro26Ahora",
+      "valor": "Artículo 26. Procedimiento de elaboración de normas con rango de Ley y reglamentos.",
+      "versión": "gobierno#a26@20250403",
+      "evidencia": "Artículo 26. Procedimiento de elaboración de normas con rango de Ley y reglamentos."
+    },
+    {
+      "nombre": "gobiernoRecodificacion",
+      "valor": 20161002,
+      "versión": "gobierno#a26@20161002",
+      "evidencia": "Atributo fecha_vigencia de la versión"
+    },
+    {
+      "nombre": "gobiernoConsultaReformada",
+      "valor": 20250403,
+      "versión": "gobierno#a26@20250403",
+      "evidencia": "Atributo fecha_vigencia de la versión"
+    },
+    {
+      "nombre": "gobiernoReformaTituloV",
+      "valor": "Doce. El Título V queda redactado del siguiente modo",
+      "versión": "lrjsp#dftercera@20161002",
+      "evidencia": "Doce. El Título V queda redactado del siguiente modo"
+    },
+    {
+      "nombre": "gobiernoDTConsulta",
+      "valor": "No será necesaria la consulta pública en aquellos procedimientos de elaboración de normas con rango de ley y reglamentos ya iniciados",
+      "versión": "gobierno#dt@20250403",
+      "evidencia": "No será necesaria la consulta pública en aquellos procedimientos de elaboración de normas con rango de ley y reglamentos ya iniciados"
+    },
+    {
+      "nombre": "gobiernoAplicacionOrden",
+      "valor": [
+        24,
+        26
+      ],
+      "versión": "orden#pr@20190402",
+      "evidencia": "artículo 24 (actualmente artículo 26) de la Ley 50/1997"
+    },
+    {
+      "nombre": "subastaDestino",
+      "valor": 671,
+      "versión": "lcsp#a2-87@20180309",
+      "evidencia": "derecho que le atribuye el artículo 671 de la Ley 1/2000"
+    },
+    {
+      "nombre": "subastaDerechoAcreedorAlOrigen",
+      "valor": true,
+      "versión": "lec#a671@20151015",
+      "evidencia": "podrá el acreedor, en el plazo de los veinte días siguientes al del cierre de la subasta, pedir la adjudicación del bien"
+    },
+    {
+      "nombre": "subastaDerechoAcreedorAntes",
+      "valor": true,
+      "versión": "lec#a671@20151015",
+      "evidencia": "podrá el acreedor, en el plazo de los veinte días siguientes al del cierre de la subasta, pedir la adjudicación del bien"
+    },
+    {
+      "nombre": "subastaDerechoAcreedorAhora",
+      "valor": false,
+      "versión": "lec#a671@20250403",
+      "evidencia": "sin coincidencia: podrá el acreedor, en el plazo de los veinte días siguientes al del cierre de la subasta, pedir la adjudicación del bien"
+    },
+    {
+      "nombre": "subastaDesignaEjecutado",
+      "valor": true,
+      "versión": "lec#a671@20250403",
+      "evidencia": "el ejecutado, por sí o a propuesta del ejecutante, puede designar una persona"
+    },
+    {
+      "nombre": "subastaAlzamientoAInstancia",
+      "valor": true,
+      "versión": "lec#a671@20250403",
+      "evidencia": "a instancia del ejecutado, procederá al alzamiento del embargo"
+    },
+    {
+      "nombre": "subastaVigenciaLCSP",
+      "valor": 20180309,
+      "versión": "lcsp#a2-87@20180309",
+      "evidencia": "Atributo fecha_vigencia de la versión"
+    },
+    {
+      "nombre": "subastaVigenciaLECReforma",
+      "valor": 20250403,
+      "versión": "lec#a671@20250403",
+      "evidencia": "Atributo fecha_vigencia de la versión"
+    },
+    {
+      "nombre": "subastaVigenciaDT",
+      "valor": 20250403,
+      "versión": "lo#dt-9@20250403",
+      "evidencia": "Atributo fecha_vigencia de la versión"
+    },
+    {
+      "nombre": "subastaVigenciaLO",
+      "valor": 20250403,
+      "versión": "lo#df-38@20250403",
+      "evidencia": "Atributo fecha_vigencia de la versión"
+    },
+    {
+      "nombre": "subastaReforma671",
+      "valor": "Setenta y tres. Se modifica el artículo 671",
+      "versión": "lo#a2-4@20250403",
+      "evidencia": "Setenta y tres. Se modifica el artículo 671"
+    },
+    {
+      "nombre": "subastaCriterioDT",
+      "valor": "procedimientos incoados con posterioridad a su entrada en vigor",
+      "versión": "lo#dt-9@20250403",
+      "evidencia": "procedimientos incoados con posterioridad a su entrada en vigor"
+    },
+    {
+      "nombre": "subastaCadenciaEntrada",
+      "valor": "entrará en vigor a los tres meses de su publicación",
+      "versión": "lo#df-38@20250403",
+      "evidencia": "entrará en vigor a los tres meses de su publicación"
+    },
+    {
+      "nombre": "sindicaturaVigenciaOrigen",
+      "valor": 20030423,
+      "versión": "sindicatura#dfsegunda@20030423",
+      "evidencia": "Atributo fecha_vigencia de la versión"
+    },
+    {
+      "nombre": "sindicaturaCitaEstatal",
+      "valor": [
+        30,
+        1992
+      ],
+      "versión": "sindicatura#dfsegunda@20030423",
+      "evidencia": "Ley 30/1992, de 26 de noviembre"
+    },
+    {
+      "nombre": "sindicaturaCitaAutonomica",
+      "valor": [
+        2,
+        1995
+      ],
+      "versión": "sindicatura#dfsegunda@20030423",
+      "evidencia": "Ley del Principado de Asturias 2/1995, de 13 de marzo"
+    },
+    {
+      "nombre": "sindicaturaSupletoriaNoFiscalizadora",
+      "valor": true,
+      "versión": "sindicatura#dfsegunda@20030423",
+      "evidencia": "funciones no fiscalizadoras, serán de aplicación, en defecto de lo previsto en la presente Ley y sus normas de desarrollo"
+    },
+    {
+      "nombre": "sindicaturaFiscalizacionReglaSeparada",
+      "valor": true,
+      "versión": "sindicatura#dfsegunda@20030423",
+      "evidencia": "función fiscalizadora de la Sindicatura de Cuentas serán de aplicación con carácter supletorio las disposiciones contenidas en la Ley Orgánica 2/1982"
+    },
+    {
+      "nombre": "sindicaturaDerogada",
+      "valor": [
+        30,
+        1992
+      ],
+      "versión": "lpac#ddunica@20161002",
+      "evidencia": "a) Ley 30/1992, de 26 de noviembre"
+    },
+    {
+      "nombre": "sindicaturaFechaDerogacionGeneral",
+      "valor": 20161002,
+      "versión": "lpac#ddunica@20161002",
+      "evidencia": "Atributo fecha_vigencia de la versión"
+    },
+    {
+      "nombre": "sindicaturaSustitucionExpresa",
+      "valor": true,
+      "versión": "lpac#dfcuaa@20161002",
+      "evidencia": "se entenderán hechas a la Ley del Procedimiento Administrativo Común de las Administraciones Públicas o a la Ley de Régimen Jurídico del Sector Público, según corresponda"
+    },
+    {
+      "nombre": "sindicaturaFechaSustitucion",
+      "valor": 20161002,
+      "versión": "lpac#dfcuaa@20161002",
+      "evidencia": "Atributo fecha_vigencia de la versión"
+    },
+    {
+      "nombre": "sindicaturaReservaLPAC",
+      "valor": true,
+      "versión": "lpac#daquinta@20161002",
+      "evidencia": "instituciones autonómicas análogas al Tribunal de Cuentas y al Defensor del Pueblo, se regirá por lo previsto en su normativa específica"
+    },
+    {
+      "nombre": "sindicaturaReservaLRJSP",
+      "valor": true,
+      "versión": "lrjsp#davigesimosegunda@20161002",
+      "evidencia": "instituciones autonómicas análogas al Tribunal de Cuentas y al Defensor del Pueblo, se regirá por lo previsto en su normativa específica"
+    },
+    {
+      "nombre": "sindicaturaDTIniciados",
+      "valor": true,
+      "versión": "lpac#dttercera@20161002",
+      "evidencia": "procedimientos ya iniciados antes de la entrada en vigor de la Ley"
+    },
+    {
+      "nombre": "sindicaturaDTRecursos",
+      "valor": true,
+      "versión": "lpac#dttercera@20161002",
+      "evidencia": "actos y resoluciones dictados con posterioridad a la entrada en vigor de esta Ley se regirán, en cuanto al régimen de recursos"
+    }
+  ]
+}
