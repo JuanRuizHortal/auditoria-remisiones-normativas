@@ -14,6 +14,14 @@ El [informe de control de calidad](repertorio/control_calidad/INFORME_CONTROL_CA
 - **2.765 menciones externas numeradas** detectadas por el extractor. El seguimiento reúne **630 pasajes distintos** de las dos colas de revisión.
 - El informe resume **18 pasajes afectados en 16 filas**. Las fichas documentan también remisiones correctas, sustituciones expresas y excepciones temporales.
 
+## Origen del piloto e iniciativas comparables
+
+La inspiración directa del piloto fue el proyecto italiano *Dove Vanno I Nostri Soldi*. Su equipo examina remisiones a disposiciones derogadas y otros errores formales de la legislación italiana, y utiliza Lean para comprobar afirmaciones concretas sobre los textos. [Proyecto italiano dvns-law](https://github.com/dg996/dvns-law)
+
+En México, el proyecto *mexico-law* desarrolla una iniciativa comparable. Rastrea, entre otras anomalías, referencias a artículos suprimidos y prórrogas aprobadas después del vencimiento de un plazo. Sus análisis distinguen los avisos automáticos de los casos examinados individualmente. [Proyecto mexicano mexico-law](https://github.com/lexifina/mexico-law)
+
+Para el Estado y Asturias, cada ficha permite seguir la cita desde el artículo de origen hasta la disposición de destino y consultar la evidencia del dictamen. Cuando una reforma cambia el destino, examinamos si una regla de sustitución o una disposición transitoria resuelve la remisión y explicamos cuándo convendría actualizar el texto.
+
 ## Consultar y reproducir
 
 - [Índice de hallazgos](repertorio/INDICE_HALLAZGOS.md)

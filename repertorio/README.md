@@ -4,6 +4,14 @@ Corte jurídico del repertorio a 9 de diciembre de 2026.
 
 El [índice por norma](ampliacion_500/cotejo/INDICE_POR_NORMA.md) reúne las fichas del Estado y de Asturias y enlaza cada antecedente con la ficha principal. Para consultar la cobertura, los enlaces comprobados, las correcciones y las limitaciones, véase el [informe de control de calidad](control_calidad/INFORME_CONTROL_CALIDAD.md).
 
+## Origen del piloto e iniciativas comparables
+
+La inspiración directa del piloto fue el proyecto italiano *Dove Vanno I Nostri Soldi*. Su equipo examina remisiones a disposiciones derogadas y otros errores formales de la legislación italiana, y utiliza Lean para comprobar afirmaciones concretas sobre los textos. [Proyecto italiano dvns-law](https://github.com/dg996/dvns-law)
+
+En México, el proyecto *mexico-law* desarrolla una iniciativa comparable. Rastrea, entre otras anomalías, referencias a artículos suprimidos y prórrogas aprobadas después del vencimiento de un plazo. Sus análisis distinguen los avisos automáticos de los casos examinados individualmente. [Proyecto mexicano mexico-law](https://github.com/lexifina/mexico-law)
+
+Para el Estado y Asturias, cada ficha permite seguir la cita desde el artículo de origen hasta la disposición de destino y consultar la evidencia del dictamen. Cuando una reforma cambia el destino, examinamos si una regla de sustitución o una disposición transitoria resuelve la remisión y explicamos cuándo convendría actualizar el texto.
+
 ## Piloto inicial de 200 normas
 
 - `fichas/` conserva las doce remisiones que carecían de destino tras la primera ampliación y las fichas incorporadas en las revisiones posteriores.
