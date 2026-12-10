@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 369
 
+**Importancia: alta.**
+
+- **Qué dice la norma.** El pasaje remite a Ley 39/2006.
+- **Cuál es el problema.** Error. El anexo I del RD 174/2011 atribuye al artículo 26.2 de la Ley 39/2006 dos niveles por grado. El RDL 20/2012 eliminó los niveles para nuevas valoraciones y ordenó establecer intervalos de puntuación para grados.
+- **Qué cambia al aplicarla.** Se preservan las situaciones reconocidas conforme al régimen transitorio.
+
 `BOE-A-2011-3174:ani:9` · ANEXO I · corte de 9 de diciembre de 2026.
 
 **Error.** El anexo I del RD 174/2011 atribuye al artículo 26.2 de la Ley 39/2006 dos niveles por grado. El RDL 20/2012 eliminó los niveles para nuevas valoraciones y ordenó establecer intervalos de puntuación para grados. Se preservan las situaciones reconocidas conforme al régimen transitorio.

@@ -1,5 +1,11 @@
 # Prioridad 1 · posición 31
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La disposición final 2.ª de la Ley 35/2007 permitió ceder al otro progenitor o adoptante el cobro de la antigua prestación si cumplía su artículo 2.2.
+- **Cuál es el problema.** La cita conserva una función para situaciones anteriores o durante el paso de un régimen a otro. El RDL 8/2010 suprime el régimen de pago único en enero de 2011, con reserva transitoria para nacimientos o adopciones de 2010.
+- **Qué cambia al aplicarla.** Hay que situar el hecho o el expediente en el tiempo antes de escoger la redacción aplicable.
+
 `BOE-A-2007-19745:dfsegunda:28` · Disposición final segunda · corte de 9 de diciembre de 2026.
 
 **Historico.** La DF 2.ª de la Ley 35/2007 permitió ceder al otro progenitor o adoptante el cobro de la antigua prestación si cumplía su art. 2.2. El RDL 8/2010 suprime el régimen de pago único en enero de 2011, con reserva transitoria para nacimientos o adopciones de 2010.

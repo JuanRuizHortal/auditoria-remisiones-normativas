@@ -1,5 +1,11 @@
 # Invalidez y recursos de contratos de defensa
 
+**Importancia: alta.**
+
+- **Qué dice la norma.** El contenido de la notificación se vincula al recurso del antiguo artículo 310.
+- **Cuál es el problema.** Debe cotejarse con los artículos 44 y siguientes y 151 de la Ley 9/2017 y con las especialidades de defensa. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017.
+- **Qué cambia al aplicarla.** Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior.
+
 El contenido de la notificación se vincula al recurso del antiguo artículo 310. Debe cotejarse con los artículos 44 y siguientes y 151 de la Ley 9/2017 y con las especialidades de defensa. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017. Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior.
 
 - https://www.boe.es/buscar/act.php?id=BOE-A-2011-13239#a33

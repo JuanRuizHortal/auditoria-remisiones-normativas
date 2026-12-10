@@ -1,5 +1,11 @@
 # Las sanciones del personal estadístico del Principado remiten a la ley de función pública derogada
 
+**Importancia: alta.**
+
+- **Qué dice la norma.** La Ley asturiana de Estadística mantiene su reenvío a la Ley 3/1985 para la potestad sancionadora, las sanciones y sus plazos de prescripción respecto al personal del Principado.
+- **Cuál es el problema.** La Ley 2/2023 derogó aquella ley desde el 25 de abril de 2023 y sus artículos 143 a 146 contienen las reglas disciplinarias actuales.
+- **Qué cambia al aplicarla.** Conviene indicar el régimen vigente y preservar la aplicación temporal de las reglas sancionadoras.
+
 La Ley asturiana de Estadística mantiene su reenvío a la Ley 3/1985 para la potestad sancionadora, las sanciones y sus plazos de prescripción respecto al personal del Principado. La Ley 2/2023 derogó aquella ley desde el 25 de abril de 2023 y sus artículos 143 a 146 contienen las reglas disciplinarias actuales. Conviene indicar el régimen vigente y preservar la aplicación temporal de las reglas sancionadoras.
 
 - https://www.boe.es/buscar/act.php?id=BOE-A-2007-98#a5-10

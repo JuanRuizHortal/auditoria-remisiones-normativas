@@ -1,5 +1,11 @@
 # Prioridad 1 · posición 59
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La disposición final 4.ª de la LO 9/2013 condiciona la franquicia a la exención IGIC de avituallamiento del artículo 14.1.6.º de la Ley 20/1991.
+- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. Las modificaciones posteriores verificadas del artículo 14 afectan a numerales distintos.
+- **Qué cambia al aplicarla.** El 14.1.6.º sigue identificando el supuesto de los productos destinados a buques y aeronaves comprendidos en el precepto.
+
 `BOE-A-2013-13425:dfcuaa:1` · Disposición final cuarta · corte de 9 de diciembre de 2026.
 
 **Cambio irrelevante.** La DF 4.ª de la LO 9/2013 condiciona la franquicia a la exención IGIC de avituallamiento del art. 14.1.6.º de la Ley 20/1991. Las modificaciones posteriores verificadas del art. 14 afectan a numerales distintos. El 14.1.6.º sigue identificando el supuesto de los productos destinados a buques y aeronaves comprendidos en el precepto.

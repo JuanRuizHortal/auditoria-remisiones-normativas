@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 362
 
+**Importancia: media.** Antecedente de la ficha principal. Los tres puntos recogen su dictamen final.
+
+- **Qué dice la norma.** El pasaje remite a Ley 37/2007.
+- **Cuál es el problema.** Error. El artículo 8.2 del RD 1495/2011 cita las letras b y c del artículo 4.2 de la Ley 37/2007 para licencias-tipo y puesta a disposición previa solicitud.
+- **Qué cambia al aplicarla.** El RDL 24/2021 trasladó ambas al artículo 4.1.b y c.
+
 `BOE-A-2011-17560:a8:4` · Artículo 8 · corte de 9 de diciembre de 2026.
 
 **Error.** El artículo 8.3 del RD 1495/2011 cita el artículo 4.2.b de la Ley 37/2007 para la modalidad con licencias-tipo. Desde el RDL 24/2021, esa modalidad está en el artículo 4.1.b.

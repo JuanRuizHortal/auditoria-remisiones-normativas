@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 229
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** El artículo 24.2 de la Ley de la Sindicatura remite a los expertos comisionados de la letra c del artículo 5.1 al extender incompatibilidades.
+- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. La reforma de 2015 cambió la letra a y el apartado 4 sobre colaboración y multas coercitivas, conservando la letra c.
+- **Qué cambia al aplicarla.** El cotejo permite seguir la referencia para el supuesto que describe el pasaje.
+
 `BOE-A-2003-9510:a24:2` · Artículo 24 · corte de 9 de diciembre de 2026.
 
 **Cambio irrelevante.** El art. 24.2 de la Ley de la Sindicatura remite a los expertos comisionados de la letra c del art. 5.1 al extender incompatibilidades. La reforma de 2015 cambió la letra a y el apartado 4 sobre colaboración y multas coercitivas, conservando la letra c.

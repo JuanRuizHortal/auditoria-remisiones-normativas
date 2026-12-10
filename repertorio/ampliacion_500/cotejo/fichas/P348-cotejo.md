@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 348
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La orden contable identifica por sí misma a los fondos sin personalidad y la ley presupuestaria los conserva en el artículo 2.2.f.
+- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. Añadir la letra mejora la consulta de una referencia que conserva su función.
+- **Qué cambia al aplicarla.** La remisión conserva su función por su tenor y puede precisarse añadiendo la letra f.
+
 `BOE-A-2011-11945:pr-2:1` · Primero · corte de 9 de diciembre de 2026.
 
 **Correspondencia comprobada.** El punto primero.1 identifica expresamente los fondos sin personalidad en el ámbito de aplicación del plan contable. La nueva redacción del artículo 2 de la Ley General Presupuestaria mantiene los fondos en el apartado 2, letra f. El artículo 2.1 no los enumera por letras propias. La remisión conserva su función por su tenor y puede precisarse añadiendo la letra f.

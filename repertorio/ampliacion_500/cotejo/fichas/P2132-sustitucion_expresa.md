@@ -1,5 +1,11 @@
 # Referencias al procedimiento y al régimen jurídico común
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
+- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua.
+- **Qué cambia al aplicarla.** La disposición final cuarta de la Ley 39/2015 sustituye las referencias a Ley 30/1992 según se trate de procedimiento o régimen jurídico.
+
 La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
 
 ## BOE-A-2013-12887:a2:10

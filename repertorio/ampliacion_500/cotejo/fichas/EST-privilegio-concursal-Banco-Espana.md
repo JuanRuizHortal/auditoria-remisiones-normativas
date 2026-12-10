@@ -1,5 +1,11 @@
 # La referencia concursal en las garantías del Banco de España
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La disposición adicional 2 del TRLC redirige expresamente la cita y su artículo 280.4 regula el privilegio general correspondiente.
+- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua. La revisión temporal confirma la vía aplicable sin apreciar un obstáculo nuevo.
+- **Qué cambia al aplicarla.** La adicional segunda del refundido concursal ordena leer las remisiones en el precepto equivalente y éste se localiza en artículo 280.4.
+
 **Sustitución expresamente prevista.** La disposición adicional sexta, apartado cinco, de la Ley 13/1994 aún cita el artículo 91.4 de la Ley 22/2003 para el tramo de ciertas operaciones que quede sin satisfacer mediante la garantía. La disposición adicional segunda del Real Decreto Legislativo 1/2020 ordena leer las referencias a la Ley Concursal anterior como referencias a sus preceptos correspondientes en el texto refundido. La regla de privilegio general para créditos públicos se encuentra en el artículo 280.4. Conviene actualizar el número por claridad. Para un concurso concreto deben atenderse las reglas temporales y las condiciones del privilegio.
 
 El pasaje de la cola procede de la norma modificadora de 2005. Se verificó que la cita permanece en el precepto receptor.

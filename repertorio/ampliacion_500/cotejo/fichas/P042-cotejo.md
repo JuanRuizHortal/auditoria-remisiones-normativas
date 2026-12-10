@@ -1,5 +1,11 @@
 # Prioridad 1 · posición 42
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La disposición final 2.ª de la LO 2/2010 es la orden de reforma que en 2010 cambió el artículo 9.4 de la Ley 41/2002.
+- **Cuál es el problema.** La cita conserva una función para situaciones anteriores o durante el paso de un régimen a otro. La Ley 26/2011 cambió el 9.5 y la Ley 26/2015 dio nueva redacción a varios apartados, situando la regla especial de ensayos clínicos en el 9.5.
+- **Qué cambia al aplicarla.** La instrucción de 2010 sigue documentando cuál fue su destino en esa fecha.
+
 `BOE-A-2010-3514:dfsegunda:1` · Disposición final segunda · corte de 9 de diciembre de 2026.
 
 **Historico.** La DF 2.ª de la LO 2/2010 es la orden de reforma que en 2010 cambió el art. 9.4 de la Ley 41/2002. La Ley 26/2011 cambió el 9.5 y la Ley 26/2015 dio nueva redacción a varios apartados, situando la regla especial de ensayos clínicos en el 9.5. La instrucción de 2010 sigue documentando cuál fue su destino en esa fecha.

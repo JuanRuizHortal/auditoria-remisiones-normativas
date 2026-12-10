@@ -1,5 +1,11 @@
 # Prioridad 1 · posición 33
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La cita forma parte de una reforma histórica.
+- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua. El TRLC prevé sustitución expresa y el RD-ley 24/2021 regula la rescisión bajo condiciones y transición propias.
+- **Qué cambia al aplicarla.** La prioridad de recotejo refleja la complejidad histórica.
+
 `BOE-A-2007-21086:a12:7` · Artículo 12 · corte de 9 de diciembre de 2026.
 
 **Sustitucion expresa.** El art. 12.2 de la Ley 41/2007 introdujo la remisión en el art. 10 de la Ley 2/1981. La DA 2.ª del TRLC recondujo las remisiones a la Ley Concursal. Luego el RDL 24/2021 derogó la Ley 2/1981 y reguló expresamente la rescisión de activos de cobertura y la prueba de fraude con referencia al art. 226 TRLC, además de conservar supuestos transitorios de emisiones previas.

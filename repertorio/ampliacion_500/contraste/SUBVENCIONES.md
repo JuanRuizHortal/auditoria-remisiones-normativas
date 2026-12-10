@@ -1,5 +1,11 @@
 # Bases reguladoras de las subvenciones estatales · Artículo 17.1 de la Ley 38/2003
 
+**Importancia: media.**
+
+- **Qué dice la norma.** La cita desorienta sobre el procedimiento reglamentario y hay aplicación oficial del nuevo destino
+- **Cuál es el problema.** La referencia requiere leer conjuntamente el pasaje de origen y la disposición de destino.
+- **Qué cambia al aplicarla.** Para aplicar el precepto hay que tener en cuenta el alcance de la cita y la regla que documenta la ficha.
+
 **Control V2-0027. Remisión desactualizada por reordenación del título V de la Ley del Gobierno.** Corte del 9 de diciembre de 2026.
 
 - La redacción inicial del artículo 17.1, en vigor desde el 18 de febrero de 2004, remitía al artículo 24 de la Ley 50/1997 para el procedimiento de aprobación de las bases reguladoras mediante orden ministerial. El 24 regulaba entonces la elaboración de reglamentos. La alusión al artículo 24 conserva su literalidad en las tres ediciones del artículo 17 archivadas. [Publicación original de la Ley 38/2003](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2003-20977) · [Artículo 17 consolidado](https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a17) · [Texto original de la Ley del Gobierno](https://www.boe.es/eli/es/l/1997/11/27/50)

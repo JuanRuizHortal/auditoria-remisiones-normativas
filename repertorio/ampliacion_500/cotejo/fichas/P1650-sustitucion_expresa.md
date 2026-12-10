@@ -1,5 +1,11 @@
 # Lectura de las referencias tras la refundición de las leyes de discapacidad
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
+- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua.
+- **Qué cambia al aplicarla.** El arbitraje y la tutela judicial se regulan en los artículos 74 a 76 del texto refundido.
+
 La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
 
 ## BOE-A-2007-18476:a18:2

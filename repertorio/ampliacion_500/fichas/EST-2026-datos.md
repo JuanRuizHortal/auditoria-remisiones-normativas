@@ -1,5 +1,11 @@
 # El año del Reglamento General de Protección de Datos
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** El segundo párrafo cita el artículo 5 del Reglamento (UE) 2016/679 y le atribuye la fecha de 27 de abril de 2026.
+- **Cuál es el problema.** Hay un dato equivocado en la identificación de la norma o del precepto.
+- **Qué cambia al aplicarla.** Errata material identificable. Ley 4/2026, de 1 de octubre, disposición adicional octava.
+
 **Errata material identificable.** Ley 4/2026, de 1 de octubre, disposición adicional octava.
 
 El segundo párrafo cita el artículo 5 del Reglamento (UE) 2016/679 y le atribuye la fecha de 27 de abril de 2026.

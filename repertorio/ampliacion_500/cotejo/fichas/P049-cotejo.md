@@ -1,5 +1,11 @@
 # Prioridad 1 · posición 49
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La disposición final 3.ª de la Ley 33/2011 modificó el artículo 16.3 de la Ley 41/2002 en 2011.
+- **Cuál es el problema.** La cita conserva una función para situaciones anteriores o durante el paso de un régimen a otro. La LO 3/2018 dio después nueva redacción al mismo apartado y conservó la regla de acceso epidemiológico y sus garantías.
+- **Qué cambia al aplicarla.** La disposición modificativa de 2011 remite correctamente a la pieza que entonces alteró.
+
 `BOE-A-2011-15623:dftercera:1` · Disposición final tercera · corte de 9 de diciembre de 2026.
 
 **Historico.** La DF 3.ª de la Ley 33/2011 modificó el art. 16.3 de la Ley 41/2002 en 2011. La LO 3/2018 dio después nueva redacción al mismo apartado y conservó la regla de acceso epidemiológico y sus garantías. La disposición modificativa de 2011 remite correctamente a la pieza que entonces alteró.

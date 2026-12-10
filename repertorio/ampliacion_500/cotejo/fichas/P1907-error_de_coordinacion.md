@@ -1,5 +1,11 @@
 # Aptitud, solvencia y registros en contratos de defensa
 
+**Importancia: media.**
+
+- **Qué dice la norma.** Remite a los artículos 43 y siguientes de la Ley 30/2007 para determinar quién puede contratar.
+- **Cuál es el problema.** El marco actual de aptitud comienza en el artículo 65 de la Ley 9/2017 y debe aplicarse junto con la ley especial. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017.
+- **Qué cambia al aplicarla.** Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior.
+
 Remite a los artículos 43 y siguientes de la Ley 30/2007 para determinar quién puede contratar. El marco actual de aptitud comienza en el artículo 65 de la Ley 9/2017 y debe aplicarse junto con la ley especial. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017. Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior.
 
 - https://www.boe.es/buscar/act.php?id=BOE-A-2011-13239#a10

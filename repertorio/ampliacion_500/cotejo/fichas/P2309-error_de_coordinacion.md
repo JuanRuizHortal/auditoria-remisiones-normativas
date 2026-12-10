@@ -1,5 +1,11 @@
 # Tarifas de la FNMT remitidas al estatuto derogado de 1999
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La disposición adicional séptima sigue remitiendo al RD 1114/1999.
+- **Cuál es el problema.** La cita conserva una función para situaciones anteriores o durante el paso de un régimen a otro. El RD 51/2023 lo deroga y regula la competencia para aprobar tarifas y su cálculo a coste.
+- **Qué cambia al aplicarla.** Conviene actualizar la cita para las tarifas a las que se aplica la disposición.
+
 La DA séptima sigue remitiendo al RD 1114/1999. El RD 51/2023 lo deroga y regula la competencia para aprobar tarifas y su cálculo a coste. Conviene actualizar la cita para las tarifas a las que se aplica la disposición.
 
 - https://www.boe.es/buscar/act.php?id=BOE-A-2014-9467#daseptima

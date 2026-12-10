@@ -1,5 +1,11 @@
 # Lectura de las referencias tras la refundición de las leyes de discapacidad
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
+- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua.
+- **Qué cambia al aplicarla.** El artículo 74 del texto refundido conserva el sistema arbitral de igualdad de oportunidades y no discriminación por discapacidad.
+
 La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
 
 ## BOE-A-2006-21819:a1:1

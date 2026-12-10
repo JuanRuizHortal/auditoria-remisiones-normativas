@@ -1,5 +1,11 @@
 # En las facturas de gas falta un dígito en la remisión
 
+**Importancia: media.**
+
+- **Qué dice la norma.** Errata material. La disposición transitoria tercera, apartado 1, del Real Decreto-ley 18/2022 atribuye las letras m) y n) del artículo 53 al «Real Decreto 434/2002».
+- **Cuál es el problema.** La propia reforma identifica el destino de forma inequívoca. Su artículo 8 incorporó ambas letras al artículo 53.2 del Real Decreto 1434/2002, de 27 de diciembre. Coinciden la fecha, la materia y las dos letras. Historial. Disposición publicada el 19 de octubre de 2022, en vigor desde el día 20. El número sin el 1 inicial figura en el texto original y en el XML consolidado examinado el 9 de diciembre de 2026.
+- **Qué cambia al aplicarla.** Identificación consignada por el boletín: Real Decreto 1434/2002, de 27 de diciembre.
+
 **Errata material.** La disposición transitoria tercera, apartado 1, del Real Decreto-ley 18/2022 atribuye las letras m) y n) del artículo 53 al «Real Decreto 434/2002». La propia reforma identifica el destino de forma inequívoca. Su artículo 8 incorporó ambas letras al artículo 53.2 del Real Decreto **1434/2002**, de 27 de diciembre. Coinciden la fecha, la materia y las dos letras.
 
 **Historial.** Disposición publicada el 19 de octubre de 2022, en vigor desde el día 20. El número sin el 1 inicial figura en el texto original y en el XML consolidado examinado el 9 de diciembre de 2026.

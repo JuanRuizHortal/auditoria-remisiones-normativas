@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 217
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** El pasaje remite a artículo 5 de esta ley.
+- **Cuál es el problema.** Error rastreo. La segunda aparición del párrafo en a3:27 procede del bloque XML de redacción anterior. El rastreador recorrió sus párrafos anidados como si fueran normas vigentes y duplicó el a3:10.
+- **Qué cambia al aplicarla.** La referencia vigente a las reglas de administración del artículo 5 se examina en la ficha de a3:10.
+
 `BOE-A-2003-21053:a3:27` · Artículo 3 · corte de 9 de diciembre de 2026.
 
 **Error rastreo.** La segunda aparición del párrafo en a3:27 procede del bloque XML de redacción anterior. El rastreador recorrió sus párrafos anidados como si fueran normas vigentes y duplicó el a3:10. La referencia vigente a las reglas de administración del art. 5 se examina en la ficha de a3:10.

@@ -1,5 +1,11 @@
 # Notificaciones y comunicaciones en contratos de defensa
 
+**Importancia: media.**
+
+- **Qué dice la norma.** El precepto remite a las Leyes 11/2007 y 30/1992 para medio de notificación y rechazo.
+- **Cuál es el problema.** Ambas quedaron derogadas. El plazo especial de cinco días aparece fijado por la propia ley de defensa y no se sustituye sin examinar la relación entre normas. Conviene actualizar las referencias sobre la práctica y efectos de la notificación. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017.
+- **Qué cambia al aplicarla.** Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior.
+
 El precepto remite a las Leyes 11/2007 y 30/1992 para medio de notificación y rechazo. Ambas quedaron derogadas. El plazo especial de cinco días aparece fijado por la propia ley de defensa y no se sustituye sin examinar la relación entre normas. Conviene actualizar las referencias sobre la práctica y efectos de la notificación. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017. Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior.
 
 - https://www.boe.es/buscar/act.php?id=BOE-A-2011-13239#a33

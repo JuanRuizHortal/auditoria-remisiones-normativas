@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 224
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La disposición adicional 3.ª.1 de la Ley 44/2003 atribuye al Ministerio de Defensa la propuesta de plazas en centros militares y remite al artículo 22.5.
+- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. Las reformas cambiaron otros apartados, como la reserva, procedimiento electrónico y revisión de oferta.
+- **Qué cambia al aplicarla.** La propuesta y fijación de oferta siguen reguladas en el 22.5.
+
 `BOE-A-2003-21340:datercera:1` · Disposición adicional tercera · corte de 9 de diciembre de 2026.
 
 **Cambio irrelevante.** La DA 3.ª.1 de la Ley 44/2003 atribuye al Ministerio de Defensa la propuesta de plazas en centros militares y remite al art. 22.5. Las reformas cambiaron otros apartados, como la reserva, procedimiento electrónico y revisión de oferta. La propuesta y fijación de oferta siguen reguladas en el 22.5.

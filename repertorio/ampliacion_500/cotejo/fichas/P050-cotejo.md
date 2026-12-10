@@ -1,5 +1,11 @@
 # Prioridad 1 · posición 50
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** El pasaje remite a Ley 30/1992, Ley 37/2007.
+- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua. La disposición final 4.ª de la Ley 39/2015 reconduce expresamente al marco de procedimiento o régimen jurídico según la materia. Para acceso el artículo 13.d de la Ley 39/2015 remite a transparencia. El artículo 3.3.a de la Ley 37/2007 ya incorpora ese destino y su artículo 3.3 mantiene el catálogo de exclusiones actualizado.
+- **Qué cambia al aplicarla.** Para datos personales procede leer además el artículo 3.4 de la Ley 37/2007.
+
 `BOE-A-2011-17560:a2:1` · Artículo 2 · corte de 9 de diciembre de 2026.
 
 **Sustitucion expresa.** El art. 2.1 del RD 1495/2011 conserva el art. 37 de la Ley 30/1992. La DF 4.ª de la Ley 39/2015 reconduce expresamente al marco de procedimiento o régimen jurídico según la materia. Para acceso el art. 13.d de la Ley 39/2015 remite a transparencia. El art. 3.3.a de la Ley 37/2007 ya incorpora ese destino y su art. 3.3 mantiene el catálogo de exclusiones actualizado. Para datos personales procede leer además el art. 3.4 de la Ley 37/2007.

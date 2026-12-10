@@ -1,5 +1,11 @@
 # Lectura de las referencias tras la refundición de las leyes de discapacidad
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
+- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua.
+- **Qué cambia al aplicarla.** El refundido lleva los plazos de accesibilidad a su disposición adicional tercera y su cláusula de remisión desplaza la cita a los preceptos correspondientes sin reiniciar plazos ya cumplidos.
+
 La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
 
 ## BOE-A-2007-20785:a1:1

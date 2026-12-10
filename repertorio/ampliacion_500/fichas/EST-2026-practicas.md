@@ -1,5 +1,11 @@
 # El mes del decreto sobre prácticas no laborales
 
+**Importancia: baja.** Antecedente de la ficha principal. Los tres puntos recogen su dictamen final.
+
+- **Qué dice la norma.** El Real Decreto 1543/2011 sobre prácticas no laborales es de 31 de octubre.
+- **Cuál es el problema.** La disposición escribe 31 de diciembre.
+- **Qué cambia al aplicarla.** La disposición escribe 31 de diciembre. - Identificación consignada por el boletín: Real Decreto 1543/2011, de 31 de octubre.
+
 **Errata material identificable.** Ley 4/2026, de 1 de octubre, disposición adicional segunda.
 
 Al regular los acuerdos de prácticas en empresas, la disposición cita el Real Decreto 1543/2011 y lo fecha el 31 de diciembre.

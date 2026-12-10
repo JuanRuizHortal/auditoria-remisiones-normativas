@@ -1,5 +1,11 @@
 # Lectura de las referencias tras la refundición de las leyes de discapacidad
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
+- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua.
+- **Qué cambia al aplicarla.** La reserva de plazas del 7 por ciento se fija en la propia ley sanitaria.
+
 La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
 
 ## BOE-A-2003-21340:a22:4

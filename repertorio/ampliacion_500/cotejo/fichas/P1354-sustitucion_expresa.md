@@ -1,5 +1,11 @@
 # Correspondencia con el texto refundido de la Seguridad Social
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
+- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua.
+- **Qué cambia al aplicarla.** La protección social del trabajo a tiempo parcial se consulta en los artículos 245 a 248 del texto refundido vigente, con sus reformas, mientras que el artículo 60 de la ley de origen identifica el nombramiento estatutario.
+
 La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
 
 ## BOE-A-2003-23101:dadecimocuarta:1

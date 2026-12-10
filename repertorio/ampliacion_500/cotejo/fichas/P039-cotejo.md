@@ -1,5 +1,11 @@
 # Prioridad 1 · posición 39
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La reforma de 2008 explica las referencias históricas del reglamento de cotización.
+- **Cuál es el problema.** La cita conserva una función para situaciones anteriores o durante el paso de un régimen a otro. La versión actual del artículo 43 del RD 2064/1995 tiene redacción desde enero de 2023 por el RD-ley 13/2022.
+- **Qué cambia al aplicarla.** El pasaje auditado está en el acto modificador.
+
 `BOE-A-2008-14777:as:19` · Artículo segundo · corte de 9 de diciembre de 2026.
 
 **Referencia histórica.** El RD 1382/2008 introdujo en el art. 43.1 del RD 2064/1995 las remisiones a Ley 18/2007 y Decreto 2530/1970 para responsabilidad subsidiaria. La Ley 18/2007 pasó al TRLGSS y el RDL 13/2022 dio una redacción nueva al art. 43 desde enero de 2023 sin esas citas. El texto de 2008 es histórico.

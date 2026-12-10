@@ -1,5 +1,11 @@
 # HUNOSA y sus filiales · Disposición adicional 55.4 de la Ley 9/2017
 
+**Importancia: media.**
+
+- **Qué dice la norma.** La disposición sobre HUNOSA y sus filiales remite a dos artículos para determinar cuándo pueden recibir encargos como medios propios.
+- **Cuál es el problema.** El texto identifica la ley como 9/2007, aunque los artículos 32 y 33 sobre medios propios pertenecen a la Ley 9/2017 de Contratos del Sector Público.
+- **Qué cambia al aplicarla.** Para comprobar los requisitos de un encargo hay que consultar esos dos artículos de la Ley 9/2017. Buscar solo el año impreso conduce a otra ley.
+
 **Control R0575. Error material en el año, con discordancia entre dos textos consolidados.** Corte del 9 de diciembre de 2026.
 
 - El Real Decreto-ley 11/2020, disposición final 7.2, añadió la disposición con vigencia indefinida desde el 2 de abril de 2020. Su publicación original pone «9/2007» en el apartado 4. La corrección oficial del 9 de abril de 2020 rectificó la referencia interna del apartado 1 a la propia disposición adicional. El año del apartado 4 queda fuera de esa corrección. [Publicación del 1 de abril de 2020, pág. 27959](https://www.boe.es/eli/es/rdl/2020/03/31/11) · [Corrección oficial BOE-A-2020-4377](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-4377)

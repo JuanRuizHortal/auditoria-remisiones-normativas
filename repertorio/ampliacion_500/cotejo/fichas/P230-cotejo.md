@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 230
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** El artículo 38 de la Ley de la Sindicatura conserva la salvedad de la solicitud directa de colaboración del artículo 5.2 respecto del conducto institucional de Hacienda.
+- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. La Ley 3/2015 modificó la letra 5.1.a y el apartado 5.4 y conservó el 5.2.
+- **Qué cambia al aplicarla.** El cotejo permite seguir la referencia para el supuesto que describe el pasaje.
+
 `BOE-A-2003-9510:a38:1` · Artículo 38 · corte de 9 de diciembre de 2026.
 
 **Cambio irrelevante.** El art. 38 de la Ley de la Sindicatura conserva la salvedad de la solicitud directa de colaboración del art. 5.2 respecto del conducto institucional de Hacienda. La Ley 3/2015 modificó la letra 5.1.a y el apartado 5.4 y conservó el 5.2.

@@ -1,5 +1,11 @@
 # Prioridad 1 · posición 53
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** El artículo 9.1 del RD 106/2011 sigue llevando al artículo 5.5 de la Ley 2/2009, que conserva el folleto de precios, tarifas y gastos.
+- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. La Ley 5/2019 reescribió el artículo, cambió otro apartado sobre gastos de préstamos y mantuvo en el 5.5 el contenido del folleto, con ajustes de mayúsculas.
+- **Qué cambia al aplicarla.** El cotejo permite seguir la referencia para el supuesto que describe el pasaje.
+
 `BOE-A-2011-2618:a9:2` · Artículo 9 · corte de 9 de diciembre de 2026.
 
 **Cambio irrelevante.** El art. 9.1 del RD 106/2011 sigue llevando al art. 5.5 de la Ley 2/2009, que conserva el folleto de precios, tarifas y gastos. La Ley 5/2019 reescribió el artículo, cambió otro apartado sobre gastos de préstamos y mantuvo en el 5.5 el contenido del folleto, con ajustes de mayúsculas.

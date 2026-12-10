@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 198
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** El artículo 14.1.h LGS remite a la publicidad que debe dar el beneficiario a la financiación pública.
+- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. La Ley 15/2014 reordenó el artículo 18 e introdujo obligaciones de información y publicidad institucional, pero conservó literalmente la obligación que se invoca en el apartado 4.
+- **Qué cambia al aplicarla.** El cotejo permite seguir la referencia para el supuesto que describe el pasaje.
+
 `BOE-A-2003-20977:a14:10` · Artículo 14 · corte de 9 de diciembre de 2026.
 
 **Cambio irrelevante.** El art. 14.1.h LGS remite a la publicidad que debe dar el beneficiario a la financiación pública. La Ley 15/2014 reordenó el art. 18 e introdujo obligaciones de información y publicidad institucional, pero conservó literalmente la obligación que se invoca en el apartado 4.

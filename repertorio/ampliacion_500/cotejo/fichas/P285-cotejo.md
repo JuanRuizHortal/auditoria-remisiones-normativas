@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 285
 
+**Importancia: alta.**
+
+- **Qué dice la norma.** El pasaje remite a artículo 21.5 de esta Ley.
+- **Cuál es el problema.** Error. La disposición adicional sexta del Estatuto del trabajo autónomo sigue citando el artículo 21.5, suprimido en 2015.
+- **Qué cambia al aplicarla.** La regla de capacidad representativa territorial quedó en el 21.4 y los criterios generales en el 21.2.
+
 `BOE-A-2007-13409:dasexta:1` · Disposición adicional sexta · corte de 9 de diciembre de 2026.
 
 **Error.** La disposición adicional sexta del Estatuto del trabajo autónomo sigue citando el artículo 21.5, suprimido en 2015. La regla de capacidad representativa territorial quedó en el 21.4 y los criterios generales en el 21.2.

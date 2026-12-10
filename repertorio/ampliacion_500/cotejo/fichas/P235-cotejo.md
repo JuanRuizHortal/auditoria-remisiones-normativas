@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 235
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** El artículo 162.3 del TR urbanístico remite a la iniciativa preferente de los propietarios del artículo 160, cuyo plazo bajó de un año a tres meses y su posible prórroga de dos meses a uno.
+- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. La numeración y la facultad siguen siendo correctas, con plazos distintos para determinar cuándo procede el proyecto prioritario.
+- **Qué cambia al aplicarla.** El cotejo permite seguir la referencia para el supuesto que describe el pasaje.
+
 `BOE-A-2004-10070:a162:3` · Artículo 162 · corte de 9 de diciembre de 2026.
 
 **Cambio sustantivo sin error.** El art. 162.3 del TR urbanístico remite a la iniciativa preferente de los propietarios del art. 160, cuyo plazo bajó de un año a tres meses y su posible prórroga de dos meses a uno. La numeración y la facultad siguen siendo correctas, con plazos distintos para determinar cuándo procede el proyecto prioritario.

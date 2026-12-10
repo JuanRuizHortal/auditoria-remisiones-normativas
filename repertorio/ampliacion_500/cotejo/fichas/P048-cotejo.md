@@ -1,5 +1,11 @@
 # Prioridad 1 · posición 48
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** El artículo 41 de la Ley 33/2011 sigue llevando al artículo 16.3 de la Ley 41/2002 para acceso a historias clínicas por epidemiología o salud pública.
+- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. La disposición final 9.ª de LO 3/2018 actualizó protección de datos e investigación y mantuvo la regla específica sobre acceso a identificadores para prevenir riesgo grave, previa motivación y secreto.
+- **Qué cambia al aplicarla.** El cotejo permite seguir la referencia para el supuesto que describe el pasaje.
+
 `BOE-A-2011-15623:a41:4` · Artículo 41 · corte de 9 de diciembre de 2026.
 
 **Cambio sustantivo sin error.** El art. 41 de la Ley 33/2011 sigue llevando al art. 16.3 de la Ley 41/2002 para acceso a historias clínicas por epidemiología o salud pública. La DF 9.ª de LO 3/2018 actualizó protección de datos e investigación y mantuvo la regla específica sobre acceso a identificadores para prevenir riesgo grave, previa motivación y secreto.

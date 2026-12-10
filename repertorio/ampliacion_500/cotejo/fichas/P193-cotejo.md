@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 193
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** El artículo 73.1.a identifica como titulares presuntos a quienes presentan la declaración responsable del artículo 25 o figuran en la autorización o habilitación.
+- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. La nueva redacción del artículo 25 sigue regulando esa declaración de inicio y la autorización previa excepcional.
+- **Qué cambia al aplicarla.** El cotejo permite seguir la referencia para el supuesto que describe el pasaje.
+
 `BOE-A-2001-16538:a73:2` · Artículo 73 · corte de 9 de diciembre de 2026.
 
 **Cambio sustantivo sin error.** El art. 73.1.a identifica como titulares presuntos a quienes presentan la declaración responsable del art. 25 o figuran en la autorización o habilitación. La nueva redacción del art. 25 sigue regulando esa declaración de inicio y la autorización previa excepcional.

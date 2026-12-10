@@ -1,5 +1,11 @@
 # Referencias al procedimiento y al régimen jurídico común
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
+- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua.
+- **Qué cambia al aplicarla.** La exigibilidad de soporte papel debe encajarse con el uso de medios electrónicos del artículo 14 y con el régimen transitorio del procedimiento de acreditación.
+
 La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
 
 ## BOE-A-2005-3650:oc:2

@@ -1,5 +1,11 @@
 # La convocatoria de innovación pesquera remite al apartado equivocado para la concurrencia competitiva
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La disposición adicional primera cita artículo 1.2, que identifica el componente e inversión del Plan de Recuperación.
+- **Cuál es el problema.** El régimen de concurrencia competitiva figura expresamente en el artículo 1.4.
+- **Qué cambia al aplicarla.** Conviene corregir el número al referenciar el fundamento del régimen de concesión.
+
 La disposición adicional única cita el artículo 1.2, que identifica el componente e inversión del Plan de Recuperación. El régimen de concurrencia competitiva figura expresamente en el artículo 1.4. Conviene corregir el número al referenciar el fundamento del régimen de concesión.
 
 - https://www.boe.es/buscar/act.php?id=BOE-A-2021-13263#da

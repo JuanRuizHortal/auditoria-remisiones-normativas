@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 216
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** El artículo 3.3.b de la Ley 41/2003 exige consignar reglas de administración y designación en el acto constitutivo conforme al artículo 5.
+- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. Desde la Ley 8/2021 el artículo 5 mantiene la materia y la adapta a apoyos y salvaguardas en el documento o por la autoridad judicial.
+- **Qué cambia al aplicarla.** El cotejo permite seguir la referencia para el supuesto que describe el pasaje.
+
 `BOE-A-2003-21053:a3:10` · Artículo 3 · corte de 9 de diciembre de 2026.
 
 **Cambio sustantivo sin error.** El art. 3.3.b de la Ley 41/2003 exige consignar reglas de administración y designación en el acto constitutivo conforme al art. 5. Desde la Ley 8/2021 el art. 5 mantiene la materia y la adapta a apoyos y salvaguardas en el documento o por la autoridad judicial.

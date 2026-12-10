@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 186
 
+**Importancia: indeterminada.**
+
+- **Qué dice la norma.** El artículo 41.2 puede incorporar el procedimiento del artículo 43.2.
+- **Cuál es el problema.** Las fuentes permiten localizar la cita, pero dejan abierta su interpretación. El artículo 43.1 reserva literalmente los suplentes a las vacantes anticipadas y se carece de criterio oficial sobre su uso en renovaciones ordinarias.
+- **Qué cambia al aplicarla.** La ficha debe conservar que no se ha acreditado un criterio oficial sobre la extensión a suplentes en renovaciones ordinarias.
+
 `BOE-A-2000-15424:a41:2` · Artículo 41 · corte de 9 de diciembre de 2026.
 
 **Duda.** El art. 41.2 de la Ley asturiana de cajas remite al art. 43 para el modo de nombramiento por renovación. El art. 43 regula vacantes anticipadas y desde 2010 exige suplente específico. Su apartado 2 conserva nombramiento por el Consejo y ratificación por la Asamblea. Queda abierta la extensión de las reglas de suplencia a renovaciones ordinarias, pues la remisión no identifica el apartado.

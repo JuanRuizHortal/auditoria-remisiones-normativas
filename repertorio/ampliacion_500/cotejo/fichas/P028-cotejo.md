@@ -1,5 +1,11 @@
 # Prioridad 1 · posición 28
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La disposición final 1.ª de la Ley 35/2007 dio al artículo 81 bis.3 de la Ley del IRPF la incompatibilidad con la prestación del artículo 3.b.
+- **Cuál es el problema.** La cita conserva una función para situaciones anteriores o durante el paso de un régimen a otro. El RDL 8/2010 suprimió ambos regímenes con efectos de enero de 2011 y conservó el supuesto transitorio de nacimientos o adopciones de 2010 con inscripción antes del 31 de enero de 2011.
+- **Qué cambia al aplicarla.** La posterior reutilización de 81 bis trata deducciones distintas.
+
 `BOE-A-2007-19745:dfprimera:11` · Disposición final primera · corte de 9 de diciembre de 2026.
 
 **Historico.** La DF 1.ª de la Ley 35/2007 dio al art. 81 bis.3 de la Ley del IRPF la incompatibilidad con la prestación del art. 3.b. El RDL 8/2010 suprimió ambos regímenes con efectos de enero de 2011 y conservó el supuesto transitorio de nacimientos o adopciones de 2010 con inscripción antes del 31 de enero de 2011. La posterior reutilización de 81 bis trata deducciones distintas.

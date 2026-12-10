@@ -1,5 +1,11 @@
 # Referencias al procedimiento y al régimen jurídico común
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
+- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua.
+- **Qué cambia al aplicarla.** El plazo de seis meses permanece en la regulación especial de designación de coordinador.
+
 La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
 
 ## BOE-A-2014-508:a5:7

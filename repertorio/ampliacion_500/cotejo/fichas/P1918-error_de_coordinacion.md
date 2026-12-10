@@ -1,5 +1,11 @@
 # Régimen de la antigua colaboración público-privada en defensa
 
+**Importancia: media.**
+
+- **Qué dice la norma.** El régimen de los antiguos contratos de colaboración público-privada se definía por la prestación principal mediante el artículo 289 de la Ley 30/2007.
+- **Cuál es el problema.** La Ley 9/2017 ya no contiene esa categoría contractual autónoma. La clasificación de una operación nueva exige atender a su contenido y a la normativa especial. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017.
+- **Qué cambia al aplicarla.** Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior.
+
 El régimen de los antiguos contratos de colaboración público-privada se definía por la prestación principal mediante el artículo 289 de la Ley 30/2007. La Ley 9/2017 ya no contiene esa categoría contractual autónoma. La clasificación de una operación nueva exige atender a su contenido y a la normativa especial. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017. Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior.
 
 - https://www.boe.es/buscar/act.php?id=BOE-A-2011-13239#a2

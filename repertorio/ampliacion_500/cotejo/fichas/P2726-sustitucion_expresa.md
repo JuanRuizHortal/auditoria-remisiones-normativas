@@ -1,5 +1,11 @@
 # Régimen de incompatibilidades de Sindicatura de Cuentas y Consejo Consultivo de Asturias
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La disposición adicional única.2 de la Ley 8/2018 reconduce expresamente al título II de esa ley las referencias de las leyes de Sindicatura y Consejo Consultivo al artículo 4 de la Ley de Incompatibilidades de 1995 para los cargos enumerados.
+- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua. El precepto documenta el cambio previsto y su alcance personal preciso.
+- **Qué cambia al aplicarla.** Se circunscribe a Síndicos, Presidente y vocales del Consejo Consultivo y titulares de las Secretarías Generales.
+
 La DA única.2 de la Ley 8/2018 reconduce expresamente al título II de esa ley las referencias de las leyes de Sindicatura y Consejo Consultivo al artículo 4 de la Ley de Incompatibilidades de 1995 para los cargos enumerados. El precepto documenta el cambio previsto y su alcance personal preciso.
 
 - https://www.boe.es/buscar/act.php?id=BOE-A-2018-14293#da

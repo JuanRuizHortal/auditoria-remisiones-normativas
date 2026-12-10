@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 180
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** El artículo 67 bis sigue remitiendo correctamente al artículo 38 LGS para el interés de demora.
+- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. Los avisos del XML remiten a valores fijados en leyes presupuestarias para ejercicios concretos.
+- **Qué cambia al aplicarla.** Hay que aplicar el tipo pertinente al período, pues las notas históricas no fijan por sí solas el tipo actual.
+
 `BOE-A-1998-23234:a67bis:1` · Artículo 67 bis · corte de 9 de diciembre de 2026.
 
 **Cambio sustantivo sin error.** El art. 67 bis sigue remitiendo correctamente al art. 38 LGS para el interés de demora. Los avisos del XML remiten a valores fijados en leyes presupuestarias para ejercicios concretos. Hay que aplicar el tipo pertinente al período, pues las notas históricas no fijan por sí solas el tipo actual.

@@ -1,5 +1,11 @@
 # Prioridad 1 · posición 23
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La reforma de 2010 del artículo 9 de la Ley 41/2002 afectó al apartado 4.
+- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. Las reformas posteriores del artículo y el paso del artículo 60.5 al texto refundido de medicamentos mantienen localizable el apartado 9.2, relativo a intervenciones indispensables sin consentimiento en los casos legales.
+- **Qué cambia al aplicarla.** El cotejo permite seguir la referencia para el supuesto que describe el pasaje.
+
 `BOE-A-2006-13554:a60:6` · Artículo 60 · corte de 9 de diciembre de 2026.
 
 **Cambio irrelevante.** La reforma de 2010 del art. 9 de la Ley 41/2002 afectó al apartado 4. Las reformas posteriores del artículo y el paso del art. 60.5 al texto refundido de medicamentos mantienen localizable el apartado 9.2, relativo a intervenciones indispensables sin consentimiento en los casos legales.

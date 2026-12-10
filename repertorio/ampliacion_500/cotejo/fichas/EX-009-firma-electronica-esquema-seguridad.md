@@ -1,5 +1,11 @@
 # Firma electrónica. Referencia al Esquema Nacional de Seguridad derogado
 
+**Importancia: media.**
+
+- **Qué dice la norma.** El artículo 29.4 exige a determinados sistemas de firma ajustarse al RD 3/2010.
+- **Cuál es el problema.** El RD 311/2022 lo derogó y aprobó el Esquema Nacional de Seguridad actual, con una disposición transitoria para la adecuación de sistemas. Conviene actualizar la referencia para que el precepto identifique los requisitos vigentes.
+- **Qué cambia al aplicarla.** La actualización de la cita al esquema de seguridad es independiente de la sustitución del régimen de autorización previa por comunicación previa.
+
 **Pasaje:** RD 203/2021, artículo 29.4. Hallazgo contextual fuera de la cola inicial.
 
 El artículo 29.4 exige a determinados sistemas de firma ajustarse al RD 3/2010. El RD 311/2022 lo derogó y aprobó el Esquema Nacional de Seguridad actual, con una disposición transitoria para la adecuación de sistemas. Conviene actualizar la referencia para que el precepto identifique los requisitos vigentes. La actualización de la cita al esquema de seguridad es independiente de la sustitución del régimen de autorización previa por comunicación previa.

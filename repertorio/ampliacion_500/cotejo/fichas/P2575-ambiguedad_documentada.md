@@ -1,5 +1,11 @@
 # Dietas de ayudas pesqueras referidas a grupos de personal y a instrucciones de 2008
 
+**Importancia: indeterminada.**
+
+- **Qué dice la norma.** La resolución presupuestaria de 2008 y las tablas de dietas del RD 462/2002 son identificables.
+- **Cuál es el problema.** Las fuentes permiten localizar la cita, pero dejan abierta su interpretación. Sigue sin acreditarse qué equivalencia de grupos y cuantías quiso incorporar el concedente.
+- **Qué cambia al aplicarla.** Falta un criterio acreditado del órgano concedente sobre la equivalencia precisa que quiso incorporar al citar también la resolución de nóminas.
+
 Las bases remiten al RD 462/2002 para el grupo y límite de dietas, junto a unas instrucciones de nómina de 2008 cuyo título menciona la Ley 7/2007 derogada. La remisión conserva una posible función de equivalencia de grupos y no acredita que se deban usar importes salariales de 2008. Conviene precisar en las bases qué tabla de equivalencia y cuantías se aplican al justificar gastos actuales.
 
 - https://www.boe.es/buscar/act.php?id=BOE-A-2017-12663#an

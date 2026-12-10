@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 179
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** El artículo 67 exige acuerdo del Consejo de Gobierno para conceder subvenciones cuya cuantía sitúe allí la autorización del gasto conforme al artículo 41.
+- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. Este último conserva el reparto de competencias por cuantía y desde 2022 añade una excepción para gastos de contratación de emergencia.
+- **Qué cambia al aplicarla.** El cotejo permite seguir la referencia para el supuesto que describe el pasaje.
+
 `BOE-A-1998-23234:a67:7` · Artículo 67 · corte de 9 de diciembre de 2026.
 
 **Cambio sustantivo sin error.** El art. 67 exige acuerdo del Consejo de Gobierno para conceder subvenciones cuya cuantía sitúe allí la autorización del gasto conforme al art. 41. Este último conserva el reparto de competencias por cuantía y desde 2022 añade una excepción para gastos de contratación de emergencia.

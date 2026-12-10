@@ -1,5 +1,11 @@
 # Correspondencia con el texto refundido de puertos y marina mercante
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
+- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua.
+- **Qué cambia al aplicarla.** Para las líneas regulares se conserva la distinción entre fijación de obligaciones y autorización.
+
 La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
 
 ## BOE-A-2007-20272:a11:2

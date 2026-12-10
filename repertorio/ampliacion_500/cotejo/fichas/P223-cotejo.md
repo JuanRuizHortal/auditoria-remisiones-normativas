@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 223
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La disposición adicional 1.ª.3 de la Ley 44/2003 remite al artículo 20 para aplicar la relación laboral especial cuando la formación en áreas de capacitación específica del artículo 25 se hace en residencia.
+- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. En 2007 cambia la incompatibilidad del artículo 20.3.a sin desplazar el sistema de residencia del artículo citado.
+- **Qué cambia al aplicarla.** El cotejo permite seguir la referencia para el supuesto que describe el pasaje.
+
 `BOE-A-2003-21340:daprimera:4` · Disposición adicional primera · corte de 9 de diciembre de 2026.
 
 **Cambio sustantivo sin error.** La DA 1.ª.3 de la Ley 44/2003 remite al art. 20 para aplicar la relación laboral especial cuando la formación en áreas de capacitación específica del art. 25 se hace en residencia. En 2007 cambia la incompatibilidad del art. 20.3.a sin desplazar el sistema de residencia del artículo citado.

@@ -1,5 +1,11 @@
 # Ámbito y supletoriedad de la ley especial de contratos de defensa
 
+**Importancia: media.**
+
+- **Qué dice la norma.** El ámbito subjetivo de administraciones se remite al antiguo artículo 3.2.
+- **Cuál es el problema.** La Ley 9/2017 determina hoy el ámbito subjetivo en el artículo 3, que debe contrastarse con el perímetro especial de la Ley 24/2011. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017.
+- **Qué cambia al aplicarla.** Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior.
+
 El ámbito subjetivo de administraciones se remite al antiguo artículo 3.2. La Ley 9/2017 determina hoy el ámbito subjetivo en el artículo 3, que debe contrastarse con el perímetro especial de la Ley 24/2011. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017. Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior.
 
 - https://www.boe.es/buscar/act.php?id=BOE-A-2011-13239#a3

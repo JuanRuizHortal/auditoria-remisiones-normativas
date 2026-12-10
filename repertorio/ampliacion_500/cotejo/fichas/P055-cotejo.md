@@ -1,5 +1,11 @@
 # Prioridad 1 · posición 55
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** El artículo 11.1 del RD 778/2012 exige comunicación de la autoridad del Estado de origen para que una entidad de dinero electrónico opere en España.
+- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. La Ley 11/2023 modificó el apartado 22.1 del RDL 19/2018 para operación saliente, y el 22.2 citado para operación entrante sigue en su mismo sitio.
+- **Qué cambia al aplicarla.** El cotejo permite seguir la referencia para el supuesto que describe el pasaje.
+
 `BOE-A-2012-5993:a11:1` · Artículo 11 · corte de 9 de diciembre de 2026.
 
 **Cambio irrelevante.** El art. 11.1 del RD 778/2012 exige comunicación de la autoridad del Estado de origen para que una entidad de dinero electrónico opere en España. La Ley 11/2023 modificó el apartado 22.1 del RDL 19/2018 para operación saliente, y el 22.2 citado para operación entrante sigue en su mismo sitio.

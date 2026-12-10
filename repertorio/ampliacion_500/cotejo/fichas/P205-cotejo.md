@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 205
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** El artículo 29.7.a LGS sigue excluyendo de contratación a quienes estén incursos en prohibiciones del artículo 13.
+- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. El RDL 6/2010 cambió la regla concursal y las reformas posteriores actualizaron condenas e incompatibilidades y añadieron el artículo 13.3 bis sobre morosidad.
+- **Qué cambia al aplicarla.** Se mantiene la remisión al conjunto aplicable de prohibiciones.
+
 `BOE-A-2003-20977:a29:11` · Artículo 29 · corte de 9 de diciembre de 2026.
 
 **Cambio sustantivo sin error.** El art. 29.7.a LGS sigue excluyendo de contratación a quienes estén incursos en prohibiciones del art. 13. El RDL 6/2010 cambió la regla concursal y las reformas posteriores actualizaron condenas e incompatibilidades y añadieron el art. 13.3 bis sobre morosidad. Se mantiene la remisión al conjunto aplicable de prohibiciones.

@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 227
 
+**Importancia: media.**
+
+- **Qué dice la norma.** El pasaje remite a Ley 9/1987.
+- **Cuál es el problema.** Error. El artículo 11.4 del Estatuto Marco sanitario conserva el artículo 31.3 de la Ley 9/1987 al describir la convocatoria y frecuencia de las reuniones del Foro Marco y el artículo 32 para la materia negociable. El EBEP derogó ambos, y la disposición transitoria 5.ª del texto refundido no los reserva. Debe actualizarse la referencia para que el lector llegue al marco general de los artículos 33 a 38 del TR del EBEP.
+- **Qué cambia al aplicarla.** El artículo 11.4 retiene sus reglas propias de convocatoria.
+
 `BOE-A-2003-23101:a11:5` · Artículo 11 · corte de 9 de diciembre de 2026.
 
 **Error.** El art. 11.4 del Estatuto Marco sanitario conserva el art. 31.3 de la Ley 9/1987 al describir la convocatoria y frecuencia de las reuniones del Foro Marco y el art. 32 para la materia negociable. El EBEP derogó ambos, y la DT 5.ª del texto refundido no los reserva. Debe actualizarse la referencia para que el lector llegue al marco general de los arts. 33 a 38 del TR del EBEP. El art. 11.4 retiene sus reglas propias de convocatoria.

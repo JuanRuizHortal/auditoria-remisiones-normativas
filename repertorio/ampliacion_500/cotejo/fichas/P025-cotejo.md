@@ -1,5 +1,11 @@
 # Prioridad 1 · posición 25
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** Las leyes presupuestarias suspendieron temporalmente el primer párrafo del artículo 32.3.
+- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. La Ley 4/2026 reescribió el artículo y amplió su garantía de financiación, conservando el artículo 32 como destino del régimen de financiación que la disposición adicional 2.ª toma para cupo vasco y aportación navarra.
+- **Qué cambia al aplicarla.** El cotejo permite seguir la referencia para el supuesto que describe el pasaje.
+
 `BOE-A-2006-21990:dasegunda:1` · Disposición adicional segunda · corte de 9 de diciembre de 2026.
 
 **Cambio sustantivo sin error.** Las leyes presupuestarias suspendieron temporalmente el primer párrafo del art. 32.3. La Ley 4/2026 reescribió el artículo y amplió su garantía de financiación, conservando el art. 32 como destino del régimen de financiación que la DA 2.ª toma para cupo vasco y aportación navarra.

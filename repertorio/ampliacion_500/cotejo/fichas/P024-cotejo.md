@@ -1,5 +1,11 @@
 # Prioridad 1 · posición 24
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La disposición adicional 1.ª remite al artículo 9 de la Ley 39/2006 para financiar el nivel mínimo garantizado.
+- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. El RDL 20/2012 mantuvo ese objeto y cambió los criterios de determinación y asignación del nivel mínimo.
+- **Qué cambia al aplicarla.** El artículo 9.2 siguió atribuyendo su financiación a la AGE.
+
 `BOE-A-2006-21990:daprimera:1` · Disposición adicional primera · corte de 9 de diciembre de 2026.
 
 **Cambio sustantivo sin error.** La DA 1.ª remite al art. 9 de la Ley 39/2006 para financiar el nivel mínimo garantizado. El RDL 20/2012 mantuvo ese objeto y cambió los criterios de determinación y asignación del nivel mínimo. El art. 9.2 siguió atribuyendo su financiación a la AGE.

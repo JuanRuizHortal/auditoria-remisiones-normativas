@@ -1,5 +1,11 @@
 # Dos boletines, dos números distintos para la misma ley asturiana
 
+**Importancia: media.**
+
+- **Qué dice la norma.** La disposición derogatoria de la Ley asturiana 2/1995 identifica la ley que convalidó la norma de 1982.
+- **Cuál es el problema.** El BOPA publicó «Ley 9/1983». En el mismo pasaje, el BOE imprimió «Ley 91/1983».
+- **Qué cambia al aplicarla.** Para consultar la convalidación hay que buscar la Ley 9/1983. La discrepancia afecta al número de ese antecedente; la ley derogada se identifica expresamente como Ley 1/1982.
+
 **Clasificación.** Errata material confirmada en la reproducción estatal de una ley autonómica. Prioridad documental. Disposición derogatoria de la Ley del Principado de Asturias 2/1995. Corte del corpus, 9 de diciembre de 2026.
 
 **Qué se publicó.** La página 2617 del BOPA de 15 de marzo de 1995 identifica la ley de convalidación como «Ley 9/1983». En la misma frase, la página 12885 del BOE de 4 de mayo de 1995 imprime «Ley 91/1983». El BOE consolidado conserva esa cifra. Se cotejaron visualmente ambos impresos. El propio preámbulo de la reproducción estatal y el título de la ley de convalidación confirman el número 9.

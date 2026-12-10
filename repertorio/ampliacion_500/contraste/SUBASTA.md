@@ -1,5 +1,11 @@
 # Subasta desierta de una concesión de obras · Artículo 275.3 de la Ley 9/2017
 
+**Importancia: alta.**
+
+- **Qué dice la norma.** El artículo 275.3 de la Ley de Contratos regula qué puede hacer la Administración si queda desierta la subasta de una concesión hipotecada. Antes de decidir, debe tener en cuenta si el acreedor autorizado ejerce el derecho al que remite el artículo 671 de la Ley de Enjuiciamiento Civil.
+- **Cuál es el problema.** Cuando se aprobó la Ley de Contratos, el artículo 671 permitía al acreedor pedir por iniciativa propia que se le adjudicara el bien. La reforma de 2025 cambió esa regla sin actualizar la remisión de la Ley de Contratos.
+- **Qué cambia al aplicarla.** Primero hay que comprobar cuándo comenzó el procedimiento. Si le corresponde la redacción nueva, el acreedor puede proponer un adjudicatario al ejecutado, que es quien puede designarlo. La antigua facultad de pedir directamente la adjudicación ya no se deduce del 671. El resultado concreto depende también de las reglas de la concesión.
+
 **Control V2-0302. Cambio del contenido de la remisión por reforma de la Ley de Enjuiciamiento Civil.** Corte del 9 de diciembre de 2026.
 
 - El artículo 275.2 regula la autorización administrativa a participantes y eventuales adjudicatarios. El 275.3, vigente desde el 9 de marzo de 2018, prevé la actuación de la Administración concedente si la subasta queda desierta o falta un interesado autorizado y el acreedor hipotecario autorizado, en su caso, no ejercita el derecho al que remite el artículo 671 de la Ley 1/2000. Cuando entró en vigor la LCSP, el artículo 671 permitía al acreedor de una subasta sin postores solicitar por iniciativa propia la adjudicación dentro de los veinte días siguientes al cierre. [Ley 9/2017, art. 275](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-87) · [LEC, art. 671, redacción de aplicación en 2018](https://www.boe.es/buscar/act.php?id=BOE-A-2000-323&p=20180309#a671)

@@ -1,5 +1,11 @@
 # Lectura de las referencias tras la refundición de las leyes de discapacidad
 
+**Importancia: media.**
+
+- **Qué dice la norma.** El destino del servicio de atención accesible cambió del artículo 104 del RD 424/2005 al artículo 26 del RD 899/2009.
+- **Cuál es el problema.** El refundido de discapacidad sí prevé sustitución de la referencia separada a la Ley 51/2003.
+- **Qué cambia al aplicarla.** Para aplicar el precepto hay que tener en cuenta el alcance de la cita y la regla que documenta la ficha.
+
 La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
 
 ## BOE-A-2007-19968:a3:1

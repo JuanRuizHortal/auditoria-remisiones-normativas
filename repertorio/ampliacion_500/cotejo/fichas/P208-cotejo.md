@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 208
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** El artículo 37.1.d LGS mantiene la causa de reintegro por incumplir la publicidad de la financiación pública.
+- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. La Ley 15/2014 reordenó el artículo 18 y conservó en su apartado 4 la obligación a la que remite 37.1.d.
+- **Qué cambia al aplicarla.** El cotejo permite seguir la referencia para el supuesto que describe el pasaje.
+
 `BOE-A-2003-20977:a37:5` · Artículo 37 · corte de 9 de diciembre de 2026.
 
 **Cambio irrelevante.** El art. 37.1.d LGS mantiene la causa de reintegro por incumplir la publicidad de la financiación pública. La Ley 15/2014 reordenó el art. 18 y conservó en su apartado 4 la obligación a la que remite 37.1.d.

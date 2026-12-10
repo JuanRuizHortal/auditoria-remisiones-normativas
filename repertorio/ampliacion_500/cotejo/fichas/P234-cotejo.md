@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 234
 
+**Importancia: alta.**
+
+- **Qué dice la norma.** El pasaje remite a artículo 132 de este Texto Refundido, artículo 134 de este mismo Texto.
+- **Cuál es el problema.** Error. El artículo 135.2 del TR urbanístico asturiano conserva que se puede pedir autorización extraordinaria al Consejo de Gobierno en los términos del artículo 134. En 2004 se cambió al titular de la Consejería competente el artículo 134.2, dejando además la mención al Consejo de Gobierno para el silencio del 134.5. Hay que coordinar el órgano ante el que se tramita y resuelve.
+- **Qué cambia al aplicarla.** El artículo 132 sigue vigente como destino para el procedimiento ordinario.
+
 `BOE-A-2004-10070:a135:5` · Artículo 135 · corte de 9 de diciembre de 2026.
 
 **Error.** El art. 135.2 del TR urbanístico asturiano conserva que se puede pedir autorización extraordinaria al Consejo de Gobierno en los términos del art. 134. En 2004 se cambió al titular de la Consejería competente el art. 134.2, dejando además la mención al Consejo de Gobierno para el silencio del 134.5. Hay que coordinar el órgano ante el que se tramita y resuelve. El art. 132 sigue vigente como destino para el procedimiento ordinario.

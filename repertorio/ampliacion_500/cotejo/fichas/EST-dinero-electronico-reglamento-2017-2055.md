@@ -1,5 +1,11 @@
 # Identificación del reglamento europeo para agentes de dinero electrónico
 
+**Importancia: media.**
+
+- **Qué dice la norma.** El artículo 11.3 intercambia el año del reglamento europeo y la numeración errónea puede conducir a un acto distinto.
+- **Cuál es el problema.** El apartado 11.1 y el DOUE permiten recuperar la referencia de cooperación entre supervisores.
+- **Qué cambia al aplicarla.** El artículo 11.1 y el acto oficial de EUR-Lex identifican el mismo reglamento de cooperación entre supervisores con la numeración 2017/2055.
+
 **Dictamen.** Errata de identificación, fuera del recuento de pasajes que originaron el cotejo.
 
 El artículo 11.3 del Real Decreto 778/2012 cita el Reglamento Delegado (UE) 2015/2055 de 23 de junio de 2017. La redacción procede de la disposición final segunda.10 del Real Decreto 736/2019. El artículo 11.1 y el acto oficial de EUR-Lex identifican el mismo reglamento de cooperación entre supervisores con la numeración 2017/2055.

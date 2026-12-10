@@ -1,5 +1,11 @@
 # Referencias al procedimiento y al régimen jurídico común
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
+- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua.
+- **Qué cambia al aplicarla.** Las referencias a la Ley 30/1992, en la versión reformada por la Ley 4/1999, se reconducen al procedimiento común por la disposición final cuarta de la Ley 39/2015, sin alterar la especialidad prevista en la ley de vivienda.
+
 La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
 
 ## BOE-A-2004-20810:a8:17

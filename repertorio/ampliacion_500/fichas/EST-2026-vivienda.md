@@ -1,5 +1,11 @@
 # El mes de la Ley por el derecho a la vivienda
 
+**Importancia: baja.** Antecedente de la ficha principal. Los tres puntos recogen su dictamen final.
+
+- **Qué dice la norma.** Las definiciones de vivienda proceden del artículo 3 de la Ley 12/2023 de 24 de mayo.
+- **Cuál es el problema.** La disposición cita el 24 de diciembre.
+- **Qué cambia al aplicarla.** La disposición cita el 24 de diciembre. - Identificación consignada por el boletín: Ley 12/2023, de 24 de mayo, por el derecho a la vivienda..
+
 **Errata material identificable.** Ley 4/2026, de 1 de octubre, disposición adicional primera.
 
 La definición de vivienda y vivienda digna y adecuada se remite al artículo 3 de la Ley 12/2023. En el pasaje se lee «24 de diciembre».

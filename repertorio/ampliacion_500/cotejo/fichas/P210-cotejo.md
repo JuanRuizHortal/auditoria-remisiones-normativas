@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 210
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** El artículo 41.1 LGS sigue remitiendo al catálogo de causas de reintegro del artículo 37 a efectos de competencia del órgano concedente.
+- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. La reforma de 2017 cambia el devengo de intereses si se ingresa antes del acuerdo y mantiene ese catálogo.
+- **Qué cambia al aplicarla.** El cotejo permite seguir la referencia para el supuesto que describe el pasaje.
+
 `BOE-A-2003-20977:a41:1` · Artículo 41 · corte de 9 de diciembre de 2026.
 
 **Cambio sustantivo sin error.** El art. 41.1 LGS sigue remitiendo al catálogo de causas de reintegro del art. 37 a efectos de competencia del órgano concedente. La reforma de 2017 cambia el devengo de intereses si se ingresa antes del acuerdo y mantiene ese catálogo.

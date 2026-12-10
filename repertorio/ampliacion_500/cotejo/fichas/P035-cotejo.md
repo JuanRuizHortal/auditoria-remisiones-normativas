@@ -1,5 +1,11 @@
 # Prioridad 1 · posición 35
 
+**Importancia: alta.**
+
+- **Qué dice la norma.** El pasaje remite a Ley 39/2006, Real Decreto 727/2007.
+- **Cuál es el problema.** Error. El artículo 1 del RD 615/2007 remite al artículo 12 del RD 727/2007 para identificar requisitos de los cuidadores. El RD 1051/2013 derogó este destino, cuyo equivalente material está en su artículo 12.
+- **Qué cambia al aplicarla.** Desde octubre de 2026 también queda desubicada la remisión al artículo 14.4 de la Ley 39/2006: trata de prioridad en servicios y el régimen de cuidados familiares se lee en el artículo 18 y la designación en el PIA en el nuevo artículo 4 bis.1.
+
 `BOE-A-2007-9690:a1:1` · Artículo 1 · corte de 9 de diciembre de 2026.
 
 **Error.** El art. 1 del RD 615/2007 remite al art. 12 del RD 727/2007 para identificar requisitos de los cuidadores. El RD 1051/2013 derogó este destino, cuyo equivalente material está en su art. 12. Desde octubre de 2026 también queda desubicada la remisión al art. 14.4 de la Ley 39/2006: trata de prioridad en servicios y el régimen de cuidados familiares se lee en el art. 18 y la designación en el PIA en el nuevo art. 4 bis.1.

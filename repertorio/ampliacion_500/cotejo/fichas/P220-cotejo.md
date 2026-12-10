@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 220
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** El artículo 38.1.b de la Ley 44/2003 usa el artículo 10 para definir la gestión clínica que se considera en la evaluación profesional.
+- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. Ley 10/2013 añadió el apartado 5 para desarrollo reglamentario y garantías a quienes no accedan a esas funciones.
+- **Qué cambia al aplicarla.** La definición de funciones sigue en el 10.2.
+
 `BOE-A-2003-21340:a38:4` · Artículo 38 · corte de 9 de diciembre de 2026.
 
 **Cambio irrelevante.** El art. 38.1.b de la Ley 44/2003 usa el art. 10 para definir la gestión clínica que se considera en la evaluación profesional. Ley 10/2013 añadió el apartado 5 para desarrollo reglamentario y garantías a quienes no accedan a esas funciones. La definición de funciones sigue en el 10.2.

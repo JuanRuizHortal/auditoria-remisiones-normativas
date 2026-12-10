@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 288
 
+**Importancia: media.**
+
+- **Qué dice la norma.** El pasaje remite a Ley 47/2003, Ley 56/2003.
+- **Cuál es el problema.** Error. La disposición adicional tercera del RD 870/2007 conserva para el reparto territorial la llamada al artículo 14 de la Ley 56/2003. Esa ley y su posterior texto refundido fueron derogados.
+- **Qué cambia al aplicarla.** La Ley 3/2023 regula la materia en el artículo 62 y mantiene la relación con el artículo 86 de la Ley 47/2003.
+
 `BOE-A-2007-13588:datercera:3` · Disposición adicional tercera · corte de 9 de diciembre de 2026.
 
 **Error.** La disposición adicional tercera del RD 870/2007 conserva para el reparto territorial la llamada al artículo 14 de la Ley 56/2003. Esa ley y su posterior texto refundido fueron derogados. La Ley 3/2023 regula la materia en el artículo 62 y mantiene la relación con el artículo 86 de la Ley 47/2003.

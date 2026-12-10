@@ -1,5 +1,11 @@
 # Prioridad 1 · posición 29
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La disposición final 1.ª de la Ley 35/2007 insertó en el artículo 81 bis.2 IRPF la cesión al otro progenitor o adoptante, condicionada al antiguo artículo 2.2 (residencia).
+- **Cuál es el problema.** La cita conserva una función para situaciones anteriores o durante el paso de un régimen a otro. Desde enero de 2011 se suprime la deducción por nacimiento o adopción y se conserva el supuesto transitorio de 2010.
+- **Qué cambia al aplicarla.** El artículo 81 bis actual se reutilizó para otras deducciones.
+
 `BOE-A-2007-19745:dfprimera:9` · Disposición final primera · corte de 9 de diciembre de 2026.
 
 **Historico.** La DF 1.ª de la Ley 35/2007 insertó en el art. 81 bis.2 IRPF la cesión al otro progenitor o adoptante, condicionada al antiguo art. 2.2 (residencia). Desde enero de 2011 se suprime la deducción por nacimiento o adopción y se conserva el supuesto transitorio de 2010. El art. 81 bis actual se reutilizó para otras deducciones.

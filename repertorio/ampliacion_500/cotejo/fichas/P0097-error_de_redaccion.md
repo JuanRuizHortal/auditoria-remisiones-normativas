@@ -1,5 +1,11 @@
 # Actividad transfronteriza de entidades de dinero electrónico
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** El texto publicado y el artículo 10.1 consolidado dicen «establecidas en España en otro Estado miembro».
+- **Cuál es el problema.** Por el título y el artículo 22.1, se trata de entidades establecidas en España que operan en otro Estado miembro.
+- **Qué cambia al aplicarla.** Conviene precisar el verbo.
+
 El texto publicado y el artículo 10.1 consolidado dicen «establecidas en España en otro Estado miembro». Por el título y el artículo 22.1, se trata de entidades establecidas en España que operan en otro Estado miembro. Conviene precisar el verbo.
 
 **Consecuencia.** La frase es ambigua leída aisladamente. El contexto permite identificar el ámbito territorial del trámite.

@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 321
 
+**Importancia: alta.**
+
+- **Qué dice la norma.** El pasaje remite a Ley 39/2006.
+- **Cuál es el problema.** Error. El artículo 4.4 del RD 615/2007 cita el artículo 18.4 de la Ley 39/2006 para la formación de cuidadores no profesionales. La Ley 4/2026 suprimió ese apartado y recoge la formación en el artículo 4 bis.2.b.
+- **Qué cambia al aplicarla.** El apartado reglamentario aún conserva la cita anterior.
+
 `BOE-A-2007-9690:a4:8` · Artículo 4 · corte de 9 de diciembre de 2026.
 
 **Error.** El artículo 4.4 del RD 615/2007 cita el artículo 18.4 de la Ley 39/2006 para la formación de cuidadores no profesionales. La Ley 4/2026 suprimió ese apartado y recoge la formación en el artículo 4 bis.2.b. El apartado reglamentario aún conserva la cita anterior.

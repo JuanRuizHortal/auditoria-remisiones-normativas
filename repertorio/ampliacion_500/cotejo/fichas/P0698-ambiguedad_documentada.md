@@ -1,5 +1,11 @@
 # Modelo de solicitud agraria. Ambigüedad sobre la declaración tributaria
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** El modelo pide permiso para consultar a la Agencia Tributaria y declara separadamente, tras la coma, que no hay deudas por reintegro.
+- **Cuál es el problema.** Conviene desdoblar las afirmaciones para evitar que «salvo» parezca excluir ambas.
+- **Qué cambia al aplicarla.** El alcance acreditado es de claridad del formulario, no una dispensa del requisito.
+
 El artículo 4.2.f exige cumplir los requisitos de la Ley General de Subvenciones. En el anexo II, la frase que empieza con «salvo» mezcla la comprobación tributaria y la declaración sobre el reintegro.
 
 - https://www.boe.es/buscar/act.php?id=BOE-A-2021-14977#ai-2

@@ -1,5 +1,11 @@
 # Incentivo al empleo del ingreso mínimo vital. Actualización citada con el apartado anterior
 
+**Importancia: alta.**
+
+- **Qué dice la norma.** El artículo 5.2 del RD 789/2022 mantiene la cita al 16.3 de la Ley 19/2021, igual que el párrafo anterior.
+- **Cuál es el problema.** Tras la reforma de 2026 la actualización de la cuantía queda en el 16.4, que prevé dos actualizaciones por ejercicio.
+- **Qué cambia al aplicarla.** Conviene corregir ambas referencias y aclarar cómo se coordina el carácter anual de la exención con la actualización provisional y la definitiva.
+
 El artículo 5.2 del RD 789/2022 mantiene la cita al 16.3 de la Ley 19/2021, igual que el párrafo anterior. Tras la reforma de 2026 la actualización de la cuantía queda en el 16.4, que prevé dos actualizaciones por ejercicio. Conviene corregir ambas referencias y aclarar cómo se coordina el carácter anual de la exención con la actualización provisional y la definitiva.
 
 - https://www.boe.es/buscar/act.php?id=BOE-A-2022-15764#a5

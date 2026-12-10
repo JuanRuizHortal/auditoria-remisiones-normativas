@@ -1,5 +1,11 @@
 # Prescripciones técnicas y condiciones de ejecución en contratos de defensa
 
+**Importancia: media.**
+
+- **Qué dice la norma.** La elaboración del pliego técnico se vincula a los artículos 100 y 101 de la Ley 30/2007.
+- **Cuál es el problema.** Los artículos 124 a 126 de la ley de 2017 contienen las reglas generales actuales. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017.
+- **Qué cambia al aplicarla.** Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior.
+
 La elaboración del pliego técnico se vincula a los artículos 100 y 101 de la Ley 30/2007. Los artículos 124 a 126 de la ley de 2017 contienen las reglas generales actuales. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017. Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior.
 
 - https://www.boe.es/buscar/act.php?id=BOE-A-2011-13239#a19

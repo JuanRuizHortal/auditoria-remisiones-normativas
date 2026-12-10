@@ -1,5 +1,11 @@
 # Prioridad 1 · posición 41
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La Ley 26/2013 estableció una transición propia para entidades que aún estaban en transformación y derogó el artículo 6 y la transitoria de 2010.
+- **Cuál es el problema.** La cita conserva una función para situaciones anteriores o durante el paso de un régimen a otro. El plazo antiguo y el nuevo se identifican en su período respectivo.
+- **Qué cambia al aplicarla.** Hay que situar el hecho o el expediente en el tiempo antes de escoger la redacción aplicable.
+
 `BOE-A-2010-11086:dtnovena:1` · Disposición transitoria novena · corte de 9 de diciembre de 2026.
 
 **Régimen transitorio.** La Ley 9/2012 insertó en el RDL 11/2010 la DT 9.ª sobre los cinco meses del art. 6.2. La Ley 26/2013 derogó el art. 6 y la DT 9.ª y dio a las cajas que seguían en transformación su nuevo régimen transitorio en la DT 1.ª.2, con referencia al plazo de seis meses del art. 35.2 de la Ley 26/2013.

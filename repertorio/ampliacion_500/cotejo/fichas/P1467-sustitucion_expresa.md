@@ -1,5 +1,11 @@
 # Referencias al procedimiento y al régimen jurídico común
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
+- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua.
+- **Qué cambia al aplicarla.** La Ley asturiana 2/1995 sigue siendo la referencia general organizativa autonómica y la ley del servicio de empleo añade derechos propios de sus usuarios.
+
 La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
 
 ## BOE-A-2005-15160:a3:1

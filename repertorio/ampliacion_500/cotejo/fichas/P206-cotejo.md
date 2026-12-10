@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 206
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** El artículo 30.8 LGS remite al artículo 37 en caso de justificación insuficiente o incumplida, que sigue recogiendo la causa en el 37.1.c.
+- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. La Ley 3/2017 cambió el límite temporal de los intereses cuando el reintegro se ingresa antes de que se acuerde formalmente.
+- **Qué cambia al aplicarla.** El cotejo permite seguir la referencia para el supuesto que describe el pasaje.
+
 `BOE-A-2003-20977:a30:11` · Artículo 30 · corte de 9 de diciembre de 2026.
 
 **Cambio sustantivo sin error.** El art. 30.8 LGS remite al art. 37 en caso de justificación insuficiente o incumplida, que sigue recogiendo la causa en el 37.1.c. La Ley 3/2017 cambió el límite temporal de los intereses cuando el reintegro se ingresa antes de que se acuerde formalmente.

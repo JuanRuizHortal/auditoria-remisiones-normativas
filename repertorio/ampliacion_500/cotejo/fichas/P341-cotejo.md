@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 341
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** El pasaje remite a Real Decreto Legislativo 4/2004, artículo 5 de este Real Decreto-Ley.
+- **Cuál es el problema.** Error rastreo. La fila procede del antiguo artículo 7.7 del RDL 11/2010, marcado noDesde20150101 en XML, con citas al artículo 5 y al artículo 67 del texto refundido del Impuesto sobre Sociedades. La Ley 27/2014 derogó el apartado 7 y el texto refundido desde 2015.
+- **Qué cambia al aplicarla.** La fecha de la versión envolvente no es la vigencia de este párrafo.
+
 `BOE-A-2010-11086:a7:47` · Artículo 7 · corte de 9 de diciembre de 2026.
 
 **Error rastreo.** La fila procede del antiguo artículo 7.7 del RDL 11/2010, marcado noDesde20150101 en XML, con citas al artículo 5 y al artículo 67 del texto refundido del Impuesto sobre Sociedades. La Ley 27/2014 derogó el apartado 7 y el texto refundido desde 2015. La fecha de la versión envolvente no es la vigencia de este párrafo.

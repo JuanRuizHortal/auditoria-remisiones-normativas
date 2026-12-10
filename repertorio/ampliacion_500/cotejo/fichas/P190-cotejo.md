@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 190
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** El artículo 40 mantiene la cita al artículo 27 para identificar los catálogos municipales de protección.
+- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. La reforma de 2021 retuvo la obligación de catalogar y amplió de uno a tres meses el plazo de informe de la Consejería desde la aprobación inicial, permitiendo continuar si vence sin informe notificado.
+- **Qué cambia al aplicarla.** El cotejo permite seguir la referencia para el supuesto que describe el pasaje.
+
 `BOE-A-2001-10676:a40:4` · Artículo 40 · corte de 9 de diciembre de 2026.
 
 **Cambio sustantivo sin error.** El art. 40 mantiene la cita al art. 27 para identificar los catálogos municipales de protección. La reforma de 2021 retuvo la obligación de catalogar y amplió de uno a tres meses el plazo de informe de la Consejería desde la aprobación inicial, permitiendo continuar si vence sin informe notificado.

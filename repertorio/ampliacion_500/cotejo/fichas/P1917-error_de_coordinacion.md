@@ -1,5 +1,11 @@
 # Presentación, valoración y adjudicación en contratos de defensa
 
+**Importancia: media.**
+
+- **Qué dice la norma.** La presentación de proposiciones y documentos se remite a los antiguos artículos 129 y 130.
+- **Cuál es el problema.** El marco general actual se consulta en los artículos 139 a 141 de la Ley 9/2017. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017.
+- **Qué cambia al aplicarla.** Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior.
+
 La presentación de proposiciones y documentos se remite a los antiguos artículos 129 y 130. El marco general actual se consulta en los artículos 139 a 141 de la Ley 9/2017. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017. Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior.
 
 - https://www.boe.es/buscar/act.php?id=BOE-A-2011-13239#a28

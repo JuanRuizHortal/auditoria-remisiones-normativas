@@ -1,5 +1,11 @@
 # A01 · Destino de los productos inmovilizados en la Ley asturiana de calidad alimentaria
 
+**Importancia: alta.**
+
+- **Qué dice la norma.** El BOPA número 47 de 8 de marzo de 2019, código 2019-02176, contiene el reenvío al 58 en la página 18.
+- **Cuál es el problema.** El artículo 57 comienza en la página 24 y el 58 en la 25. El BOE número 88 de 12 de abril de 2019 reprodujo la misma numeración. La remisión discordante estaba ya en el texto publicado en Asturias y sigue en la redacción consolidada contrastada el 9 de diciembre de 2026.
+- **Qué cambia al aplicarla.** BOPA original, página 18 · BOPA, artículo 57 · BOPA, artículo 58 · Publicación original en el BOE
+
 **Desajuste material confirmado.** El artículo 44.7 de la Ley del Principado de Asturias 2/2019 remite al artículo 58 para decidir sobre los productos, mercancías y demás elementos sometidos a inmovilización cautelar. El artículo 58 regula multas coercitivas por incumplir obligaciones impuestas como sanción accesoria. El artículo 57 es el que regula el destino de los productos inmovilizados. Su apartado 1 remite expresamente al artículo 44. [Origen, artículo 44](https://www.boe.es/buscar/act.php?id=BOE-A-2019-5481#ar-44) · [Destino literal, artículo 58](https://www.boe.es/buscar/act.php?id=BOE-A-2019-5481#ar-58) · [Destino material, artículo 57](https://www.boe.es/buscar/act.php?id=BOE-A-2019-5481#ar-57)
 
 El BOPA número 47 de 8 de marzo de 2019, código 2019-02176, contiene el reenvío al 58 en la página 18. El artículo 57 comienza en la página 24 y el 58 en la 25. El BOE número 88 de 12 de abril de 2019 reprodujo la misma numeración. La remisión discordante estaba ya en el texto publicado en Asturias y sigue en la redacción consolidada contrastada el 9 de diciembre de 2026. [BOPA original, página 18](https://sede.asturias.es/bopa/2019/03/08/2019-02176.pdf#page=18) · [BOPA, artículo 57](https://sede.asturias.es/bopa/2019/03/08/2019-02176.pdf#page=24) · [BOPA, artículo 58](https://sede.asturias.es/bopa/2019/03/08/2019-02176.pdf#page=25) · [Publicación original en el BOE](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-5481)

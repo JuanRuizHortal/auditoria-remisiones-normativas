@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 360
 
+**Importancia: alta.**
+
+- **Qué dice la norma.** El pasaje remite a Ley 37/2007.
+- **Cuál es el problema.** Error. El artículo 8.1 del RD 1495/2011 cita el artículo 4.2.a de la Ley 37/2007 para la reutilización sin condiciones específicas. Desde el RDL 24/2021 esa modalidad está en el artículo 4.1.a.
+- **Qué cambia al aplicarla.** El 4.2 regula cuándo cabe imponer condiciones.
+
 `BOE-A-2011-17560:a8:1` · Artículo 8 · corte de 9 de diciembre de 2026.
 
 **Error.** El artículo 8.1 del RD 1495/2011 cita el artículo 4.2.a de la Ley 37/2007 para la reutilización sin condiciones específicas. Desde el RDL 24/2021 esa modalidad está en el artículo 4.1.a. El 4.2 regula cuándo cabe imponer condiciones.

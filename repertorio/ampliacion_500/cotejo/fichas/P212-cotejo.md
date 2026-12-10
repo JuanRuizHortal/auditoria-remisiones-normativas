@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 212
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La disposición adicional 13.ª LGS permite considerar estratégicos determinados planes sectoriales si cumplen el contenido del artículo 8.1.
+- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. Desde 2023 ese apartado exige además que las bases reguladoras citen el plan y su contribución o motiven la subvención fuera del plan.
+- **Qué cambia al aplicarla.** El contenido mínimo y su localización se conservan.
+
 `BOE-A-2003-20977:dadecimotercera:1` · Disposición adicional decimotercera · corte de 9 de diciembre de 2026.
 
 **Cambio sustantivo sin error.** La DA 13.ª LGS permite considerar estratégicos determinados planes sectoriales si cumplen el contenido del art. 8.1. Desde 2023 ese apartado exige además que las bases reguladoras citen el plan y su contribución o motiven la subvención fuera del plan. El contenido mínimo y su localización se conservan.

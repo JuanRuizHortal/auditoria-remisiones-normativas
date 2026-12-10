@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 192
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** El artículo 71.b sigue utilizando correctamente el artículo 25 como referencia para las condiciones de inicio de la actividad turística a efectos de sancionar su publicidad u oferta irregular.
+- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. La Ley 6/2024 modificó el cauce y requisitos de declaración inicial y retuvo la autorización excepcional de campamentos.
+- **Qué cambia al aplicarla.** El cotejo permite seguir la referencia para el supuesto que describe el pasaje.
+
 `BOE-A-2001-16538:a71:3` · Artículo 71 · corte de 9 de diciembre de 2026.
 
 **Cambio sustantivo sin error.** El art. 71.b sigue utilizando correctamente el art. 25 como referencia para las condiciones de inicio de la actividad turística a efectos de sancionar su publicidad u oferta irregular. La Ley 6/2024 modificó el cauce y requisitos de declaración inicial y retuvo la autorización excepcional de campamentos.

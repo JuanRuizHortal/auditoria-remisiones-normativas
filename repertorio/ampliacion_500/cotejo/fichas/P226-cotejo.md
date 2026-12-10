@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 226
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** La disposición transitoria 1.ª de la Ley 44/2003 dispuso la implantación progresiva durante ocho años a partir de 2003 de la prueba del artículo 22.2.
+- **Cuál es el problema.** La cita conserva una función para situaciones anteriores o durante el paso de un régimen a otro. La reforma inicial de 2011 afectó al apartado 3, otra de ese año modificó el propio 22.2.
+- **Qué cambia al aplicarla.** El plazo original de implantación corresponde a la transición ya agotada.
+
 `BOE-A-2003-21340:dtprimera:1` · Disposición transitoria primera · corte de 9 de diciembre de 2026.
 
 **Historico.** La DT 1.ª de la Ley 44/2003 dispuso la implantación progresiva durante ocho años a partir de 2003 de la prueba del art. 22.2. La reforma inicial de 2011 afectó al apartado 3, otra de ese año modificó el propio 22.2. El plazo original de implantación corresponde a la transición ya agotada.

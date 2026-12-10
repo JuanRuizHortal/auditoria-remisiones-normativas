@@ -1,5 +1,11 @@
 # Sindicatura de Cuentas de Asturias · Disposición final 2.2 de la Ley 3/2003
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** Existe reconducción por materia hacia las Leyes 39 y 40/2015 y continúa la primacía del régimen especial de la Sindicatura.
+- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua. La prioridad media del recotejo reflejaba la necesidad de comprobar ambas vertientes.
+- **Qué cambia al aplicarla.** La referencia a la Ley 2/1995 tiene ámbito propio.
+
 **Hallazgo nuevo de la ampliación. Remisión literal a una ley derogada, con regla expresa de sustitución.** Corte del 9 de diciembre de 2026.
 
 - La Ley asturiana 3/2003, con efectos desde el 23 de abril de 2003, cita en la disposición final 2.2 la Ley 30/1992 y la Ley asturiana 2/1995. El supuesto comprende procedimiento, recursos y forma de disposiciones y actos de los órganos de la Sindicatura en funciones no fiscalizadoras y actúa en defecto de la ley específica y sus normas de desarrollo. Esta literalidad aparece en el BOPA de 3 de abril de 2003 y la reproducción del BOE. Sigue en la única versión del bloque en el XML de legislación consolidada. El piloto excluía las disposiciones finales del rastreo automático, y la ficha no aparece en su repertorio. [BOPA 78/2003, disposición 2003-1403001](https://miprincipado.asturias.es/ast/bopa/disposiciones?_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_isTextDateSearch=false&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal&p_r_p_dispositionDate=03%2F04%2F2003&p_r_p_dispositionReference=2003-1403001&p_r_p_dispositionText=autonomico) · [Publicación en BOE, pág. 18065](https://www.boe.es/boe/dias/2003/05/10/pdfs/A18058-18065.pdf#page=8) · [DF 2 consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-2003-9510#dfsegunda)

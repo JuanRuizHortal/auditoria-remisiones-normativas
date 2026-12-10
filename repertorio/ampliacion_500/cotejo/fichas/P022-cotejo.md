@@ -1,5 +1,11 @@
 # Prioridad 1 · posición 22
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** El texto refundido de medicamentos mantiene expresamente el artículo 221 LGT como destino y reenumera su referencia interna sobre abono de la tasa de 113.4 a 125.4.
+- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. La Ley 34/2015 modifica el supuesto 221.1.c de regularización voluntaria y conserva el artículo 221 para determinar las devoluciones de ingresos indebidos.
+- **Qué cambia al aplicarla.** El cotejo permite seguir la referencia para el supuesto que describe el pasaje.
+
 `BOE-A-2006-13554:a114:1` · Artículo 114 · corte de 9 de diciembre de 2026.
 
 **Cambio sustantivo sin error.** El texto refundido de medicamentos mantiene expresamente el art. 221 LGT como destino y reenumera su referencia interna sobre abono de la tasa de 113.4 a 125.4. La Ley 34/2015 modifica el supuesto 221.1.c de regularización voluntaria y conserva el art. 221 para determinar las devoluciones de ingresos indebidos.

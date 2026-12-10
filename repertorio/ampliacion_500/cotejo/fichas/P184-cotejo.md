@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 184
 
+**Importancia: alta.**
+
+- **Qué dice la norma.** El pasaje remite a artículo 17 de esta Ley.
+- **Cuál es el problema.** Error. La disposición adicional 2.ª.4 del TR presupuestario sigue diciendo que el Pleno de la Junta adopta restricciones a propuesta del Consejo de Gobierno en los términos del artículo 17.4. Ese apartado dejó de contener el acuerdo del Pleno en 2019 y ahora contempla acuerdos del Consejo de Gobierno en la letra d.
+- **Qué cambia al aplicarla.** Aclarar la competencia y su alcance para empresas y entes.
+
 `BOE-A-1998-23234:dasegunda:11` · Disposición adicional segunda · corte de 9 de diciembre de 2026.
 
 **Error.** La DA 2.ª.4 del TR presupuestario sigue diciendo que el Pleno de la Junta adopta restricciones a propuesta del Consejo de Gobierno en los términos del art. 17.4. Ese apartado dejó de contener el acuerdo del Pleno en 2019 y ahora contempla acuerdos del Consejo de Gobierno en la letra d. Aclarar la competencia y su alcance para empresas y entes.

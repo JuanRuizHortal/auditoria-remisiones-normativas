@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 211
 
+**Importancia: media.**
+
+- **Qué dice la norma.** El pasaje remite a Ley 6/1997, artículo 8 de esta ley.
+- **Cuál es el problema.** Error. La disposición adicional 17.ª LGS remite a la derogada Ley 6/1997 para preservar competencias de ministerios y organismos al evaluar los planes. La organización vigente debe leerse en la Ley 40/2015, cuya cláusula general de remisiones se refiere a la Ley 30/1992.
+- **Qué cambia al aplicarla.** El artículo 8 LGS sí sigue regulando planes estratégicos y desde 2023 exige conectarlos expresamente con las bases.
+
 `BOE-A-2003-20977:dadecimoseptima:1` · Disposición adicional decimoséptima · corte de 9 de diciembre de 2026.
 
 **Error.** La DA 17.ª LGS remite a la derogada Ley 6/1997 para preservar competencias de ministerios y organismos al evaluar los planes. La organización vigente debe leerse en la Ley 40/2015, cuya cláusula general de remisiones se refiere a la Ley 30/1992. El art. 8 LGS sí sigue regulando planes estratégicos y desde 2023 exige conectarlos expresamente con las bases.

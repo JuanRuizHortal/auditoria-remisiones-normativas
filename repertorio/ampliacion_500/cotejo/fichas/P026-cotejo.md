@@ -1,5 +1,11 @@
 # Prioridad 1 · posición 26
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** El artículo 31 bis.9 del Estatuto del trabajo autónomo remite a requisitos de Garantía Juvenil.
+- **Cuál es el problema.** La cita conserva una función para situaciones anteriores o durante el paso de un régimen a otro. En 2021 el artículo 105.1 añadió una excepción ligada a medidas de mantenimiento de empleo tras ERTE. La derogatoria única.a del RDL 13/2022 deroga el emisor desde enero de 2023 y su disposición transitoria 3.ª conserva los beneficios ya reconocidos hasta el máximo que proceda.
+- **Qué cambia al aplicarla.** El XML conserva la redacción en una nota previa.
+
 `BOE-A-2007-13409:a3-3:23` · Artículo 31 bis · corte de 9 de diciembre de 2026.
 
 **Historico.** El art. 31 bis.9 del Estatuto del trabajo autónomo remite a requisitos de Garantía Juvenil. En 2021 el art. 105.1 añadió una excepción ligada a medidas de mantenimiento de empleo tras ERTE. La derogatoria única.a del RDL 13/2022 deroga el emisor desde enero de 2023 y su DT 3.ª conserva los beneficios ya reconocidos hasta el máximo que proceda. El XML conserva la redacción en una nota previa.

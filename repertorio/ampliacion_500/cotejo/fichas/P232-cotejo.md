@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 232
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** El artículo 107.1 del TR urbanístico remite al artículo 57 de la Ley de Patrimonio Cultural al exigir que el planeamiento declare fuera de ordenación los elementos incompatibles.
+- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. La reforma de 2021 distingue en 57.3 cómo se proyectan los criterios de los apartados 1 y 2 sobre otras categorías.
+- **Qué cambia al aplicarla.** Se conserva la declaración fuera de ordenación de 57.2.e y procede leerla con esas condiciones.
+
 `BOE-A-2004-10070:a107:2` · Artículo 107 · corte de 9 de diciembre de 2026.
 
 **Cambio sustantivo sin error.** El art. 107.1 del TR urbanístico remite al art. 57 de la Ley de Patrimonio Cultural al exigir que el planeamiento declare fuera de ordenación los elementos incompatibles. La reforma de 2021 distingue en 57.3 cómo se proyectan los criterios de los apartados 1 y 2 sobre otras categorías. Se conserva la declaración fuera de ordenación de 57.2.e y procede leerla con esas condiciones.

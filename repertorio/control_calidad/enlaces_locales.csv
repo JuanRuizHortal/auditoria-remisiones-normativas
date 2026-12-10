@@ -1335,7 +1335,7 @@ ampliacion_500/cotejo/INDICE_POR_NORMA.md,2293,Solicitud asturiana de dictamen a
 ampliacion_500/cotejo/INDICE_POR_NORMA.md,2299,Cita histórica incompleta sobre remisión de comunicaciones agrícolas,fichas/P0880-error_tipografico.md,existe
 ampliacion_500/cotejo/INDICE_POR_NORMA.md,2305,Iniciativa legislativa popular asturiana. Año incorrecto de la ley del Tribunal Constitucional,fichas/P0881-error_tipografico.md,existe
 ampliacion_500/cotejo/INDICE_POR_NORMA.md,2311,Regla procesal histórica sobre delitos monetarios,fichas/P0878-regimen_temporal.md,existe
-ampliacion_500/cotejo/fichas/P1035-error_confirmado.md,5,"Dos boletines, dos números distintos para la misma ley asturiana",../../fichas/AST-1995-derogatoria.md,existe
+ampliacion_500/cotejo/fichas/P1035-error_confirmado.md,11,"Dos boletines, dos números distintos para la misma ley asturiana",../../fichas/AST-1995-derogatoria.md,existe
 ampliacion_500/muestra/RESULTADO.md,3,"M003, urbanismo",fichas/M003.md,existe
 ampliacion_500/muestra/RESULTADO.md,3,"M011, peajes",fichas/M011.md,existe
 ampliacion_500/muestra/RESULTADO.md,3,"M028, LGSS",fichas/M028.md,existe
@@ -1347,5 +1347,5 @@ ampliacion_500/muestra/RESULTADO.md,20,Método,METODO.md,existe
 ampliacion_500/muestra/RESULTADO.md,22,Comprobación reproducible,verificar_muestra.py,existe
 ampliacion_500/muestra/RESULTADO.md,22,Fuentes auxiliares y hashes descomprimidos,fuentes/SHA256_XML.tsv,existe
 ampliacion_500/muestra/RESULTADO.md,26,Ficha y publicaciones oficiales,seguimiento/A01_productos_inmovilizados.md,existe
-ampliacion_500/muestra/seguimiento/A01_productos_inmovilizados.md,9,PDF cotejado,../fuentes/BOPA-2019-02176.pdf,existe
-ampliacion_500/muestra/seguimiento/A01_productos_inmovilizados.md,9,Registro inicial de menciones,../../base200/remisiones.csv,existe
+ampliacion_500/muestra/seguimiento/A01_productos_inmovilizados.md,15,PDF cotejado,../fuentes/BOPA-2019-02176.pdf,existe
+ampliacion_500/muestra/seguimiento/A01_productos_inmovilizados.md,15,Registro inicial de menciones,../../base200/remisiones.csv,existe

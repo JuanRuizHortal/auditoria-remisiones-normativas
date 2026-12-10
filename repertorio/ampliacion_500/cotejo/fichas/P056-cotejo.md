@@ -1,5 +1,11 @@
 # Prioridad 1 · posición 56
 
+**Importancia: baja.**
+
+- **Qué dice la norma.** El artículo 13.3 del RD 778/2012 remite a la definición de participación significativa del artículo 4.2 de la Ley 21/2011.
+- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. La reforma de 2018 cambió requisitos de autorizaciones e idoneidad pero conserva el umbral del 10 % del capital o votos o, por debajo de él, influencia notable.
+- **Qué cambia al aplicarla.** El cotejo permite seguir la referencia para el supuesto que describe el pasaje.
+
 `BOE-A-2012-5993:a13:8` · Artículo 13 · corte de 9 de diciembre de 2026.
 
 **Cambio irrelevante.** El art. 13.3 del RD 778/2012 remite a la definición de participación significativa del art. 4.2 de la Ley 21/2011. La reforma de 2018 cambió requisitos de autorizaciones e idoneidad pero conserva el umbral del 10 % del capital o votos o, por debajo de él, influencia notable.

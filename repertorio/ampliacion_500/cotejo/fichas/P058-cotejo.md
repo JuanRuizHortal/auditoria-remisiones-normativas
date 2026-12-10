@@ -1,5 +1,11 @@
 # Prioridad 1 · posición 58
 
+**Importancia: media.**
+
+- **Qué dice la norma.** El pasaje remite a Ley Orgánica 15/1999, artículo 15 de esta Ley.
+- **Cuál es el problema.** Error. La disposición adicional 5.ª de la Ley 19/2013 conserva la cita a la LO 15/1999 para los criterios conjuntos de Transparencia y AEPD. Esa ley quedó derogada por la LO 3/2018 con reservas ajenas a esta regla general. El artículo 15 de la propia Ley 19/2013 mantiene la regla de ponderación.
+- **Qué cambia al aplicarla.** Conviene actualizar su contexto normativo al RGPD y la LO 3/2018.
+
 `BOE-A-2013-12887:daquinta:1` · Disposición adicional quinta · corte de 9 de diciembre de 2026.
 
 **Error.** La DA 5.ª de la Ley 19/2013 conserva la cita a la LO 15/1999 para los criterios conjuntos de Transparencia y AEPD. Esa ley quedó derogada por la LO 3/2018 con reservas ajenas a esta regla general. El art. 15 de la propia Ley 19/2013 mantiene la regla de ponderación. Conviene actualizar su contexto normativo al RGPD y la LO 3/2018.

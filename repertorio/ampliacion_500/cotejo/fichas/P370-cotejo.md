@@ -1,5 +1,11 @@
 # Prioridad 2 · posición absoluta 370
 
+**Importancia: alta.**
+
+- **Qué dice la norma.** El pasaje remite a Real Decreto 1494/2007.
+- **Cuál es el problema.** Error. El artículo 5.1 del RD 422/2011 sigue enviando al artículo 5 del RD 1494/2007 para la accesibilidad de páginas electorales.
+- **Qué cambia al aplicarla.** El RD 1112/2018 derogó ese artículo e incorporó el régimen de accesibilidad de sitios web y aplicaciones móviles del sector público.
+
 `BOE-A-2011-5714:a5:1` · Artículo 5 · corte de 9 de diciembre de 2026.
 
 **Error.** El artículo 5.1 del RD 422/2011 sigue enviando al artículo 5 del RD 1494/2007 para la accesibilidad de páginas electorales. El RD 1112/2018 derogó ese artículo e incorporó el régimen de accesibilidad de sitios web y aplicaciones móviles del sector público.
