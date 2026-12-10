@@ -2,6 +2,12 @@
 
 Corte jurídico del repertorio a 9 de diciembre de 2026.
 
+### Consultar las fichas por importancia
+
+[Importancia alta (100)](ampliacion_500/cotejo/INDICE_IMPORTANCIA_ALTA.md) · [Importancia media (223)](ampliacion_500/cotejo/INDICE_IMPORTANCIA_MEDIA.md) · [Importancia baja (717)](ampliacion_500/cotejo/INDICE_IMPORTANCIA_BAJA.md)
+
+Cada bloque agrupa las fichas por norma y conserva el orden de publicación. Los [cuatro casos de importancia indeterminada y el caso en que no procede graduarla](ampliacion_500/cotejo/INDICE_IMPORTANCIA_OTRAS.md) se consultan aparte.
+
 El [índice por norma](ampliacion_500/cotejo/INDICE_POR_NORMA.md) reúne las fichas del Estado y de Asturias y enlaza cada antecedente con la ficha principal. Para consultar la cobertura, los enlaces comprobados, las correcciones y las limitaciones, véase el [informe de control de calidad](control_calidad/INFORME_CONTROL_CALIDAD.md).
 
 ## Origen del piloto e iniciativas comparables

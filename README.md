@@ -4,6 +4,12 @@ Piloto independiente con fecha de corte del **9 de diciembre de 2026**. Examina 
 
 ## Edición ampliada de 500 normas
 
+### Consultar las fichas por importancia
+
+[Importancia alta (100)](repertorio/ampliacion_500/cotejo/INDICE_IMPORTANCIA_ALTA.md) · [Importancia media (223)](repertorio/ampliacion_500/cotejo/INDICE_IMPORTANCIA_MEDIA.md) · [Importancia baja (717)](repertorio/ampliacion_500/cotejo/INDICE_IMPORTANCIA_BAJA.md)
+
+Cada bloque agrupa las fichas por norma y conserva el orden de publicación. Los [cuatro casos de importancia indeterminada y el caso en que no procede graduarla](repertorio/ampliacion_500/cotejo/INDICE_IMPORTANCIA_OTRAS.md) se consultan aparte.
+
 El [índice por norma](repertorio/ampliacion_500/cotejo/INDICE_POR_NORMA.md) permite localizar cada ficha y sus antecedentes. La ampliación reúne 4.238 pasajes con dictamen. Entre el piloto y la ampliación hay 1.045 fichas principales y 51 antecedentes. Cuatro fichas mantienen abierta la conclusión jurídica.
 
 El [informe de control de calidad](repertorio/control_calidad/INFORME_CONTROL_CALIDAD.md) detalla las comprobaciones, las excepciones documentales y los criterios de importancia. Para comprobar los archivos de esta edición desde la raíz, ejecuta `python3 repertorio/control_calidad/verificar_control.py`. La prueba usa los registros archivados y funciona sin conexión.
