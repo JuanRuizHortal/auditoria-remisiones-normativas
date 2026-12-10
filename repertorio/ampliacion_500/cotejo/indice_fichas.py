@@ -20,6 +20,15 @@ sys.path.insert(0, str(EXTENSION))
 from rastrear import PROJECT, index_data, local_path, xml
 
 
+def fuente_oficial(cita):
+    match = LOCATION.fullmatch(cita)
+    if not match:
+        return cita
+    norma, bloque, _ = match.groups()
+    ancla = f"#{bloque}" if bloque else ""
+    return f"[{cita}](https://www.boe.es/buscar/act.php?id={norma}{ancla})"
+
+
 def rows(path, separator=","):
     with path.open(newline="", encoding="utf-8") as file:
         yield from csv.DictReader(file, delimiter=separator)
@@ -331,7 +340,7 @@ def main():
                 meaningful = ", ".join(dict.fromkeys(t for t in labels if t))
                 if meaningful:
                     line += " · " + meaningful
-                line += " · " + ", ".join(citations)
+                line += " · " + ", ".join(fuente_oficial(c) for c in citations)
             if entry.aliases:
                 line += " · Antecedentes " + ", ".join(link(p, p.stem) for p in sorted(entry.aliases))
             lines.append(line)
