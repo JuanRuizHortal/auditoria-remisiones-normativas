@@ -2,14 +2,18 @@
 
 **Importancia: alta.**
 
-- **Qué dice la norma.** El artículo 11.1 del RD 1495/2011 mantiene la remisión al artículo 37.2 de la Ley 30/1992 y una formulación general de acceso reservado al interesado.
-- **Cuál es el problema.** En 2013 el artículo 37 se sustituyó por un párrafo único y la Ley 19/2013 pasó a regular el acceso, con reglas de ponderación y disociación en su artículo 15.
-- **Qué cambia al aplicarla.** Conviene armonizar el reglamento con transparencia y protección de datos, distinguiendo acceso y reutilización.
+- **Qué dice la norma.** El artículo 11.1 del Real Decreto 1495/2011 formula una reserva de acceso a favor de la persona afectada y remite al artículo 37.2 de la Ley 30/1992. Su apartado 2 prevé la disociación.
+- **Cuál es el problema.** El apartado 37.2 desapareció en 2013. El artículo 15 de la Ley de Transparencia distingue categorías de datos, ponderación y disociación, además de la legislación de protección de datos.
+- **Qué cambia al aplicarla.** Hay que resolver separadamente el acceso y la posibilidad de reutilizar la información. Acreditar el derecho de acceso no implica poder publicar datos personales sin condiciones.
 
-El artículo 11.1 del RD 1495/2011 mantiene la remisión al artículo 37.2 de la Ley 30/1992 y una formulación general de acceso reservado al interesado. En 2013 el artículo 37 se sustituyó por un párrafo único y la Ley 19/2013 pasó a regular el acceso, con reglas de ponderación y disociación en su artículo 15. Conviene armonizar el reglamento con transparencia y protección de datos, distinguiendo acceso y reutilización.
+## Fundamento del dictamen revisado
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2011-17560#a11
-- https://www.boe.es/buscar/act.php?id=BOE-A-1992-26318#a37
-- https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#a15
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565
-- https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673
+Desajuste de destino y criterio material; no concluir que cualquier solicitante puede reutilizar esos datos.
+
+## Textos para comprobarlo
+
+- [Precepto de origen · BOE-A-2011-17560#a11](https://www.boe.es/buscar/act.php?id=BOE-A-2011-17560#a11)
+- [Texto de contraste · BOE-A-1992-26318#a37](https://www.boe.es/buscar/act.php?id=BOE-A-1992-26318#a37)
+- [Texto de contraste · BOE-A-2013-12887#a15](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#a15)
+- [Texto de contraste · BOE-A-2015-10565](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565)
+- [Texto de contraste · BOE-A-2018-16673](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673)

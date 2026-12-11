@@ -1,13 +1,17 @@
 # Memoria económica de las estancias formativas CULTIVA atribuida a la Ley General de Subvenciones
 
-**Importancia: alta.**
+**Importancia: media.**
 
-- **Qué dice la norma.** Las bases de las estancias formativas para jóvenes agricultores indican a las entidades qué debe contener su memoria económica. Para ello citan el artículo 78.2 de la Ley General de Subvenciones.
-- **Cuál es el problema.** La ley citada carece de artículo 78. El artículo 78.2 que detalla el contenido de la memoria está en el reglamento que desarrolla esa ley, aprobado por el Real Decreto 887/2006.
-- **Qué cambia al aplicarla.** Una entidad que justifica la ayuda por módulos puede localizar qué debe declarar: por ejemplo, cuántas unidades se toman en cuenta y cómo se calcula la subvención a partir de ellas. Corregir el nombre de la norma permite encontrar esos requisitos sin cambiar su contenido.
+- **Qué dice la norma.** El artículo 18 de las bases de 2021 cita el artículo 78.2 de la Ley General de Subvenciones al regular la justificación por módulos.
+- **Cuál es el problema.** La Ley 38/2003 carece de artículo 78. El artículo 78.2 que detalla la memoria económica es el del Reglamento de esa ley, aprobado por el Real Decreto 887/2006.
+- **Qué cambia al aplicarla.** Para justificar por módulos se consulta el reglamento: allí se pide acreditar las unidades e indicar cómo se calculó la subvención. El comienzo del propio artículo 18.2 ya cita ese reglamento.
 
-El Real Decreto 425/2021 exige incluir en la memoria económica los extremos del artículo 78.2 de la Ley 38/2003. La Ley carece de ese artículo. El artículo 78.2 del Reglamento aprobado por el Real Decreto 887/2006 sí detalla la memoria económica para justificar subvenciones mediante módulos. Corregir la cita permite conocer los justificantes que deben presentar las entidades.
+## Fundamento del dictamen revisado
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2021-10964#a1-10
-- https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977
-- https://www.boe.es/buscar/act.php?id=BOE-A-2006-13371#a78
+Se conserva la errata, con prioridad media dada la fácil identificación del destino y la ausencia de incidencias documentadas.
+
+## Textos para comprobarlo
+
+- [Precepto de origen · BOE-A-2021-10964#a1-10](https://www.boe.es/buscar/act.php?id=BOE-A-2021-10964#a1-10)
+- [Texto de contraste · BOE-A-2003-20977](https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977)
+- [Texto de contraste · BOE-A-2006-13371#a78](https://www.boe.es/buscar/act.php?id=BOE-A-2006-13371#a78)

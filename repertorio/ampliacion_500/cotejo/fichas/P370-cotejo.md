@@ -1,24 +1,18 @@
-# Prioridad 2 · posición absoluta 370
+# Accesibilidad de las páginas web electorales
 
-**Importancia: alta.**
+**Importancia: media.**
 
-- **Qué dice la norma.** El pasaje remite a Real Decreto 1494/2007.
-- **Cuál es el problema.** Error. El artículo 5.1 del RD 422/2011 sigue enviando al artículo 5 del RD 1494/2007 para la accesibilidad de páginas electorales.
-- **Qué cambia al aplicarla.** El RD 1112/2018 derogó ese artículo e incorporó el régimen de accesibilidad de sitios web y aplicaciones móviles del sector público.
+- **Qué dice la norma.** El artículo 5.1 del Real Decreto 422/2011 exige accesibilidad a las páginas públicas de información electoral y remite al artículo 5 del reglamento de 2007.
+- **Cuál es el problema.** El Real Decreto 1112/2018 derogó ese artículo y reguló la accesibilidad de los sitios web y aplicaciones móviles del sector público.
+- **Qué cambia al aplicarla.** Quien compruebe una web electoral debe usar el régimen de accesibilidad vigente y sus requisitos aplicables. La obligación de accesibilidad continúa.
 
-`BOE-A-2011-5714:a5:1` · Artículo 5 · corte de 9 de diciembre de 2026.
+## Fundamento del dictamen revisado
 
-**Error.** El artículo 5.1 del RD 422/2011 sigue enviando al artículo 5 del RD 1494/2007 para la accesibilidad de páginas electorales. El RD 1112/2018 derogó ese artículo e incorporó el régimen de accesibilidad de sitios web y aplicaciones móviles del sector público.
+Hay reenvío obsoleto; no se ha probado que un portal incumpla por esta razón.
 
-## Rastro de partida
+## Textos para comprobarlo
 
-- Real Decreto 1494/2007 → BOE-A-2007-19968, art. 5 (articulo_suprimido).
-
-La redacción de la que se extrajo el párrafo se identifica en el XML por `BOE-A-2011-5714` y fecha registrada de vigencia `20110419`. El párrafo del XML coincide con el de remisiones.csv.
-
-## Fuentes
-
-- [BOE-A-2011-5714#a5](https://www.boe.es/buscar/act.php?id=BOE-A-2011-5714#a5)
+- [Precepto de origen · BOE-A-2011-5714#a5](https://www.boe.es/buscar/act.php?id=BOE-A-2011-5714#a5)
 - [BOE-A-2011-5714](https://www.boe.es/buscar/doc.php?id=BOE-A-2011-5714)
 - [BOE-A-2007-19968](https://www.boe.es/buscar/doc.php?id=BOE-A-2007-19968)
 - [BOE-A-2018-12699](https://www.boe.es/buscar/doc.php?id=BOE-A-2018-12699)

@@ -1,12 +1,16 @@
-# La derogatoria sanitaria dice «personal estatuario»
+# Derogación de la ley de selección sanitaria. «Estatuario» por «estatutario»
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** La Ley 55/2003 identifica y deroga la Ley 30/1999 con su número y fecha correctos, pero reproduce su título con «estatuario» en vez de «estatutario».
-- **Cuál es el problema.** Es una errata de redacción sin duda sobre la ley derogada.
-- **Qué cambia al aplicarla.** Es una errata de redacción sin duda sobre la ley derogada. -
+- **Qué dice la norma.** La derogatoria de la Ley 55/2003 identifica la Ley 30/1999 de selección y provisión de plazas de los servicios de salud.
+- **Cuál es el problema.** Transcribe su título con «estatuario». En la ley derogada se lee «estatutario».
+- **Qué cambia al aplicarla.** El número, fecha y objeto identifican la ley derogada. La incidencia corresponde a su título reproducido.
 
-La Ley 55/2003 identifica y deroga la Ley 30/1999 con su número y fecha correctos, pero reproduce su título con «estatuario» en vez de «estatutario». Es una errata de redacción sin duda sobre la ley derogada.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#ddunica
-- https://www.boe.es/buscar/act.php?id=BOE-A-1999-19853
+Ley 30/1999, título oficial. Ley 55/2003, derogatoria.
+
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#ddunica)
+- [BOE-A-1999-19853 Ley 30/1999, de 5 de octubre, de Selección y provisión de plazas de personal estatutario de los Servicios de Salud.](https://www.boe.es/buscar/act.php?id=BOE-A-1999-19853)

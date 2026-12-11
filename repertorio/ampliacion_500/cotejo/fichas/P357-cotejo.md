@@ -1,26 +1,22 @@
-# Prioridad 2 · posición absoluta 357
+# Fundaciones del sector público estatal en el régimen de reutilización
 
 **Importancia: media.**
 
-- **Qué dice la norma.** El pasaje remite a Ley 50/2002.
-- **Cuál es el problema.** Error. El artículo 1.2.f del RD 1495/2011 sigue definiendo las fundaciones del sector público estatal por el artículo 44 de la Ley 50/2002, derogado desde octubre de 2016.
-- **Qué cambia al aplicarla.** La definición aplicable se encuentra en el artículo 128 de la Ley 40/2015.
+- **Qué dice la norma.** El artículo 1.2.f) del RD 1495/2011 incluye a las fundaciones del sector público estatal y las identifica por el artículo 44 de la Ley 50/2002.
+- **Cuál es el problema.** La Ley 40/2015 derogó aquel artículo y regula hoy la categoría en el artículo 128, con criterios de aportación inicial o posterior, patrimonio y derechos de voto en el patronato.
+- **Qué cambia al aplicarla.** Para determinar la inclusión de una fundación se comprueba su situación conforme a los criterios vigentes y al ámbito de la Ley 37/2007. La actualización importa si la composición o financiación cambió.
 
-`BOE-A-2011-17560:a1:8` · Artículo 1 · corte de 9 de diciembre de 2026.
+## Fundamento del dictamen
 
-**Error.** El artículo 1.2.f del RD 1495/2011 sigue definiendo las fundaciones del sector público estatal por el artículo 44 de la Ley 50/2002, derogado desde octubre de 2016. La definición aplicable se encuentra en el artículo 128 de la Ley 40/2015.
+Artículo 1.2.f) del RD 1495/2011 y artículo 128 y derogatoria única de la Ley 40/2015.
 
-## Rastro de partida
+## Textos para comprobarlo
 
-- Ley 50/2002 → BOE-A-2002-25180, art. 44 (cambio_de_contenido).
-
-La redacción de la que se extrajo el párrafo se identifica en el XML por `BOE-A-2011-17560` y fecha registrada de vigencia `20111109`. El párrafo del XML coincide con el de remisiones.csv.
-
-## Fuentes
-
-- [BOE-A-2011-17560#a1](https://www.boe.es/buscar/act.php?id=BOE-A-2011-17560#a1)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2011-17560#a1)
+- [Precepto cotejado](https://www.boe.es/buscar/act.php?id=BOE-A-2002-25180#a44)
+- [Precepto cotejado](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a128)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#ddunica)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2007-19814#a2)
 - [BOE-A-2011-17560](https://www.boe.es/buscar/doc.php?id=BOE-A-2011-17560)
 - [BOE-A-2002-25180](https://www.boe.es/buscar/doc.php?id=BOE-A-2002-25180)
 - [BOE-A-2015-10566](https://www.boe.es/buscar/doc.php?id=BOE-A-2015-10566)
-
-[Precepto cotejado](https://www.boe.es/buscar/act.php?id=BOE-A-2002-25180#a44) · [Precepto cotejado](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a128)

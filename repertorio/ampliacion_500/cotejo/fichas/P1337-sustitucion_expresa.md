@@ -1,19 +1,18 @@
-# Lectura de las referencias tras la refundición de las leyes de discapacidad
+# Reserva de plazas de formación sanitaria por discapacidad
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
-- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua.
-- **Qué cambia al aplicarla.** La reserva de plazas del 7 por ciento se fija en la propia ley sanitaria.
+- **Qué dice la norma.** El artículo 22.3 de la Ley 44/2003 prevé al menos un 7 % de reserva y cita el artículo 1.2 de la Ley 51/2003 para identificar a las personas con discapacidad.
+- **Cuál es el problema.** La adicional única del RDL 1/2013 reconduce la definición al artículo 4 vigente. Sus equiparaciones se aplican con los límites materiales previstos y la ley sanitaria mantiene sus requisitos propios.
+- **Qué cambia al aplicarla.** Para participar por la reserva se comprueban acreditación, superación del proceso y compatibilidad funcional conforme a la especialidad y convocatoria aplicables.
 
-La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
+## Fundamento del dictamen
 
-## BOE-A-2003-21340:a22:4
+Artículo 22.3 de la Ley 44/2003 y adicional única y artículo 4 del RDL 1/2013.
 
-La disposición adicional única del Real Decreto Legislativo 1/2013 traslada las referencias a la Ley 51/2003 a los preceptos correspondientes del texto refundido. El artículo 4 de este identifica a las personas titulares de los derechos. La reserva de plazas del 7 por ciento se fija en la propia ley sanitaria.
+## Textos para comprobarlo
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2003-21340#a22
-- https://www.boe.es/buscar/act.php?id=BOE-A-2003-22066
-- https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632#a4
-
-[Cláusula de sustitución](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632#daunica)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2003-21340#a22)
+- [BOE-A-2003-22066 Ley 51/2003, de 2 de diciembre, de igualdad de oportunidades, no discriminación y accesibilidad universal de las personas con di](https://www.boe.es/buscar/act.php?id=BOE-A-2003-22066)
+- [Artículo 4. Titulares de los derechos.](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632#a4)
+- [Cláusula de sustitución](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632#daunica)

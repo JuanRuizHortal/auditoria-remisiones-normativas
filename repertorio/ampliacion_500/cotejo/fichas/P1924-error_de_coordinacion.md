@@ -1,28 +1,29 @@
 # Invalidez y recursos de contratos de defensa
 
-**Importancia: alta.**
+**Importancia: media.**
 
-- **Qué dice la norma.** El contenido de la notificación se vincula al recurso del antiguo artículo 310.
-- **Cuál es el problema.** Debe cotejarse con los artículos 44 y siguientes y 151 de la Ley 9/2017 y con las especialidades de defensa. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017.
-- **Qué cambia al aplicarla.** Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior.
+- **Qué dice la norma.** Los artículos 33 y 59 de la Ley 24/2011 remiten al régimen del recurso especial de la Ley 30/2007 al regular la notificación de adjudicación y su impugnación.
+- **Cuál es el problema.** El régimen general se refundió en 2011 y posteriormente pasó a la Ley 9/2017. El TACRC, expediente 1132/2022, identifica los artículos 44 y siguientes como el destino actual de la referencia del artículo 59.
+- **Qué cambia al aplicarla.** La entidad debe consultar el régimen especial de defensa y, para el recurso, las reglas actuales a las que reconduce el Tribunal. Conviene actualizar la referencia en la ley para facilitar esa consulta.
 
-El contenido de la notificación se vincula al recurso del antiguo artículo 310. Debe cotejarse con los artículos 44 y siguientes y 151 de la Ley 9/2017 y con las especialidades de defensa. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017. Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior.
+## Fundamento del dictamen revisado
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2011-13239#a33
-- https://www.boe.es/buscar/act.php?id=BOE-A-2007-18874
-- https://www.boe.es/buscar/act.php?id=BOE-A-2011-17887#daunica
-- https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#dd
-- https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#dt
+Precisar que existe interpretación administrativa expresa. Separar las normas sobre notificación, recurso y los demás supuestos de invalidez.
 
-## Pasajes cotejados
+## Textos para comprobarlo
 
-- P1924. El contenido de la notificación se vincula al recurso del antiguo artículo 310. Debe cotejarse con los artículos 44 y siguientes y 151 de la Ley 9/2017 y con las especialidades de defensa. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017. Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior. [BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2011-13239#a33)
-- P1934. La regla sobre invalidez se remite a los artículos 31 a 36 de la Ley 30/2007. Hoy el marco general se encuentra en los artículos 38 a 43 de la Ley 9/2017. Conviene preservar las especialidades de la ley de defensa. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017. Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior. [BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2011-13239#a55)
-- P1935. La privación de la posibilidad de recurso se define por los antiguos artículos 310 y siguientes. La regulación general actual del recurso especial empieza en el artículo 44 de la Ley 9/2017. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017. Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior. [BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2011-13239#a56)
-- P1936. La remisión sobre efectos de la declaración de nulidad apunta al artículo 35.1 de la Ley 30/2007. Su materia figura en el artículo 42 de la Ley 9/2017. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017. Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior. [BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2011-13239#a57)
-- P1937. La competencia para tramitar y decidir la cuestión de nulidad sigue vinculada al anterior artículo 311. La Ley 9/2017 regula los tribunales y el recurso en los artículos 44 a 46. La revisión debe atender a la configuración especial de la cuestión en defensa. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017. Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior. [BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2011-13239#a58)
-- P1939. La tramitación de la cuestión de nulidad conserva una remisión a los antiguos artículos 314 y siguientes. Las reglas generales actuales del recurso se consultan en los artículos 50 y siguientes de la Ley 9/2017, con las salvedades de la ley especial. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017. Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior. [BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2011-13239#a58)
-- P1940. La ley especial vincula el recurso al régimen de los artículos 310 a 319 derogados. Conviene coordinar el procedimiento y los actos recurribles con los artículos 44 y siguientes sin trasladar automáticamente todos sus umbrales. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017. Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior. [BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2011-13239#a59)
-- P1941. La referencia al tribunal estatal apunta al antiguo artículo 311.1. El Tribunal Administrativo Central de Recursos Contractuales se regula hoy en el artículo 45 de la Ley 9/2017. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017. Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior. [BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2011-13239#a59)
-- P1942. La competencia de las comunidades autónomas sigue remitiendo al antiguo artículo 311. El marco general vigente para órganos autonómicos está en el artículo 46 de la Ley 9/2017. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017. Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior. [BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2011-13239#a59)
-- P1943. La lista de actos recurribles remite al artículo 310.2 derogado. En la ley actual la regulación general se localiza en el artículo 44.2, con reserva de las especialidades de defensa. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017. Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior. [BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2011-13239#a59)
+- [Precepto de origen · BOE-A-2011-13239#a33](https://www.boe.es/buscar/act.php?id=BOE-A-2011-13239#a33)
+- [Texto de contraste · BOE-A-2007-18874](https://www.boe.es/buscar/act.php?id=BOE-A-2007-18874)
+- [Texto de contraste · BOE-A-2011-17887#daunica](https://www.boe.es/buscar/act.php?id=BOE-A-2011-17887#daunica)
+- [Texto de contraste · BOE-A-2017-12902#dd](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#dd)
+- [Texto de contraste · BOE-A-2017-12902#dt](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#dt)
+- [Precepto de origen · BOE-A-2011-13239#a55](https://www.boe.es/buscar/act.php?id=BOE-A-2011-13239#a55)
+- [Precepto de origen · BOE-A-2011-13239#a56](https://www.boe.es/buscar/act.php?id=BOE-A-2011-13239#a56)
+- [Precepto de origen · BOE-A-2011-13239#a57](https://www.boe.es/buscar/act.php?id=BOE-A-2011-13239#a57)
+- [Precepto de origen · BOE-A-2011-13239#a58](https://www.boe.es/buscar/act.php?id=BOE-A-2011-13239#a58)
+- [Precepto de origen · BOE-A-2011-13239#a59](https://www.boe.es/buscar/act.php?id=BOE-A-2011-13239#a59)
+- [Texto de contraste · BOE-A-2017-12902#a4-4](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a4-4)
+
+## Antecedente público
+
+El Tribunal Administrativo Central de Recursos Contractuales explica cómo leer la remisión antigua al procedimiento de recurso en el expediente 1132/2022, página 8. Su explicación se refiere a ese extremo concreto. [Consultar la fuente](https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=RojHhBH%2BwGSQuLQCcUUGZT2PbX7deXxpSrXOPpnpHgPowHbmEXBSWyUElxeNmh1p5cH3kPlqxr2BGqs7k8kcdIQJcZOMH7dbkGyWm7QLuQ4%3D&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D#page=8).

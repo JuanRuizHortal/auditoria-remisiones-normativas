@@ -1,24 +1,19 @@
-# Prioridad 2 · posición absoluta 360
+# Reutilización de información del sector público. Renumeración de un apartado
 
-**Importancia: alta.**
+**Importancia: media.**
 
-- **Qué dice la norma.** El pasaje remite a Ley 37/2007.
-- **Cuál es el problema.** Error. El artículo 8.1 del RD 1495/2011 cita el artículo 4.2.a de la Ley 37/2007 para la reutilización sin condiciones específicas. Desde el RDL 24/2021 esa modalidad está en el artículo 4.1.a.
-- **Qué cambia al aplicarla.** El 4.2 regula cuándo cabe imponer condiciones.
+- **Qué dice la norma.** El artículo 8.1 del Real Decreto 1495/2011 cita el artículo 4.2.a de la Ley 37/2007 para la reutilización sin condiciones específicas.
+- **Cuál es el problema.** El artículo 4.1.a contiene ahora esa modalidad. El apartado 2 regula los supuestos en que cabe imponer condiciones.
+- **Qué cambia al aplicarla.** La modalidad sigue identificable. Para consultar las condiciones de reutilización se debe distinguir entre la modalidad del apartado 1 y las restricciones admitidas por el 2.
 
-`BOE-A-2011-17560:a8:1` · Artículo 8 · corte de 9 de diciembre de 2026.
+## Fundamento del dictamen revisado
 
-**Error.** El artículo 8.1 del RD 1495/2011 cita el artículo 4.2.a de la Ley 37/2007 para la reutilización sin condiciones específicas. Desde el RDL 24/2021 esa modalidad está en el artículo 4.1.a. El 4.2 regula cuándo cabe imponer condiciones.
+Es un problema de consulta demostrable; el régimen actual está definido.
 
-## Rastro de partida
+## Textos para comprobarlo
 
-- Ley 37/2007 → BOE-A-2007-19814, art. 4 (cambio_de_contenido).
-
-La redacción de la que se extrajo el párrafo se identifica en el XML por `BOE-A-2011-17560` y fecha registrada de vigencia `20111109`. El párrafo del XML coincide con el de remisiones.csv.
-
-## Fuentes
-
-- [BOE-A-2011-17560#a8](https://www.boe.es/buscar/act.php?id=BOE-A-2011-17560#a8)
+- [Precepto de origen · BOE-A-2011-17560#a8](https://www.boe.es/buscar/act.php?id=BOE-A-2011-17560#a8)
 - [BOE-A-2011-17560](https://www.boe.es/buscar/doc.php?id=BOE-A-2011-17560)
 - [BOE-A-2007-19814](https://www.boe.es/buscar/doc.php?id=BOE-A-2007-19814)
 - [BOE-A-2021-17910](https://www.boe.es/buscar/doc.php?id=BOE-A-2021-17910)
+- [Texto de contraste · BOE-A-2007-19814#a4](https://www.boe.es/buscar/act.php?id=BOE-A-2007-19814#a4)

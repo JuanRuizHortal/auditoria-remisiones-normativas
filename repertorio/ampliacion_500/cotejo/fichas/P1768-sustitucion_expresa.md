@@ -2,20 +2,20 @@
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** La Ley 39/2015 derogó la Ley 11/2007 y su derogatoria única.3 ordena entender las remisiones de normas vigentes como hechas a las disposiciones que regulan la misma materia.
-- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua. Se aplican además las reglas complementarias de identificación y firma de las administraciones y de funcionamiento electrónico.
-- **Qué cambia al aplicarla.** Los tres pasajes afectan respectivamente a la autenticación de anuncios, la edición electrónica y las condiciones técnicas de remisión.
+- **Qué dice la norma.** El RD 181/2008 cita la Ley 11/2007 para la edición electrónica, la autenticación de anuncios y las especificaciones de remisión al sistema automatizado del BOE.
+- **Cuál es el problema.** La derogatoria única.3 de la Ley 39/2015 dirige esas citas a su regulación por materia. La firma del personal público se completa con el artículo 43 de la Ley 40/2015 y las reglas reglamentarias actuales.
+- **Qué cambia al aplicarla.** Se distinguen la autenticidad del original remitido, la edición oficial y las condiciones técnicas de envío.
 
-La Ley 39/2015 derogó la Ley 11/2007 y su derogatoria única.3 ordena entender las remisiones de normas vigentes como hechas a las disposiciones que regulan la misma materia. Se aplican además las reglas complementarias de identificación y firma de las administraciones y de funcionamiento electrónico. Los tres pasajes afectan respectivamente a la autenticación de anuncios, la edición electrónica y las condiciones técnicas de remisión.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2008-2389#a21
-- https://www.boe.es/buscar/act.php?id=BOE-A-2007-12352
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#ddunica
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a43
-- https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032
+Artículos 2 y 21 y adicional primera del RD 181/2008, derogatoria única.3 de la Ley 39/2015 y artículo 43 de la Ley 40/2015.
 
-Pasajes afectados
+## Textos para comprobarlo
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2008-2389#a21
-- https://www.boe.es/buscar/act.php?id=BOE-A-2008-2389#a2
-- https://www.boe.es/buscar/act.php?id=BOE-A-2008-2389#daprimera
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2008-2389#a21)
+- [BOE-A-2007-12352 Ley 11/2007, de 22 de junio, de acceso electrónico de los ciudadanos a los Servicios Públicos.](https://www.boe.es/buscar/act.php?id=BOE-A-2007-12352)
+- [Disposición derogatoria única. Derogación normativa.](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#ddunica)
+- [Artículo 43. Firma electrónica del personal al servicio de las Administraciones Públicas.](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a43)
+- [BOE-A-2021-5032 Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector público por m](https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2008-2389#a2)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2008-2389#daprimera)

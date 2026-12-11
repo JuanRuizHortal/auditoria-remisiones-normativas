@@ -1,19 +1,19 @@
 # Plazos de pago en la ley de contratos de defensa
 
-**Importancia: alta.**
+**Importancia: media.**
 
-- **Qué dice la norma.** Los plazos del subcontratista remiten al artículo 200 de la Ley 30/2007.
-- **Cuál es el problema.** La Ley 9/2017 regula actualmente el pago del precio y el pago a subcontratistas en los artículos 198 y 216. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017.
-- **Qué cambia al aplicarla.** Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior.
+- **Qué dice la norma.** El artículo 66.2 de la ley de defensa usa los plazos del antiguo artículo 200 para fijar el límite de los plazos de pago a subcontratistas.
+- **Cuál es el problema.** El precepto general se refundió y la Ley 9/2017 contiene reglas actuales sobre pago y subcontratación. El propio artículo 66 también fija el inicio del cómputo y condiciones especiales.
+- **Qué cambia al aplicarla.** Antes de calcular intereses o vencimientos deben examinarse el contrato, la aprobación de la factura, el artículo 66 y las normas sobre morosidad. Los artículos 198 y 216 sirven de contraste.
 
-Los plazos del subcontratista remiten al artículo 200 de la Ley 30/2007. La Ley 9/2017 regula actualmente el pago del precio y el pago a subcontratistas en los artículos 198 y 216. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017. Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior.
+## Fundamento del dictamen revisado
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2011-13239#a66
-- https://www.boe.es/buscar/act.php?id=BOE-A-2007-18874
-- https://www.boe.es/buscar/act.php?id=BOE-A-2011-17887#daunica
-- https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#dd
-- https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#dt
+No trasladar todos los efectos del contrato entre Administración y contratista a su relación con el subcontratista.
 
-## Pasajes cotejados
+## Textos para comprobarlo
 
-- P1944. Los plazos del subcontratista remiten al artículo 200 de la Ley 30/2007. La Ley 9/2017 regula actualmente el pago del precio y el pago a subcontratistas en los artículos 198 y 216. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017. Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior. [BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2011-13239#a66)
+- [Precepto de origen · BOE-A-2011-13239#a66](https://www.boe.es/buscar/act.php?id=BOE-A-2011-13239#a66)
+- [Texto de contraste · BOE-A-2007-18874](https://www.boe.es/buscar/act.php?id=BOE-A-2007-18874)
+- [Texto de contraste · BOE-A-2011-17887#daunica](https://www.boe.es/buscar/act.php?id=BOE-A-2011-17887#daunica)
+- [Texto de contraste · BOE-A-2017-12902#dd](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#dd)
+- [Texto de contraste · BOE-A-2017-12902#dt](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#dt)

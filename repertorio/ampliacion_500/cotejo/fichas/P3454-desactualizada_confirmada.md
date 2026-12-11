@@ -2,12 +2,16 @@
 
 **Importancia: alta.**
 
-- **Qué dice la norma.** La autorización utiliza los anexos I y II de Ley 22/2011 para identificar operaciones.
-- **Cuál es el problema.** En el régimen vigente, los anexos II y III de Ley 7/2022 corresponden a valorización y eliminación, y el anexo X exige sus códigos en la autorización.
-- **Qué cambia al aplicarla.** Hay que actualizar la referencia y cotejar código por código.
+- **Qué dice la norma.** La ley asturiana pide que la autorización identifique las operaciones de tratamiento de residuos por los códigos de los anexos I y II de la Ley 22/2011.
+- **Cuál es el problema.** La ley estatal de 2011 estaba derogada. La Ley 7/2022 recoge las operaciones de valorización en el anexo II y las de eliminación en el III, y concreta el contenido de la autorización en el anexo X.
+- **Qué cambia al aplicarla.** Al consignar qué operaciones se autorizan debe verificarse el código vigente de cada operación y la capacidad que corresponda. Cambiar solo el número de los anexos no garantiza que coincida la operación.
 
-La autorización utiliza los anexos I y II de Ley 22/2011 para identificar operaciones. En el régimen vigente, los anexos II y III de Ley 7/2022 corresponden a valorización y eliminación, y el anexo X exige sus códigos en la autorización. Hay que actualizar la referencia y cotejar código por código.
+## Fundamento del dictamen revisado
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2023-10347#a5-4
-- https://www.boe.es/buscar/act.php?id=BOE-A-2011-13046
-- https://www.boe.es/buscar/act.php?id=BOE-A-2022-5809
+El artículo 33.2 estatal exige operaciones desagregadas y el código determina el objeto de la autorización. No se ha comprobado error en una autorización individual.
+
+## Textos para comprobarlo
+
+- [Precepto de origen · BOE-A-2023-10347#a5-4](https://www.boe.es/buscar/act.php?id=BOE-A-2023-10347#a5-4)
+- [Texto de contraste · BOE-A-2011-13046](https://www.boe.es/buscar/act.php?id=BOE-A-2011-13046)
+- [Texto de contraste · BOE-A-2022-5809](https://www.boe.es/buscar/act.php?id=BOE-A-2022-5809)

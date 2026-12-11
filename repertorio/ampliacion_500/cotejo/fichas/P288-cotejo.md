@@ -1,25 +1,25 @@
-# Prioridad 2 · posición absoluta 288
+# Distribución de fondos estatales para empleo con apoyo
 
 **Importancia: media.**
 
-- **Qué dice la norma.** El pasaje remite a Ley 47/2003, Ley 56/2003.
-- **Cuál es el problema.** Error. La disposición adicional tercera del RD 870/2007 conserva para el reparto territorial la llamada al artículo 14 de la Ley 56/2003. Esa ley y su posterior texto refundido fueron derogados.
-- **Qué cambia al aplicarla.** La Ley 3/2023 regula la materia en el artículo 62 y mantiene la relación con el artículo 86 de la Ley 47/2003.
+- **Qué dice la norma.** La adicional tercera del Real Decreto 870/2007 clasifica las subvenciones como fondos de empleo de ámbito nacional y remite al artículo 14 de la Ley 56/2003. Si la gestión se ha transferido, cita también el artículo 86 de la Ley General Presupuestaria.
+- **Cuál es el problema.** La Ley de Empleo de 2003 y su refundido de 2015 fueron sucedidos en esta materia por la Ley 3/2023. Su artículo 62 conserva el enlace con el artículo 86 para créditos correspondientes a competencias cuya gestión se ha transferido.
+- **Qué cambia al aplicarla.** Para el reparto deben consultarse el artículo 62, la Ley General Presupuestaria y los traspasos aplicables. La referencia antigua afecta a la localización del régimen de financiación.
 
-`BOE-A-2007-13588:datercera:3` · Disposición adicional tercera · corte de 9 de diciembre de 2026.
+## Fundamento del dictamen
 
-**Error.** La disposición adicional tercera del RD 870/2007 conserva para el reparto territorial la llamada al artículo 14 de la Ley 56/2003. Esa ley y su posterior texto refundido fueron derogados. La Ley 3/2023 regula la materia en el artículo 62 y mantiene la relación con el artículo 86 de la Ley 47/2003.
+Real Decreto 870/2007, adicional tercera.1 y 2. Ley 3/2023, artículo 62.1 y derogatoria única. Ley 47/2003, artículo 86. Real Decreto 818/2021, artículos 47 y 50.
 
-## Rastro de partida
+## Textos para comprobarlo
 
-- Ley 47/2003 → BOE-A-2003-21614, art. 86 (cambio_de_contenido).
-- Ley 56/2003 → BOE-A-2003-23102, art. 14 (destino_historico).
-
-La redacción de la que se extrajo el párrafo se identifica en el XML por `BOE-A-2007-13588` y fecha registrada de vigencia `20070715`. El párrafo del XML coincide con el de remisiones.csv.
-
-## Fuentes
-
-- [BOE-A-2007-13588#datercera](https://www.boe.es/buscar/act.php?id=BOE-A-2007-13588#datercera)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2007-13588#datercera)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2003-23102)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11431)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365#a6-4)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365#dd)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2021-15771#a4-9)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2021-15771#a5-2)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a86)
 - [BOE-A-2007-13588](https://www.boe.es/buscar/doc.php?id=BOE-A-2007-13588)
 - [BOE-A-2003-23102](https://www.boe.es/buscar/doc.php?id=BOE-A-2003-23102)
 - [BOE-A-2015-11431](https://www.boe.es/buscar/doc.php?id=BOE-A-2015-11431)

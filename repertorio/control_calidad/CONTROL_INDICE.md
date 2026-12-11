@@ -6,6 +6,10 @@ La fecha de publicación de 203 normas estatales procede de los metadatos oficia
 
 El inventario concilia las tablas de dictámenes, los registros del piloto, la muestra, el texto de las fichas y la relación de equivalencias. Las fichas numeradas con un dictamen provisional sustituidas por un dictamen final se conservan como antecedentes enlazados. Los 9 hallazgos independientes sin una fila de dictamen constan con su norma y ancla en el propio documento. Los 4.238 pasajes de la cola conservan un dictamen único y todas las fichas enlazadas existen.
 
+## Edición histórica de los controles iniciales
+
+El desglose que sigue corresponde a la edición anterior a la revisión individual del grupo alto. Para la clasificación local revisada, consultar el [informe de control](INFORME_CONTROL_CALIDAD.md).
+
 ## Importancia de las fichas principales
 
 | Importancia | Fichas |
@@ -48,6 +52,6 @@ Se recotejaron las 82 fichas altas restantes tras cruzar el índice con el regis
 
 La tabla `conciliacion_importancia.csv` conserva la resolución de las 36 discrepancias detectadas entre la prioridad utilizada para seleccionar y organizar el recotejo jurídico y la importancia incorporada al índice. Cambiaron 12 grados tras revisar el contenido y el efecto de cada pasaje. Se mantienen los cuatro dictámenes de importancia indeterminada, con la condición documental que falta en cada uno.
 
-Se completó el cotejo del destino de las 41 fichas V2 que quedaban de este bloque. `cotejo_juridico_v2.csv` vincula en cada fila el precepto de origen, la fuente histórica, el destino funcional y su límite temporal. El artículo 18 del texto urbanístico asturiano exige especial atención para obras estatales urgentes o de excepcional interés público. La disposición adicional décima.1 del texto estatal atribuye la decisión al Consejo de Ministros y prevé un informe autonómico. El texto asturiano atribuye al Consejo de Gobierno la decisión en los conflictos que regula. [Texto asturiano](https://www.boe.es/buscar/act.php?id=BOE-A-2004-10070#a18) · [Texto estatal](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11723#dadecima)
+Se completó el cotejo del destino de las 41 fichas V2 que quedaban de este bloque. `cotejo_juridico_v2.csv` vincula en cada fila el precepto de origen, la fuente histórica, el destino funcional y su límite temporal. El artículo 18 separa expresamente los supuestos y mantiene una cita de 1992. Véase la [ficha revisada](../fichas/V2-0623.md) y el [acuerdo bilateral de 2004](https://www.boe.es/buscar/doc.php?id=BOE-A-2004-19118).
 
 En el cierre, P1821 se mantiene como antecedente de P1819. P1851 se individualiza respecto de P1850 porque la mesa especial de diálogo competitivo cuenta con una regla propia. El registro conserva las dos justificaciones.

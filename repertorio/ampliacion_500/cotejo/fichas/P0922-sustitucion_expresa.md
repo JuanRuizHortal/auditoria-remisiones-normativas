@@ -1,13 +1,16 @@
-# Consejerías asturianas. Regla expresa de cambio de referencias de 1991
+# Sustitución de denominaciones de consejerías en la reorganización asturiana de 1991
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** La disposición adicional tercera sustituye denominaciones de consejeros y consejerías por los de la organización de 1991.
-- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua. Hay una redirección expresa ligada a aquella estructura administrativa.
-- **Qué cambia al aplicarla.** Para localizar la regla aplicable hay que seguir la disposición de sustitución indicada en la ficha.
+- **Qué dice la norma.** La adicional tercera de la Ley asturiana 8/1991 sustituye denominaciones de Presidencia y Hacienda y Economía por las que enumera en las Leyes 1/1982 y 6/1984.
+- **Cuál es el problema.** La cláusula identifica los dos textos receptores y las denominaciones precisas de aquella reorganización. Su redacción no atribuye competencias a una estructura posterior.
+- **Qué cambia al aplicarla.** Para interpretar una actuación de aquella etapa se cotejan las denominaciones entonces vigentes. Para localizar un órgano actual se consulta el marco organizativo aplicable a la fecha.
 
-La disposición adicional tercera sustituye denominaciones de consejeros y consejerías por los de la organización de 1991. Hay una redirección expresa ligada a aquella estructura administrativa.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-1991-20736#tercera
-- https://www.boe.es/buscar/act.php?id=BOE-A-1984-19762
-- https://www.boe.es/buscar/act.php?id=BOE-A-1991-20736#tercera
+Adicional tercera de la Ley asturiana 8/1991 y leyes receptoras que enumera.
+
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-1991-20736#tercera)
+- [BOE-A-1984-19762 Ley 6/1984, de 5 de julio, del Presidente y del Consejo de Gobierno del Principado de Asturias.](https://www.boe.es/buscar/act.php?id=BOE-A-1984-19762)

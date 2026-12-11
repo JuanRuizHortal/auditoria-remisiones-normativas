@@ -1,21 +1,17 @@
-# Identificación del reglamento europeo para agentes de dinero electrónico
+# Número del reglamento europeo para agentes de dinero electrónico
 
-**Importancia: media.**
+**Importancia: baja.**
 
-- **Qué dice la norma.** El artículo 11.3 intercambia el año del reglamento europeo y la numeración errónea puede conducir a un acto distinto.
-- **Cuál es el problema.** El apartado 11.1 y el DOUE permiten recuperar la referencia de cooperación entre supervisores.
-- **Qué cambia al aplicarla.** El artículo 11.1 y el acto oficial de EUR-Lex identifican el mismo reglamento de cooperación entre supervisores con la numeración 2017/2055.
+- **Qué dice la norma.** El artículo 11.3 del RD 778/2012 cita el Reglamento Delegado (UE) 2015/2055 con fecha de 23 de junio de 2017, para entidades de otro Estado miembro que operan permanentemente en España con agentes.
+- **Cuál es el problema.** El acto procedente es el Reglamento Delegado (UE) 2017/2055, como se identifica en el apartado 1 y en el DOUE. La fecha es correcta y el año de la numeración está equivocado.
+- **Qué cambia al aplicarla.** La corrección permite localizar las normas técnicas de cooperación e intercambio de información entre autoridades sin alterar la regla de establecimiento del artículo.
 
-**Dictamen.** Errata de identificación, fuera del recuento de pasajes que originaron el cotejo.
+## Fundamento del dictamen
 
-El artículo 11.3 del Real Decreto 778/2012 cita el Reglamento Delegado (UE) 2015/2055 de 23 de junio de 2017. La redacción procede de la disposición final segunda.10 del Real Decreto 736/2019. El artículo 11.1 y el acto oficial de EUR-Lex identifican el mismo reglamento de cooperación entre supervisores con la numeración 2017/2055.
+Artículo 11.1 y 11.3 del RD 778/2012, reforma de 2019 y publicación oficial del Reglamento Delegado (UE) 2017/2055.
 
-**Consecuencia.** Buscar por el número escrito en el apartado 3 desorienta a las entidades y los agentes que consultan las normas sobre actividad en España.
+## Textos para comprobarlo
 
-**Corrección sugerida.** Sustituir 2015/2055 por 2017/2055 en el apartado 3.
-
-- https://www.boe.es/buscar/act.php?id=BOE-A-2012-5993#a11
-- https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-18425
-- https://www.boe.es/buscar/doc.php?id=DOUE-L-2017-82238
-
-[Texto del DOUE en el BOE](https://www.boe.es/buscar/doc.php?id=DOUE-L-2017-82238)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2012-5993#a11)
+- [BOE-A-2019-18425 Real Decreto 736/2019, de 20 de diciembre, de régimen jurídico de los servicios de pago y de las entidades de pago y por el que ](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-18425)
+- [Texto del DOUE en el BOE](https://www.boe.es/buscar/doc.php?id=DOUE-L-2017-82238)

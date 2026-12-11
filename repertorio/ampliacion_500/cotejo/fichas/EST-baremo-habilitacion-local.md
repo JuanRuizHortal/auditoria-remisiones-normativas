@@ -1,15 +1,19 @@
 # Dos porcentajes para los méritos generales de habilitación nacional
 
-**Importancia: alta.**
+**Importancia: no procede.**
 
-- **Qué dice la norma.** El pasaje remite a Ley 7/1985.
-- **Cuál es el problema.** Remisión a regulación superada. La disposición adicional novena.1 de la Ley 22/1993 conserva el 65 % de méritos generales y el 10 % autonómico, remitiendo al artículo 99.1 de la Ley 7/1985. El artículo 99 aparece derogado con el alcance indicado en el Estatuto Básico del Empleado Público. El artículo 92 bis.6 de la Ley 7/1985 y el artículo 31 del Real Decreto 128/2018 contienen el régimen general posterior.
-- **Qué cambia al aplicarla.** Los méritos generales alcanzan un mínimo del 80 % y los autonómicos pueden llegar al 15 %.
+- **Qué dice la norma.** La adicional novena.1 de la Ley 22/1993 fijó el baremo histórico asociado al artículo 99.1 del régimen local, con un 65 % para méritos generales y un 10 % autonómico.
+- **Cuál es el problema.** Se trata de una disposición de reforma histórica. El régimen general posterior del artículo 92 bis.6 y del RD 128/2018 establece al menos el 80 % para méritos generales y hasta el 15 % para los autonómicos.
+- **Qué cambia al aplicarla.** Para una convocatoria actual se consulta el régimen aplicable y sus posibles especialidades. No corresponde reescribir en el boletín la reforma histórica ni contarla como error vigente de alta importancia.
 
-**Remisión a regulación superada.** La disposición adicional novena.1 de la Ley 22/1993 conserva el 65 % de méritos generales y el 10 % autonómico, remitiendo al artículo 99.1 de la Ley 7/1985. El artículo 99 aparece derogado con el alcance indicado en el Estatuto Básico del Empleado Público. El artículo 92 bis.6 de la Ley 7/1985 y el artículo 31 del Real Decreto 128/2018 contienen el régimen general posterior. Los méritos generales alcanzan un mínimo del 80 % y los autonómicos pueden llegar al 15 %.
+## Fundamento del dictamen revisado
 
-Seguir el pasaje antiguo en una convocatoria actual puede llevar a emplear una ponderación desplazada. Conviene aclarar el alcance histórico de la disposición de 1993 o depurarla expresamente al revisar el bloque. Los regímenes territoriales especiales y los procedimientos anteriores requieren su propio examen.
+Se trata de una disposición de reforma histórica. El régimen general posterior del artículo 92 bis.6 y del RD 128/2018 establece al menos el 80 % para méritos generales y hasta el 15 % para los autonómicos.
 
-- [Disposición adicional novena](https://www.boe.es/buscar/act.php?id=BOE-A-1993-31153#danovena)
-- [Artículo 99 y nota de derogación](https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a99)
-- [Régimen reglamentario posterior](https://www.boe.es/buscar/act.php?id=BOE-A-2018-3760)
+## Textos para comprobarlo
+
+- [Precepto de origen · BOE-A-1993-31153#danovena](https://www.boe.es/buscar/act.php?id=BOE-A-1993-31153#danovena)
+- [Artículo 99 y nota de derogación · BOE-A-1985-5392#a99](https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a99)
+- [Régimen reglamentario posterior · BOE-A-2018-3760](https://www.boe.es/buscar/act.php?id=BOE-A-2018-3760)
+- [Texto de contraste · BOE-A-1985-5392#a92bis](https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a92bis)
+- [Texto de contraste · BOE-A-2018-3760#a3-3](https://www.boe.es/buscar/act.php?id=BOE-A-2018-3760#a3-3)

@@ -1,18 +1,20 @@
-# Referencias al procedimiento y al régimen jurídico común
+# Silencio en procedimientos asturianos: cita histórica ya actualizada en la norma receptora
 
-**Importancia: baja.**
+**Importancia: no procede.**
 
-- **Qué dice la norma.** La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
-- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua.
-- **Qué cambia al aplicarla.** El artículo 24.1 contiene el marco de silencio en procedimientos iniciados a solicitud del interesado, con previsión de excepciones por norma de rango legal.
+- **Qué dice la norma.** El artículo 7 de la Ley asturiana 15/2002 incorporó el régimen de silencio negativo a la Ley 2/1995 y citó el artículo 43.2 de la Ley 30/1992.
+- **Cuál es el problema.** El vigente artículo 9 bis.1 de la Ley 2/1995 cita ya expresamente el artículo 24 de la Ley 39/2015. El acto modificador refleja la redacción originaria.
+- **Qué cambia al aplicarla.** Para un procedimiento actual se aplica la Ley 2/1995 en su versión vigente y se verifica su inclusión en la enumeración sectorial.
 
-La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
+## Fundamento del dictamen
 
-## BOE-A-2003-2905:a7:4
+Artículo 7 de la Ley 15/2002, artículo 9 bis de la Ley 2/1995 y artículo 24 de la Ley 39/2015.
 
-La cláusula incorpora una regla sectorial de silencio desestimatorio. La disposición final cuarta de la Ley 39/2015 actualiza la cita a la Ley 30/1992. El artículo 24.1 contiene el marco de silencio en procedimientos iniciados a solicitud del interesado, con previsión de excepciones por norma de rango legal.
+## Textos para comprobarlo
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2003-2905#a7
-- https://www.boe.es/buscar/act.php?id=BOE-A-1992-26318#a43
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a24
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#dfcuaa
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2003-2905#a7)
+- [Artículo 43. Silencio administrativo en procedimientos iniciados a solicitud de interesado.](https://www.boe.es/buscar/act.php?id=BOE-A-1992-26318#a43)
+- [Artículo 24. Silencio administrativo en procedimientos iniciados a solicitud del interesado.](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a24)
+- [Disposición final cuarta. Referencias normativas.](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#dfcuaa)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-1995-10633)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-1995-10633#a9bis)

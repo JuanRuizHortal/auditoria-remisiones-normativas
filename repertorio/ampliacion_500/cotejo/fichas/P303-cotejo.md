@@ -1,24 +1,19 @@
-# Prioridad 2 · posición absoluta 303
+# Convenios de dependencia y valoración de disposiciones patrimoniales
 
 **Importancia: media.**
 
-- **Qué dice la norma.** El pasaje remite a Ley 39/2006.
-- **Cuál es el problema.** Error. La disposición adicional quinta.2 de la Ley 41/2007 atribuye los convenios entre el Estado y las comunidades autónomas al artículo 9 de la Ley 39/2006. La cooperación y los convenios están en el artículo 10 desde la redacción inicial.
-- **Qué cambia al aplicarla.** El artículo 9 regula el nivel mínimo garantizado.
+- **Qué dice la norma.** La adicional quinta.2 de la Ley 41/2007 exige incorporar a ciertos convenios entre el Estado y las comunidades autónomas una cláusula sobre la valoración de disposiciones patrimoniales al determinar la capacidad económica de solicitantes de prestaciones de dependencia.
+- **Cuál es el problema.** La disposición cita el artículo 9 de la Ley 39/2006, relativo al nivel mínimo garantizado. Los convenios del marco de cooperación se regulan desde el inicio en el artículo 10, en particular en su apartado 2.
+- **Qué cambia al aplicarla.** La corrección del artículo permite localizar los convenios a los que se refiere el mandato de incluir la cláusula. El contenido de la cláusula lo define el apartado 1 de la disposición remitente.
 
-`BOE-A-2007-21086:daquinta:6` · Disposición adicional quinta · corte de 9 de diciembre de 2026.
+## Fundamento del dictamen
 
-**Error.** La disposición adicional quinta.2 de la Ley 41/2007 atribuye los convenios entre el Estado y las comunidades autónomas al artículo 9 de la Ley 39/2006. La cooperación y los convenios están en el artículo 10 desde la redacción inicial. El artículo 9 regula el nivel mínimo garantizado.
+Ley 41/2007, adicional quinta. Ley 39/2006, artículos 9 y 10.
 
-## Rastro de partida
+## Textos para comprobarlo
 
-- Ley 39/2006 → BOE-A-2006-21990, art. 9 (cambio_de_contenido).
-
-La redacción de la que se extrajo el párrafo se identifica en el XML por `BOE-A-2007-21086` y fecha registrada de vigencia `20071209`. El párrafo del XML coincide con el de remisiones.csv.
-
-## Fuentes
-
-- [BOE-A-2007-21086#daquinta](https://www.boe.es/buscar/act.php?id=BOE-A-2007-21086#daquinta)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2007-21086#daquinta)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990#a9)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990#a10)
 - [BOE-A-2007-21086](https://www.boe.es/buscar/doc.php?id=BOE-A-2007-21086)
 - [BOE-A-2006-21990](https://www.boe.es/buscar/doc.php?id=BOE-A-2006-21990)
-- [BOE-A-2007-21086](https://www.boe.es/buscar/doc.php?id=BOE-A-2007-21086)

@@ -2,14 +2,18 @@
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** El artículo 153 bis de la Ley Hipotecaria conserva la referencia al artículo 2 de la Ley 2/1981.
-- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua. La disposición final sexta del RD-ley 24/2021 dice expresamente que esas referencias se entienden hechas al propio decreto-ley. La regla resuelve el cambio de norma.
-- **Qué cambia al aplicarla.** La determinación de todas las entidades afectadas exige cotejar la disposición hipotecaria con el ámbito y las categorías del decreto-ley, sin presumir igualdad de listas.
+- **Qué dice la norma.** El artículo 153 bis de la Ley Hipotecaria, introducido por la Ley 41/2007, remite al artículo 2 de la Ley 2/1981 para identificar entidades acreedoras.
+- **Cuál es el problema.** La final sexta del RDL 24/2021 dirige la referencia al decreto-ley vigente. Su cláusula identifica el destino normativo y no detalla una correspondencia cerrada de entidades.
+- **Qué cambia al aplicarla.** Para calificar la hipoteca de máximo se comprueba cómo encaja el acreedor en el marco vigente y en la propia Ley Hipotecaria. Conviene precisar legislativamente los casos en que el perímetro sea dudoso.
 
-El artículo 153 bis de la Ley Hipotecaria conserva la referencia al artículo 2 de la Ley 2/1981. La DF sexta del RD-ley 24/2021 dice expresamente que esas referencias se entienden hechas al propio decreto-ley. La regla resuelve el cambio de norma. La determinación de todas las entidades afectadas exige cotejar la disposición hipotecaria con el ámbito y las categorías del decreto-ley, sin presumir igualdad de listas.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2007-21086#a11
-- https://www.boe.es/buscar/act.php?id=BOE-A-1946-2453#a153bis
-- https://www.boe.es/buscar/act.php?id=BOE-A-1981-8598#asegundo
-- https://www.boe.es/buscar/act.php?id=BOE-A-2021-17910#dd
-- https://www.boe.es/buscar/act.php?id=BOE-A-2021-17910#df-6
+Artículo 153 bis de la Ley Hipotecaria y final sexta y derogatoria del RDL 24/2021.
+
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2007-21086#a11)
+- [Artículo 153 bis.](https://www.boe.es/buscar/act.php?id=BOE-A-1946-2453#a153bis)
+- [Artículo segundo.](https://www.boe.es/buscar/act.php?id=BOE-A-1981-8598#asegundo)
+- [Disposición derogatoria única. Derogación de normas.](https://www.boe.es/buscar/act.php?id=BOE-A-2021-17910#dd)
+- [Disposición final sexta. Referencias normativas.](https://www.boe.es/buscar/act.php?id=BOE-A-2021-17910#df-6)

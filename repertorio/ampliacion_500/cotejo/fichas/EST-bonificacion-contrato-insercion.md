@@ -2,14 +2,18 @@
 
 **Importancia: alta.**
 
-- **Qué dice la norma.** Error de remisión introducido en la propia reforma.
-- **Cuál es el problema.** La Ley 1/2026, en su disposición final cuarta.2, añadió al Real Decreto-ley 1/2023 el artículo 20.3, que remite al artículo 10 de la Ley 44/2007 para identificar la modalidad que da derecho a bonificación. La propia Ley 1/2026 reguló el contrato para la transición al empleo ordinario en el artículo 12 de la Ley 44/2007.
-- **Qué cambia al aplicarla.** El artículo 10 anterior figura suprimido.
+- **Qué dice la norma.** El artículo 20.3 del Real Decreto-ley 1/2023, añadido en 2026, vincula una bonificación al contrato de transición al empleo ordinario que sitúa en el artículo 10 de la Ley 44/2007.
+- **Cuál es el problema.** La misma reforma derogó ese artículo 10 y reguló el contrato en el artículo 12 de la Ley 44/2007. El artículo 10 que el precepto menciona después, al describir la cotización, pertenece al propio real decreto-ley.
+- **Qué cambia al aplicarla.** Para comprobar la modalidad de contrato hay que consultar el artículo 12 de la Ley 44/2007; para los requisitos y el importe de la bonificación, el régimen del Real Decreto-ley 1/2023.
 
-**Error de remisión introducido en la propia reforma.** La Ley 1/2026, en su disposición final cuarta.2, añadió al Real Decreto-ley 1/2023 el artículo 20.3, que remite al artículo 10 de la Ley 44/2007 para identificar la modalidad que da derecho a bonificación. La propia Ley 1/2026 reguló el contrato para la transición al empleo ordinario en el artículo 12 de la Ley 44/2007. El artículo 10 anterior figura suprimido.
+## Fundamento del dictamen revisado
 
-Conviene rectificar el destino de la cita sin alterar los requisitos ni los importes de la bonificación. La denominación del contrato hace identificable la figura regulada en el artículo 12. Para un expediente concreto hay que aplicar también las condiciones de la bonificación y la fecha pertinente.
+La nueva redacción evita confundir las dos referencias al número 10. El hecho confirmado es la cita equivocada, no la denegación de una bonificación.
 
-- [Real Decreto-ley 1/2023, artículo 20](https://www.boe.es/buscar/act.php?id=BOE-A-2023-625#a2-2)
-- [Ley 1/2026, texto publicado de la reforma](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-7967)
-- [Ley 44/2007](https://www.boe.es/buscar/act.php?id=BOE-A-2007-21492)
+## Textos para comprobarlo
+
+- [Precepto de origen · BOE-A-2023-625#a2-2](https://www.boe.es/buscar/act.php?id=BOE-A-2023-625#a2-2)
+- [Ley 1/2026, texto publicado de la reforma · BOE-A-2026-7967](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-7967)
+- [Ley 44/2007 · BOE-A-2007-21492](https://www.boe.es/buscar/act.php?id=BOE-A-2007-21492)
+- [Texto de contraste · BOE-A-2007-21492#a10](https://www.boe.es/buscar/act.php?id=BOE-A-2007-21492#a10)
+- [Texto de contraste · BOE-A-2007-21492#a12](https://www.boe.es/buscar/act.php?id=BOE-A-2007-21492#a12)

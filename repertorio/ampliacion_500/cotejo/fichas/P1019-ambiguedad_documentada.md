@@ -1,17 +1,21 @@
-# Facultad para cambiar el mínimo de capital de sociedades de garantía recíproca
+# Sociedades de garantía recíproca. Facultad para modificar el capital mínimo
 
 **Importancia: indeterminada.**
 
-- **Qué dice la norma.** El mínimo de capital está localizado y la disposición adicional 17 de la Ley 10/2014 prevé transición.
-- **Cuál es el problema.** Las fuentes permiten localizar la cita, pero dejan abierta su interpretación. Sigue sin acreditarse una habilitación reglamentaria vigente para modificar ese mínimo.
-- **Qué cambia al aplicarla.** Se conserva la incertidumbre sobre la consecuencia.
+- **Qué dice la norma.** El artículo 8 de la Ley 1/1994 fija 10 millones de euros de capital social mínimo y 15 millones de recursos propios computables. El apartado 2 remite al artículo 47.1.a de la Ley 26/1988 para modificar el capital mínimo.
+- **Cuál es el problema.** La Ley 10/2014 derogó la ley citada. Su adicional sexta reconduce las referencias a previsiones correspondientes, su adicional novena trata de disciplina y la decimoséptima contiene la transición. Ninguna de esas tres, por sí sola, identifica una habilitación sustitutiva equivalente.
+- **Qué cambia al aplicarla.** Los importes legales se comprueban directamente en el artículo 8. Sigue pendiente acreditar si existe una habilitación concreta para variar por reglamento el mínimo de capital. La habilitación sobre recursos propios es distinta.
 
-El artículo 8.2 se remite a la facultad del Gobierno recogida en el artículo 47.1.a de la Ley 26/1988. La DA sexta de la Ley 10/2014 remite a sus disposiciones correspondientes, pero su DA novena regula disciplina y no reproduce esa atribución específica. El mínimo aparece directamente en el artículo 8.1. Conviene precisar en la ley cuál es el cauce y la habilitación actual para alterarlo, sin inferir por analogía una potestad nueva.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-1994-5925#a8
-- https://www.boe.es/buscar/act.php?id=BOE-A-1988-18845#a47
-- https://www.boe.es/buscar/act.php?id=BOE-A-2014-6726#dasexta
-- https://www.boe.es/buscar/act.php?id=BOE-A-2014-6726#danovena
-- https://www.boe.es/buscar/act.php?id=BOE-A-1994-5925#a8
+Ley 1/1994, artículo 8 y adicional segunda. Ley 10/2014, adicionales sexta, novena y decimoséptima y derogatoria.
 
-La disposición adicional decimoséptima de la Ley 10/2014 da eficacia al nuevo mínimo establecido por ley y prevé planes de cumplimiento. Ese régimen temporal no prueba por sí mismo la subsistencia de la facultad general para cambiar la cifra mínima. [Disposición de transición del capital mínimo](https://www.boe.es/buscar/act.php?id=BOE-A-2014-6726#dadecimoseptima).
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-1994-5925#a8)
+- [Artículo 47.](https://www.boe.es/buscar/act.php?id=BOE-A-1988-18845#a47)
+- [Disposición adicional sexta. Referencias a la normativa derogada.](https://www.boe.es/buscar/act.php?id=BOE-A-2014-6726#dasexta)
+- [Disposición adicional novena. Régimen de ordenación y disciplina de las sociedades de garantía recíproca.](https://www.boe.es/buscar/act.php?id=BOE-A-2014-6726#danovena)
+- [Disposición de transición del capital mínimo](https://www.boe.es/buscar/act.php?id=BOE-A-2014-6726#dadecimoseptima)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-1994-5925#dasegunda)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2014-6726#dd)

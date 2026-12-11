@@ -1,17 +1,17 @@
-# Actividad transfronteriza de entidades de dinero electrónico
+# Actividad de entidades españolas de dinero electrónico en otro Estado miembro
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** El texto publicado y el artículo 10.1 consolidado dicen «establecidas en España en otro Estado miembro».
-- **Cuál es el problema.** Por el título y el artículo 22.1, se trata de entidades establecidas en España que operan en otro Estado miembro.
-- **Qué cambia al aplicarla.** Conviene precisar el verbo.
+- **Qué dice la norma.** El artículo 10.1 del RD 778/2012, redactado en 2019, remite al procedimiento del artículo 22.1 del RDL 19/2018 para la actividad en otro Estado miembro.
+- **Cuál es el problema.** La frase «establecidas en España en otro Estado miembro» mezcla el Estado de establecimiento y el Estado en que se presta la actividad. El encabezado y la norma de destino permiten distinguirlos.
+- **Qué cambia al aplicarla.** El procedimiento se aplica a entidades establecidas en España que operan en otro Estado miembro, mediante las vías previstas en la legislación sectorial.
 
-El texto publicado y el artículo 10.1 consolidado dicen «establecidas en España en otro Estado miembro». Por el título y el artículo 22.1, se trata de entidades establecidas en España que operan en otro Estado miembro. Conviene precisar el verbo.
+## Fundamento del dictamen
 
-**Consecuencia.** La frase es ambigua leída aisladamente. El contexto permite identificar el ámbito territorial del trámite.
+RD 778/2012, artículo 10.1. RDL 19/2018, artículo 22.1.
 
-**Corrección sugerida.** Indicar que las entidades establecidas en España emiten, distribuyen o reembolsan en otro Estado miembro o prestan allí los servicios correspondientes.
+## Textos para comprobarlo
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2019-18425#df-2
-- https://www.boe.es/buscar/act.php?id=BOE-A-2012-5993#a10
-- https://www.boe.es/buscar/act.php?id=BOE-A-2018-16036#ar-22
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2019-18425#df-2)
+- [Artículo 10. Solicitud de ejercicio del derecho de establecimiento y libre prestación de servicios en un Estado miembro de la Unión Europea por e](https://www.boe.es/buscar/act.php?id=BOE-A-2012-5993#a10)
+- [Artículo 22. Solicitud de ejercicio del derecho de establecimiento y libre prestación de servicios.](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16036#ar-22)

@@ -1,15 +1,20 @@
 # La tarjeta de estacionamiento mantiene el baremo de movilidad reducida derogado
 
-**Importancia: alta.**
+**Importancia: media.**
 
-- **Qué dice la norma.** Los artículos 3.1.a y 9 del Real Decreto 1056/2014 conservan el reenvío al derogado Real Decreto 1971/1999.
-- **Cuál es el problema.** El Real Decreto 888/2022 aprueba el nuevo baremo y su artículo 4.3.b utiliza el anexo IV para valorar las limitaciones en movilidad.
-- **Qué cambia al aplicarla.** Conviene revisar las remisiones que determinan la acreditación, respetando las resoluciones previas y el régimen transitorio.
+- **Qué dice la norma.** El reglamento estatal de la tarjeta de estacionamiento remite al baremo de movilidad de 1999 y al dictamen del órgano de valoración.
+- **Cuál es el problema.** El Real Decreto 888/2022 derogó el anterior. Su artículo 4.3.b establece una limitación final de movilidad del 25 % o superior conforme al baremo del anexo IV.
+- **Qué cambia al aplicarla.** En las valoraciones nuevas se aplica el baremo vigente. Hay que respetar los reconocimientos anteriores que cubra la transitoria; una referencia anticuada no revoca por sí misma una tarjeta.
 
-Los artículos 3.1.a y 9 del Real Decreto 1056/2014 conservan el reenvío al derogado Real Decreto 1971/1999. El Real Decreto 888/2022 aprueba el nuevo baremo y su artículo 4.3.b utiliza el anexo IV para valorar las limitaciones en movilidad. Conviene revisar las remisiones que determinan la acreditación, respetando las resoluciones previas y el régimen transitorio.
+## Fundamento del dictamen revisado
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2014-13362#a3
-- https://www.boe.es/buscar/act.php?id=BOE-A-2000-1546
-- https://www.boe.es/buscar/act.php?id=BOE-A-2022-17105
-- https://www.boe.es/buscar/act.php?id=BOE-A-2026-15683
-- https://www.boe.es/buscar/act.php?id=BOE-A-2014-13362#a9
+Los arts. 3.1.a y 9 acreditan el reenvío. La disposición valenciana de 2026 regula su ámbito y no constituye una reforma estatal de esos artículos.
+
+## Textos para comprobarlo
+
+- [Precepto de origen · BOE-A-2014-13362#a3](https://www.boe.es/buscar/act.php?id=BOE-A-2014-13362#a3)
+- [Texto de contraste · BOE-A-2000-1546](https://www.boe.es/buscar/act.php?id=BOE-A-2000-1546)
+- [Texto de contraste · BOE-A-2022-17105](https://www.boe.es/buscar/act.php?id=BOE-A-2022-17105)
+- [Texto de contraste · BOE-A-2026-15683](https://www.boe.es/buscar/act.php?id=BOE-A-2026-15683)
+- [Precepto de origen · BOE-A-2014-13362#a9](https://www.boe.es/buscar/act.php?id=BOE-A-2014-13362#a9)
+- [Texto de contraste · BOE-A-2022-17105#a4](https://www.boe.es/buscar/act.php?id=BOE-A-2022-17105#a4)

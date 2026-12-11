@@ -1,15 +1,24 @@
-# HUNOSA y sus filiales · Disposición adicional 55.4 de la Ley 9/2017
+# HUNOSA: año erróneo en la remisión sobre medios propios
 
-**Importancia: media.**
+**Importancia: baja.**
 
-- **Qué dice la norma.** La disposición sobre HUNOSA y sus filiales remite a dos artículos para determinar cuándo pueden recibir encargos como medios propios.
-- **Cuál es el problema.** El texto identifica la ley como 9/2007, aunque los artículos 32 y 33 sobre medios propios pertenecen a la Ley 9/2017 de Contratos del Sector Público.
-- **Qué cambia al aplicarla.** Para comprobar los requisitos de un encargo hay que consultar esos dos artículos de la Ley 9/2017. Buscar solo el año impreso conduce a otra ley.
+- **Qué dice la norma.** La adicional 55.4 de la Ley 9/2017 remite a los artículos 32 y 33 para cubrir lo que sus apartados anteriores dejan sin regular.
+- **Cuál es el problema.** La publicación original del RDL 11/2020 imprimió 9/2007 en el apartado 4. La corrección de abril de 2020 se limitó a otro inciso del apartado 1, aunque el texto consolidado de la norma modificadora muestra 9/2017. La Ley 31/2022 volvió a publicar 9/2007 al dar nueva redacción a ese apartado. El apartado 1 vigente sí identifica la Ley 9/2017.
+- **Qué cambia al aplicarla.** En un encargo a HUNOSA o sus filiales corresponde consultar los artículos 32 y 33 de la Ley 9/2017 según la entidad que encarga y las especialidades de la disposición.
 
-**Control R0575. Error material en el año, con discordancia entre dos textos consolidados.** Corte del 9 de diciembre de 2026.
+## Fundamento del dictamen
 
-- El Real Decreto-ley 11/2020, disposición final 7.2, añadió la disposición con vigencia indefinida desde el 2 de abril de 2020. Su publicación original pone «9/2007» en el apartado 4. La corrección oficial del 9 de abril de 2020 rectificó la referencia interna del apartado 1 a la propia disposición adicional. El año del apartado 4 queda fuera de esa corrección. [Publicación del 1 de abril de 2020, pág. 27959](https://www.boe.es/eli/es/rdl/2020/03/31/11) · [Corrección oficial BOE-A-2020-4377](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-4377)
-- El consolidado del real decreto-ley portador muestra «9/2017» en ese apartado. El consolidado de la Ley 9/2017, que recibió el precepto, muestra «9/2007» en la versión de 2020. Los XML reproducen esa discordancia. La fecha, los demás apartados y la materia de los artículos 32 y 33 identifican la Ley 9/2017. La Ley 9/2007 de Andalucía tiene fecha de 22 de octubre y otro objeto. [Consolidado del real decreto-ley](https://www.boe.es/buscar/act.php?id=BOE-A-2020-4208#df-7) · [Consolidado de la ley receptora](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#da-55) · [Ley andaluza 9/2007](https://www.boe.es/eli/es-an/l/2007/10/22/9)
-- La disposición final 27.14 de la Ley 31/2022 dio nueva redacción a la adicional desde el 1 de enero de 2023, con vigencia indefinida. El BOE publicado y los dos consolidados vuelven a poner «9/2007». La corrección de la Ley 31/2022 de marzo de 2023 no incluye este pasaje. La fecha de efectos identifica la redacción a consultar y las dos contienen el mismo año en la ley receptora. [Ley 31/2022, BOE, PDF pág. 333](https://www.boe.es/boe/dias/2022/12/24/pdfs/BOE-A-2022-22128.pdf#page=333) · [Corrección de marzo de 2023](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-5478)
+Final séptima.2 del RDL 11/2020, corrección de abril de 2020 y final 27.ª, catorce, de la Ley 31/2022.
 
-El apartado 4 remite al régimen de encargos a medios propios en lo que los apartados previos dejan sin regular. En una aplicación concreta deben comprobarse las condiciones del artículo 32 para los poderes adjudicadores y las del artículo 33 para las restantes entidades del sector público, además de las condiciones especiales de la disposición. Para reparar la literalidad procede proponer el cambio de «9/2007» por «9/2017» en una publicación oficial del órgano competente y armonizar los consolidados. [Artículo 32](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-4) · [Artículo 33](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-5)
+## Textos para comprobarlo
+
+- [Publicación del 1 de abril de 2020, pág. 27959](https://www.boe.es/eli/es/rdl/2020/03/31/11)
+- [Corrección oficial BOE-A-2020-4377](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-4377)
+- [Consolidado del real decreto-ley](https://www.boe.es/buscar/act.php?id=BOE-A-2020-4208#df-7)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#da-55)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2022-22128#df-27)
+- [Artículo 32](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-4)
+- [Artículo 33](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-5)
+- [Ley andaluza 9/2007](https://www.boe.es/eli/es-an/l/2007/10/22/9)
+- [Ley 31/2022, BOE, PDF pág. 333](https://www.boe.es/boe/dias/2022/12/24/pdfs/BOE-A-2022-22128.pdf#page=333)
+- [Corrección de marzo de 2023](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-5478)

@@ -1,24 +1,20 @@
-# Prioridad 2 · posición absoluta 321
+# La formación de los cuidadores no profesionales
 
-**Importancia: alta.**
+**Importancia: media.**
 
-- **Qué dice la norma.** El pasaje remite a Ley 39/2006.
-- **Cuál es el problema.** Error. El artículo 4.4 del RD 615/2007 cita el artículo 18.4 de la Ley 39/2006 para la formación de cuidadores no profesionales. La Ley 4/2026 suprimió ese apartado y recoge la formación en el artículo 4 bis.2.b.
-- **Qué cambia al aplicarla.** El apartado reglamentario aún conserva la cita anterior.
+- **Qué dice la norma.** El artículo 4.4 del RD 615/2007 establece una cotización por formación de cuidadores no profesionales y cita el artículo 18.4 de la Ley de Dependencia.
+- **Cuál es el problema.** La reforma de 2026 eliminó el apartado 18.4. Ahora el 4 bis.2.b reconoce formación y acompañamiento y el 36 trata la formación de cuidadores. Los contenidos no son idénticos.
+- **Qué cambia al aplicarla.** Conviene citar la regulación actual. La desaparición del número por sí sola no elimina la cotización que el propio reglamento cuantifica ni altera su financiación.
 
-`BOE-A-2007-9690:a4:8` · Artículo 4 · corte de 9 de diciembre de 2026.
+## Fundamento del dictamen revisado
 
-**Error.** El artículo 4.4 del RD 615/2007 cita el artículo 18.4 de la Ley 39/2006 para la formación de cuidadores no profesionales. La Ley 4/2026 suprimió ese apartado y recoge la formación en el artículo 4 bis.2.b. El apartado reglamentario aún conserva la cita anterior.
+La reforma de 2026 eliminó el apartado 18.4. Ahora el 4 bis.2.b reconoce formación y acompañamiento y el 36 trata la formación de cuidadores. Los contenidos no son idénticos.
 
-## Rastro de partida
+## Textos para comprobarlo
 
-- Ley 39/2006 → BOE-A-2006-21990, art. 18.4 (cambio_de_contenido).
-
-La redacción de la que se extrajo el párrafo se identifica en el XML por `BOE-A-2021-20578` y fecha registrada de vigencia `20211215`. El párrafo del XML coincide con el de remisiones.csv.
-
-## Fuentes
-
-- [BOE-A-2007-9690#a4](https://www.boe.es/buscar/act.php?id=BOE-A-2007-9690#a4)
+- [Precepto de origen · BOE-A-2007-9690#a4](https://www.boe.es/buscar/act.php?id=BOE-A-2007-9690#a4)
 - [BOE-A-2007-9690](https://www.boe.es/buscar/doc.php?id=BOE-A-2007-9690)
 - [BOE-A-2006-21990](https://www.boe.es/buscar/doc.php?id=BOE-A-2006-21990)
 - [BOE-A-2026-20528](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20528)
+- [Texto de contraste · BOE-A-2006-21990#a4-2](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990#a4-2)
+- [Texto de contraste · BOE-A-2006-21990#a36](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990#a36)

@@ -2,12 +2,16 @@
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** El precepto remite a la categoría de anulabilidad, que localiza el artículo 48 de la Ley 39/2015.
-- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua. Se mantiene la infracción de las reglas de la ley sectorial como fundamento de anulabilidad.
-- **Qué cambia al aplicarla.** Para localizar la regla aplicable hay que seguir la disposición de sustitución indicada en la ficha.
+- **Qué dice la norma.** El artículo 36.2 LGS define anulabilidad por las restantes infracciones del ordenamiento, en especial de la ley sectorial, y remite al artículo 63 de la Ley 30/1992.
+- **Cuál es el problema.** La final cuarta de la Ley 39/2015 reconduce la categoría al artículo 48 y sus condiciones sobre forma y plazo.
+- **Qué cambia al aplicarla.** Para una concesión se identifica la infracción y si el defecto produce anulabilidad, atendiendo al tipo y efecto del vicio.
 
-**Sustitución expresa.** La disposición final cuarta de la Ley 39/2015 reconduce las referencias a la Ley 30/1992 según la materia. El artículo 48 de la Ley 39/2015 regula las causas de anulabilidad a las que remite la ley de subvenciones. Actualizar la cita facilitaría la consulta. Para procedimientos históricos se debe atender a la disposición transitoria tercera.
+## Fundamento del dictamen
 
-- [Fuente 1](https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a36)
+Artículo 36.2 LGS y artículo 48 y final cuarta de la Ley 39/2015.
+
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a36)
 - [Fuente 2](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#dfcuaa)
 - [Fuente 3](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a48)

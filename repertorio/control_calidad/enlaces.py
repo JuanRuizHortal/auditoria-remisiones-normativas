@@ -86,6 +86,10 @@ def collect():
                 local.append([str(name), line_num, label, target, 'existe' if file_target.exists() else 'no_existe'])
             for match in URL.finditer(line):
                 target = clean_url(match.group())
+                if "):" in target:
+                    candidate = target.split("):", 1)[0]
+                    if candidate in links:
+                        target = candidate
                 if not urlsplit(target).hostname:
                     continue
                 label = links.get(target, "")

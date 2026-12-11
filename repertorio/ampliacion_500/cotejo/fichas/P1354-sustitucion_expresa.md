@@ -1,19 +1,18 @@
-# Correspondencia con el texto refundido de la Seguridad Social
+# Seguridad Social del personal estatutario a tiempo parcial
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
-- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua.
-- **Qué cambia al aplicarla.** La protección social del trabajo a tiempo parcial se consulta en los artículos 245 a 248 del texto refundido vigente, con sus reformas, mientras que el artículo 60 de la ley de origen identifica el nombramiento estatutario.
+- **Qué dice la norma.** La adicional 14.ª de la Ley 55/2003 remite a la adicional séptima del refundido de 1994 para el personal con nombramiento a tiempo parcial del artículo 60.
+- **Cuál es el problema.** La adicional única del RDL 8/2015 lleva la referencia a los artículos 245–248 y su normativa de desarrollo.
+- **Qué cambia al aplicarla.** Para una prestación se aplica la regla vigente de cómputo y, si procede, la transición correspondiente a la fecha. El encuadre del nombramiento sigue en el artículo 60.
 
-La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
+## Fundamento del dictamen
 
-## BOE-A-2003-23101:dadecimocuarta:1
+Artículo 60 y adicional 14.ª de la Ley 55/2003 y adicional única y artículos 245–248 del TRLGSS.
 
-La adicional única del Real Decreto Legislativo 8/2015 traslada las referencias a normas integradas al precepto correspondiente. La protección social del trabajo a tiempo parcial se consulta en los artículos 245 a 248 del texto refundido vigente, con sus reformas, mientras que el artículo 60 de la ley de origen identifica el nombramiento estatutario.
+## Textos para comprobarlo
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#dadecimocuarta
-- https://www.boe.es/buscar/act.php?id=BOE-A-1994-14960
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724
-
-[Cláusula de sustitución](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#daunica)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#dadecimocuarta)
+- [BOE-A-1994-14960 Real Decreto Legislativo 1/1994, de 20 de junio, por el que se aprueba el texto refundido de la Ley General de la Seguridad Soci](https://www.boe.es/buscar/act.php?id=BOE-A-1994-14960)
+- [BOE-A-2015-11724 Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Seguridad So](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724)
+- [Cláusula de sustitución](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#daunica)

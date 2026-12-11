@@ -1,24 +1,1046 @@
 ficha,categoria,importancia
 ampliacion_500/contraste/SUBASTA.md,Problema de remisión o coordinación,Alta
-ampliacion_500/cotejo/fichas/EST-dinero-electronico-reglamento-2017-2055.md,Error material,Media
+ampliacion_500/cotejo/fichas/EST-dinero-electronico-reglamento-2017-2055.md,Error material,Baja
 ampliacion_500/cotejo/fichas/EX-001-registro-habilitacion-datos.md,Problema de remisión o coordinación,Media
 ampliacion_500/cotejo/fichas/EX-002-auditoria-cuentas-justificativas.md,Error material,Baja
 ampliacion_500/cotejo/fichas/EX-002-contratos-confidencialidad.md,Problema de remisión o coordinación,Media
-ampliacion_500/cotejo/fichas/EX-003-contratos-encargados.md,Problema de remisión o coordinación,Media
-ampliacion_500/cotejo/fichas/EX-004-subvenciones-bdns-cesion.md,Problema de remisión o coordinación,Media
-ampliacion_500/cotejo/fichas/EX-005-subvenciones-control-cesion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/EX-003-contratos-encargados.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/EX-004-subvenciones-bdns-cesion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/EX-005-subvenciones-control-cesion.md,Problema de remisión o coordinación,Baja
 ampliacion_500/cotejo/fichas/EX-006-mercados-valores-disposicion-final.md,Problema de remisión o coordinación,Alta
-ampliacion_500/cotejo/fichas/EX-007-colchones-facultad-cnmv.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/EX-007-colchones-facultad-cnmv.md,Conclusión pendiente,Indeterminada
 ampliacion_500/cotejo/fichas/EX-LGSS-102-colaboracion-empresas.md,Problema de remisión o coordinación,Media
-ampliacion_500/cotejo/fichas/P0698-ambiguedad_documentada.md,Problema de claridad del formulario,
-ampliacion_500/cotejo/fichas/P3564-error_confirmado.md,Problema de remisión o coordinación,
-ampliacion_500/cotejo/fichas/P3581-error_confirmado.md,Problema de remisión o coordinación,
-ampliacion_500/cotejo/fichas/P379-cotejo.md,Problema de remisión o coordinación / Incidencia del rastreo o edición,
+ampliacion_500/cotejo/fichas/P0698-ambiguedad_documentada.md,Problema de claridad del formulario,Baja
+ampliacion_500/cotejo/fichas/P3564-error_confirmado.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P3581-error_confirmado.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P379-cotejo.md,Problema de remisión o coordinación / Incidencia del rastreo o edición,Alta
 ampliacion_500/cotejo/fichas/SUST-001-ley-30-1992.md,Sustitución prevista,Baja
-ampliacion_500/fichas/AST-1995-derogatoria.md,Error material,Media
-ampliacion_500/fichas/EST-2022-factura-gas.md,Error material,Media
+ampliacion_500/fichas/AST-1995-derogatoria.md,Error material,Baja
+ampliacion_500/fichas/EST-2022-factura-gas.md,Error material,Baja
 ampliacion_500/fichas/EST-2026-datos.md,Error material,Baja
 ampliacion_500/muestra/fichas/M011.md,Problema de remisión o coordinación,Media
 ampliacion_500/muestra/fichas/M028.md,Sustitución prevista,Baja
 ampliacion_500/muestra/fichas/M050.md,Error material,Baja
 fichas/V2-0058.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P2492-remision_desactualizada.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P3477-desactualizada.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P0777-error_de_coordinacion.md,Referencia histórica o transitoria,Baja
+ampliacion_500/cotejo/fichas/P369-cotejo.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P1870-desactualizada_confirmada.md,Problema de remisión o coordinación / Sustitución prevista,Media
+ampliacion_500/cotejo/fichas/P1924-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1342-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1944-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1864-desactualizada_confirmada.md,Problema de remisión o coordinación / Sustitución prevista,Media
+ampliacion_500/cotejo/fichas/P0883-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1052-error_de_coordinacion.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P1493-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/EX-008-subvenciones-tres-ofertas-contrato-menor.md,Problema de remisión o coordinación / Sustitución prevista,Media
+ampliacion_500/cotejo/fichas/P0799-error_de_coordinacion.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P1388-error_de_coordinacion.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1828-error_de_coordinacion.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P1844-remision_desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/muestra/seguimiento/A01_productos_inmovilizados.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P219-cotejo.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P1088-remision_desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/AST-urbanismo-228.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P368-cotejo.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/EST-garantia-reciproca-exencion.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/EST-baremo-habilitacion-local.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P3449-desactualizada_confirmada.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P182-cotejo.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P3452-desactualizada_confirmada.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P1014-error_de_coordinacion.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P0382-desajuste_reglamentario.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P2891-error_de_coordinacion.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P046-cotejo.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P2234-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P2337-desactualizada_confirmada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P191-cotejo.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P360-cotejo.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P0778-error_de_coordinacion.md,Referencia histórica o transitoria,Baja
+ampliacion_500/cotejo/fichas/P1481-remision_desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P0435-error_de_coordinacion.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P0808-error_de_coordinacion.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P2493-error_de_coordinacion.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P2467-remision_desactualizada.md,Conclusión pendiente,Indeterminada
+ampliacion_500/cotejo/fichas/P2997-error_de_coordinacion.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/EST-reintegros-mujeres-rurales.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1909-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+fichas/V2-0623.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P2795-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1396-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P0238-desajuste_reglamentario.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P2893-error_de_coordinacion.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P2468-remision_desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P061-cotejo.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P036-cotejo.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P3074-error_de_remision.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1863-desactualizada_confirmada.md,Problema de remisión o coordinación / Sustitución prevista,Media
+ampliacion_500/cotejo/fichas/P234-cotejo.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P2364-error_de_coordinacion.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P1004-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P0769-error_de_redaccion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1386-error_de_coordinacion.md,Sustitución prevista,Media
+ampliacion_500/cotejo/fichas/P0889-error_de_coordinacion.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P1841-remision_desactualizada.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P285-cotejo.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P0660-error_de_redaccion.md,Referencia histórica o transitoria,Media
+ampliacion_500/cotejo/fichas/P1195-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1140-error_de_coordinacion.md,Problema de remisión o coordinación / Sustitución prevista,Media
+ampliacion_500/cotejo/fichas/P0867-error_de_coordinacion.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P3261-desactualizada_confirmada.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P3025-error_de_coordinacion.md,Incidencia histórica,Media
+ampliacion_500/cotejo/fichas/P370-cotejo.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P3454-desactualizada_confirmada.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P1813-remision_desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1767-remision_desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P0719-error_de_coordinacion.md,Referencia histórica o transitoria,Baja
+ampliacion_500/cotejo/fichas/P1465-error_de_remision.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P1036-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1139-error_de_coordinacion.md,Problema de remisión o coordinación / Sustitución prevista,Media
+ampliacion_500/cotejo/fichas/P1832-remision_desactualizada.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/EST-bonificacion-contrato-insercion.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P3115-error_de_coordinacion.md,Incidencia histórica,Media
+ampliacion_500/cotejo/fichas/P1743-error_de_coordinacion.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P184-cotejo.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P2548-error_de_coordinacion.md,Problema de remisión o coordinación / Sustitución prevista,Alta
+ampliacion_500/cotejo/fichas/P1993-error_de_coordinacion.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P035-cotejo.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P0442-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P321-cotejo.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/AST-tasas-ensayos-promotor.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1908-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+fichas/V2-0401.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P1820-remision_desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P2020-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P0792-error_de_coordinacion.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P0914-remision_desactualizada.md,Conclusión pendiente,Indeterminada
+ampliacion_500/contraste/HUNOSA.md,Error material,Baja
+ampliacion_500/contraste/SUBVENCIONES.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/EX-009-firma-electronica-esquema-seguridad.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P0154-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P0155-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P0156-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P0244-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P0258-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P0381-desajuste_reglamentario.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P0383-desajuste_reglamentario.md,Problema de remisión o coordinación,Alta
+ampliacion_500/cotejo/fichas/P0397-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P0432-error_coordinacion_prospectivo.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P0441-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P0452-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P0473-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P0492-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P0519-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P058-cotejo.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P0589-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P0590-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P064-cotejo.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P0656-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P0793-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P0848-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P0869-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P0903-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P0911-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P0913-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P0916-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1006-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1040-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1041-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1043-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1068-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P1109-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1120-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1121-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1122-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1123-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P1135-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1136-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1144-error_de_coordinacion.md,Problema de remisión o coordinación / Sustitución prevista,Media
+ampliacion_500/cotejo/fichas/P1145-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1146-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P1147-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P1148-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P1160-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1161-remision_desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1162-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P1172-remision_desactualizada.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P1173-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1174-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1175-remision_desactualizada.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1220-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P1255-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1257-remision_desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1259-remision_desactualizada.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P1260-remision_desactualizada.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P1276-remision_desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1300-remision_desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1335-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P1336-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1340-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1397-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P1398-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P1399-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1412-desactualizada_confirmada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1420-desactualizada_confirmada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1494-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1519-remision_desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1520-remision_desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1521-remision_desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1523-remision_desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1539-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1540-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1541-remision_desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1546-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P1551-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1552-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1553-remision_desactualizada.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P1591-remision_desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1633-remision_desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1634-remision_desactualizada.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P1649-remision_desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1660-error_confirmado.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P1661-sustitucion_expresa.md,Problema de remisión o coordinación / Sustitución prevista,Media
+ampliacion_500/cotejo/fichas/P1663-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1717-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1786-desactualizada_confirmada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1790-desactualizada_confirmada.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P1819-remision_desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1848-remision_desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1849-remision_desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1850-remision_desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1851-remision_desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1852-remision_desactualizada.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P1853-remision_desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1896-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1907-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1914-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1917-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1918-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1922-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1925-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1926-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1928-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1945-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P2013-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P2044-desactualizada_confirmada.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P2054-desactualizada_confirmada.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P2084-error_de_coordinacion.md,Sustitución prevista,Media
+ampliacion_500/cotejo/fichas/P211-cotejo.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P2218-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P2220-error_confirmado.md,Error material,Media
+ampliacion_500/cotejo/fichas/P2221-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P2222-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P2229-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P2248-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P2268-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P2269-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P227-cotejo.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P2280-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P2281-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P2283-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P2295-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P2299-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P2304-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P2305-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P2331-desactualizada_confirmada.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P2333-desactualizada_confirmada.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P2338-desactualizada_confirmada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P240-renumeracion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P2443-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P2452-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P2469-remision_desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P250-renumeracion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P2504-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P2696-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P2721-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P2839-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P2864-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P2869-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P2871-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P2877-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P288-cotejo.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P2880-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P2924-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P2993-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P2998-error_de_remision.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P2999-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P3000-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P303-cotejo.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P3046-error_de_remision.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P3050-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P3164-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P3174-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P3178-error_confirmado.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P319-cotejo.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P3191-error_de_coordinacion.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P3199-desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P3214-desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P3228-desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P3274-desactualizada_confirmada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P3280-desactualizada_confirmada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P3282-desactualizada_confirmada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P3287-desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P3288-desactualizada.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P3301-desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P3386-error_confirmado.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P3448-desactualizada_confirmada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P3450-desactualizada_confirmada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P3453-desactualizada_confirmada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P3456-error_material.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P357-cotejo.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P361-cotejo.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P364-cotejo.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P3640-desactualizada.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P3718-error_confirmado.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P3844-desactualizada.md,Problema de remisión o coordinación,Media
+fichas/R0055.md,Problema de remisión o coordinación,Baja
+fichas/R0062.md,Problema de remisión o coordinación,Media
+fichas/R0157.md,Problema de remisión o coordinación,Media
+fichas/R0159.md,Error material,Baja
+fichas/V2-0004.md,Problema de remisión o coordinación,Media
+fichas/V2-0005.md,Problema de remisión o coordinación,Baja
+fichas/V2-0006.md,Problema de remisión o coordinación,Baja
+fichas/V2-0093.md,Problema de remisión o coordinación,Baja
+fichas/V2-0118.md,Problema de remisión o coordinación,Baja
+fichas/V2-0170.md,Problema de remisión o coordinación,Media
+fichas/V2-0202.md,Problema de remisión o coordinación,Media
+fichas/V2-0234.md,Problema de remisión o coordinación,Media
+fichas/V2-0238.md,Problema de remisión o coordinación,Baja
+fichas/V2-0257.md,Cotejo sin incidencia,No procede
+fichas/V2-0300.md,Problema de remisión o coordinación,Media
+fichas/V2-0323.md,Problema de remisión o coordinación,Baja
+fichas/V2-0332.md,Problema de remisión o coordinación,Media
+fichas/V2-0347.md,Problema de remisión o coordinación,Media
+fichas/V2-0375.md,Problema de remisión o coordinación,Media
+fichas/V2-0423.md,Problema de remisión o coordinación,Media
+fichas/V2-0424.md,Problema de remisión o coordinación,Baja
+fichas/V2-0427.md,Problema de remisión o coordinación,Media
+fichas/V2-0447.md,Problema de remisión o coordinación,Media
+fichas/V2-0457.md,Problema de remisión o coordinación,Media
+fichas/V2-0466.md,Problema de remisión o coordinación,Media
+fichas/V2-0467.md,Problema de remisión o coordinación,Media
+fichas/V2-0554.md,Problema de remisión o coordinación,Baja
+fichas/V2-0558.md,Problema de remisión o coordinación,Media
+fichas/V2-0592.md,Problema de remisión o coordinación,Media
+fichas/V2-0593.md,Problema de remisión o coordinación,Media
+fichas/V2-0596.md,Problema de remisión o coordinación,Media
+fichas/V2-0626.md,Problema de remisión o coordinación,Media
+fichas/V2-0628.md,Problema de remisión o coordinación,Media
+fichas/V2-0629.md,Problema de remisión o coordinación,Media
+fichas/V2-0630.md,Problema de remisión o coordinación,Media
+ampliacion_500/contraste/SINDICATURA.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/066_BOE-A-2013-13811_dfprimera_1.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/067_BOE-A-2013-6732_a39_38.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/068_BOE-A-2013-6732_a62_1.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/069_BOE-A-2013-755_a3_2.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/070_BOE-A-2014-3376_a1-11_21.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/071_BOE-A-2015-10566_dfdecima_29.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/072_BOE-A-2015-10566_dfnovena_9.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/073_BOE-A-2015-11719_ddunica_5.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/074_BOE-A-2015-12051_a1-3_8.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/075_BOE-A-2015-2050_a1-5_2.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/076_BOE-A-2015-7731_aunico_21.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/077_BOE-A-2015-8343_a60_6.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/078_BOE-A-2016-10461_ai-3_17.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/079_BOE-A-2016-12115_pr-3_1.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/080_BOE-A-2017-10833_a7_16.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/081_BOE-A-2017-12902_a2-54_2.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/083_BOE-A-2017-12902_a8-9_12.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/084_BOE-A-2017-12902_da-24_3.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/085_BOE-A-2017-12902_da_21.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/088_BOE-A-2018-12131_dd_2.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/106_BOE-A-2020-1651_da-10_1.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/107_BOE-A-2020-9021_a5_2.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/108_BOE-A-2020-9021_a9_8.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/109_BOE-A-2020-909_a1_11.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/110_BOE-A-2020-909_a7_14.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/111_BOE-A-2021-13263_a1-7_4.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/112_BOE-A-2021-13263_a2-2_15.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/113_BOE-A-2021-14977_a1-4_41.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/115_BOE-A-2021-16234_a1-7_22.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/116_BOE-A-2021-17456_as_3.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/117_BOE-A-2021-17456_as_33.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/118_BOE-A-2021-17456_as_4.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/119_BOE-A-2021-17910_a8-9_2.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/120_BOE-A-2021-17910_a8-9_4.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/122_BOE-A-2021-21007_a2-3_24.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/123_BOE-A-2021-21007_df-5_13.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/125_BOE-A-2021-21106_a1-10_8.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/126_BOE-A-2021-21660_a2-2_11.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/127_BOE-A-2021-21660_a5_5.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/129_BOE-A-2021-5032_a6-7_5.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/130_BOE-A-2021-5397_a7_3.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/131_BOE-A-2021-9174_a7_3.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/132_BOE-A-2022-12925_a1-2_4.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/138_BOE-A-2022-3290_dt_1.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/140_BOE-A-2023-625_dd_6.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/141_BOE-A-2023-625_df-6_3.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/EST-ayudas-innovacion-agraria-fecha-lgs.md,Error material,Baja
+ampliacion_500/cotejo/fichas/EST-bdns-regla-publicacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/EST-concursal-253.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/EST-concursal-254.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/EST-incapacidad-temporal-estatutarios.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/EST-privilegio-concursal-Banco-Espana.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/LGS-a23-18.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/LGS-a23-19.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/LGS-a23-2.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/LGS-a23-24.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/LGS-a25-1.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/LGS-a26-1.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/LGS-a36-2.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/LGS-a36-4.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/LGS-a36-5.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/LGS-a42-1.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/LGS-a42-4.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/LGS-a65-3.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/LGS-a67-1.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P0097-error_de_redaccion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P021-cotejo.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P022-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P023-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P024-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P025-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P026-cotejo.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P027-cotejo.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P028-cotejo.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P029-cotejo.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P030-cotejo.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P031-cotejo.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P032-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P033-cotejo.md,Referencia histórica o transitoria,Baja
+ampliacion_500/cotejo/fichas/P034-cotejo.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P037-cotejo.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P038-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P0386-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P039-cotejo.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P040-cotejo.md,Incidencia del rastreo o edición,No procede
+ampliacion_500/cotejo/fichas/P041-cotejo.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P042-cotejo.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P043-cotejo.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P0430-desajuste_historico.md,Incidencia histórica,Baja
+ampliacion_500/cotejo/fichas/P044-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P045-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P047-cotejo.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P048-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P0489-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P049-cotejo.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P050-cotejo.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P051-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P052-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P053-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P054-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P055-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P056-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P057-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P059-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P0598-error_tipografico.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P060-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P062-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P063-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P0643-vigencia_transitoria.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P065-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P0727-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P0878-regimen_temporal.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P0880-error_tipografico.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P0881-error_tipografico.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P0922-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P0936-error_confirmado.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P1001-error_confirmado.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P1003-correspondencia_comprobada.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P1008-regimen_temporal.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P1018-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1019-ambiguedad_documentada.md,Conclusión pendiente,Indeterminada
+ampliacion_500/cotejo/fichas/P1053-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P1084-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P1152-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1169-error_de_coordinacion.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P1183-error_confirmado.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P1197-remision_desactualizada.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P1275-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1299-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1337-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1347-remision_desactualizada.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P1353-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1354-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1357-error_material.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P1360-remision_desactualizada.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P1380-sustitucion_expresa.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P1389-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1423-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1424-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1431-error_material.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P1453-sustitucion_expresa.md,Referencia histórica o transitoria,Baja
+ampliacion_500/cotejo/fichas/P1459-error_material.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P1462-remision_desactualizada.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P1464-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1467-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1468-remision_desactualizada.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P1469-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P1470-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1480-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1484-remision_desactualizada.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P1489-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1497-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1503-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1542-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1577-error_formal_historico.md,Incidencia histórica,Baja
+ampliacion_500/cotejo/fichas/P1593-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1594-error_formal.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P1599-sustitucion_expresa.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1604-remision_desactualizada.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P1605-sustitucion_expresa.md,Problema de remisión o coordinación,Media
+ampliacion_500/cotejo/fichas/P1607-remision_desactualizada.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P1616-sustitucion_expresa.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P1631-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1638-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1650-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1654-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1665-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1672-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1676-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1710-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1731-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1737-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1754-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1768-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1774-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P178-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P1781-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P179-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P1791-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P180-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P1806-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P181-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P1815-transitoria_historica.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P1826-remision_desactualizada.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P183-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P1840-error_material.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P1842-error_confirmado.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P1845-sustitucion_expresa.md,Conclusión pendiente,Indeterminada
+ampliacion_500/cotejo/fichas/P1847-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P185-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P186-cotejo.md,Conclusión pendiente,Indeterminada
+ampliacion_500/cotejo/fichas/P1868-error_material.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P187-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P188-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P1881-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1889-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P189-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P190-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P1904-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1905-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P192-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P193-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P194-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P195-cotejo.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P196-cotejo.md,Incidencia del rastreo o edición,Baja
+ampliacion_500/cotejo/fichas/P197-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P1979-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P198-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P199-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P1994-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P1995-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P200-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P2007-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P2012-error_confirmado.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P2019-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P203-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P204-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P205-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P206-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P207-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P208-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P209-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P210-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P2103-error_material.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P2104-error_material.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P212-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P2121-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P213-cotejo.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P2132-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P214-cotejo.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P215-cotejo.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P216-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P2168-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P217-cotejo.md,Incidencia del rastreo o edición,No procede
+ampliacion_500/cotejo/fichas/P218-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P220-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P2206-error_confirmado.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P221-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P2214-error_confirmado.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P222-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P223-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P224-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P225-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P2256-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P226-cotejo.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P2263-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P228-cotejo.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P2282-error_confirmado.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P229-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P2296-error_confirmado.md,Error material / Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P230-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P2309-error_de_coordinacion.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P231-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P232-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P233-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P2342-desactualizada_confirmada.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P235-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P2363-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P2414-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P2423-error_material.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P2431-error_material.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P2444-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P2451-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P2461-sustitucion_expresa.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P2463-remision_parcialmente_desactualizada.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P2466-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P2497-derogacion_historica.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P2531-regimen_temporal.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P2538-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P2568-error_confirmado.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P2575-ambiguedad_documentada.md,Conclusión pendiente,Indeterminada
+ampliacion_500/cotejo/fichas/P2644-regimen_temporal.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P2647-error_confirmado.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P2658-ambiguedad_documentada.md,Conclusión pendiente,Indeterminada
+ampliacion_500/cotejo/fichas/P2719-errata_formal.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P2720-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P2726-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P2850-errata_formal.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P2881-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P2918-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P3032-transitoria_historica.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P3114-error_de_coordinacion.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P3131-sustitucion_prevista.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P3181-error_confirmado.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P3196-regimen_temporal.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/P3202-error_confirmado.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P323-cotejo.md,Incidencia del rastreo o edición,No procede
+ampliacion_500/cotejo/fichas/P330-cotejo.md,Incidencia del rastreo o edición,No procede
+ampliacion_500/cotejo/fichas/P3308-error_confirmado.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P340-cotejo.md,Incidencia del rastreo o edición,No procede
+ampliacion_500/cotejo/fichas/P3403-error_material.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P341-cotejo.md,Incidencia del rastreo o edición,No procede
+ampliacion_500/cotejo/fichas/P3423-error_confirmado.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P3434-sustitucion_prevista.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P3463-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P348-cotejo.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/P3491-error_confirmado.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P3501-desactualizada.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P3508-error_material.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P3590-error_confirmado.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P3607-error_formal_historico.md,Incidencia histórica,Baja
+ampliacion_500/cotejo/fichas/P3652-sustitucion_prevista.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P3676-error_confirmado.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P3704-error_confirmado.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P3741-sustitucion_prevista.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P3742-desactualizada.md,Problema de remisión o coordinación,Baja
+ampliacion_500/cotejo/fichas/P3762-error_confirmado.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P3818-error_material.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P3824-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P3828-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P3838-sustitucion_expresa.md,Sustitución prevista,Baja
+ampliacion_500/cotejo/fichas/P3855-error_confirmado.md,Error material,Baja
+ampliacion_500/cotejo/fichas/P3857-error_confirmado.md,Error material,Baja
+ampliacion_500/cotejo/fichas/REV_114_BOE-A-2021-15773_da_13.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/REV_121_BOE-A-2021-17910_df-3_21.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/REV_124_BOE-A-2021-21007_dt-3_5.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/REV_128_BOE-A-2021-4908_df-4_9.md,Referencia histórica o transitoria,No procede
+ampliacion_500/cotejo/fichas/REV_133_BOE-A-2022-15764_a2_1.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/REV_135_BOE-A-2022-15764_da-2_1.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/REV_136_BOE-A-2022-15764_da-3_1.md,Cotejo sin incidencia,No procede
+ampliacion_500/cotejo/fichas/REV_137_BOE-A-2022-23047_a2-3_8.md,Cotejo sin incidencia,No procede
+fichas/R0079.md,Error material,Baja
+fichas/R0162.md,Sustitución prevista,Baja
+fichas/R0310.md,Cotejo sin incidencia,No procede
+fichas/R0375.md,Cotejo sin incidencia,No procede
+fichas/R0407.md,Referencia histórica o transitoria,No procede
+fichas/R0434.md,Error material,Baja
+fichas/R0630.md,Cotejo sin incidencia,No procede
+fichas/V2-0007.md,Cotejo sin incidencia,No procede
+fichas/V2-0011.md,Cotejo sin incidencia,No procede
+fichas/V2-0012.md,Cotejo sin incidencia,No procede
+fichas/V2-0013.md,Sustitución prevista,Baja
+fichas/V2-0016.md,Cotejo sin incidencia,No procede
+fichas/V2-0017.md,Cotejo sin incidencia,No procede
+fichas/V2-0018.md,Cotejo sin incidencia,No procede
+fichas/V2-0019.md,Cotejo sin incidencia,No procede
+fichas/V2-0020.md,Cotejo sin incidencia,No procede
+fichas/V2-0021.md,Cotejo sin incidencia,No procede
+fichas/V2-0023.md,Cotejo sin incidencia,No procede
+fichas/V2-0024.md,Cotejo sin incidencia,No procede
+fichas/V2-0026.md,Cotejo sin incidencia,No procede
+fichas/V2-0033.md,Cotejo sin incidencia,No procede
+fichas/V2-0034.md,Sustitución prevista,Baja
+fichas/V2-0037.md,Cotejo sin incidencia,No procede
+fichas/V2-0038.md,Cotejo sin incidencia,No procede
+fichas/V2-0039.md,Cotejo sin incidencia,No procede
+fichas/V2-0040.md,Referencia histórica o transitoria,No procede
+fichas/V2-0042.md,Cotejo sin incidencia,No procede
+fichas/V2-0043.md,Cotejo sin incidencia,No procede
+fichas/V2-0053.md,Cotejo sin incidencia,No procede
+fichas/V2-0054.md,Referencia histórica o transitoria,No procede
+fichas/V2-0056.md,Sustitución prevista,Baja
+fichas/V2-0062.md,Sustitución prevista,Baja
+fichas/V2-0064.md,Problema de remisión o coordinación,Baja
+fichas/V2-0065.md,Problema de remisión o coordinación,Baja
+fichas/V2-0066.md,Problema de remisión o coordinación,Baja
+fichas/V2-0067.md,Problema de remisión o coordinación,Baja
+fichas/V2-0068.md,Cotejo sin incidencia,No procede
+fichas/V2-0070.md,Cotejo sin incidencia,No procede
+fichas/V2-0071.md,Cotejo sin incidencia,No procede
+fichas/V2-0072.md,Problema de remisión o coordinación,Baja
+fichas/V2-0074.md,Sustitución prevista,Baja
+fichas/V2-0078.md,Cotejo sin incidencia,No procede
+fichas/V2-0079.md,Cotejo sin incidencia,No procede
+fichas/V2-0080.md,Cotejo sin incidencia,No procede
+fichas/V2-0081.md,Cotejo sin incidencia,No procede
+fichas/V2-0084.md,Sustitución prevista,Baja
+fichas/V2-0085.md,Sustitución prevista,Baja
+fichas/V2-0088.md,Sustitución prevista,Baja
+fichas/V2-0090.md,Incidencia del rastreo o edición,No procede
+fichas/V2-0091.md,Referencia histórica o transitoria,No procede
+fichas/V2-0092.md,Sustitución prevista,Baja
+fichas/V2-0094.md,Cotejo sin incidencia,No procede
+fichas/V2-0095.md,Problema de remisión o coordinación,Baja
+fichas/V2-0097.md,Error material,Baja
+fichas/V2-0099.md,Cotejo sin incidencia,No procede
+fichas/V2-0101.md,Cotejo sin incidencia,No procede
+fichas/V2-0102.md,Cotejo sin incidencia,No procede
+fichas/V2-0103.md,Cotejo sin incidencia,No procede
+fichas/V2-0104.md,Cotejo sin incidencia,No procede
+fichas/V2-0107.md,Cotejo sin incidencia,No procede
+fichas/V2-0108.md,Cotejo sin incidencia,No procede
+fichas/V2-0109.md,Cotejo sin incidencia,No procede
+fichas/V2-0110.md,Cotejo sin incidencia,No procede
+fichas/V2-0111.md,Cotejo sin incidencia,No procede
+fichas/V2-0112.md,Cotejo sin incidencia,No procede
+fichas/V2-0113.md,Cotejo sin incidencia,No procede
+fichas/V2-0114.md,Cotejo sin incidencia,No procede
+fichas/V2-0115.md,Cotejo sin incidencia,No procede
+fichas/V2-0116.md,Cotejo sin incidencia,No procede
+fichas/V2-0117.md,Cotejo sin incidencia,No procede
+fichas/V2-0120.md,Cotejo sin incidencia,No procede
+fichas/V2-0122.md,Sustitución prevista,Baja
+fichas/V2-0123.md,Sustitución prevista,Baja
+fichas/V2-0133.md,Cotejo sin incidencia,No procede
+fichas/V2-0134.md,Cotejo sin incidencia,No procede
+fichas/V2-0136.md,Cotejo sin incidencia,No procede
+fichas/V2-0137.md,Cotejo sin incidencia,No procede
+fichas/V2-0138.md,Cotejo sin incidencia,No procede
+fichas/V2-0140.md,Cotejo sin incidencia,No procede
+fichas/V2-0141.md,Cotejo sin incidencia,No procede
+fichas/V2-0142.md,Cotejo sin incidencia,No procede
+fichas/V2-0143.md,Cotejo sin incidencia,No procede
+fichas/V2-0144.md,Cotejo sin incidencia,No procede
+fichas/V2-0145.md,Cotejo sin incidencia,No procede
+fichas/V2-0146.md,Sustitución prevista,Baja
+fichas/V2-0147.md,Cotejo sin incidencia,No procede
+fichas/V2-0148.md,Cotejo sin incidencia,No procede
+fichas/V2-0149.md,Sustitución prevista,Baja
+fichas/V2-0150.md,Cotejo sin incidencia,No procede
+fichas/V2-0151.md,Cotejo sin incidencia,No procede
+fichas/V2-0153.md,Cotejo sin incidencia,No procede
+fichas/V2-0154.md,Cotejo sin incidencia,No procede
+fichas/V2-0156.md,Cotejo sin incidencia,No procede
+fichas/V2-0157.md,Cotejo sin incidencia,No procede
+fichas/V2-0158.md,Sustitución prevista,Baja
+fichas/V2-0159.md,Cotejo sin incidencia,No procede
+fichas/V2-0160.md,Cotejo sin incidencia,No procede
+fichas/V2-0161.md,Cotejo sin incidencia,No procede
+fichas/V2-0162.md,Sustitución prevista,Baja
+fichas/V2-0163.md,Cotejo sin incidencia,No procede
+fichas/V2-0164.md,Cotejo sin incidencia,No procede
+fichas/V2-0167.md,Cotejo sin incidencia,No procede
+fichas/V2-0168.md,Cotejo sin incidencia,No procede
+fichas/V2-0169.md,Cotejo sin incidencia,No procede
+fichas/V2-0171.md,Cotejo sin incidencia,No procede
+fichas/V2-0172.md,Cotejo sin incidencia,No procede
+fichas/V2-0173.md,Cotejo sin incidencia,No procede
+fichas/V2-0174.md,Cotejo sin incidencia,No procede
+fichas/V2-0175.md,Cotejo sin incidencia,No procede
+fichas/V2-0176.md,Cotejo sin incidencia,No procede
+fichas/V2-0179.md,Cotejo sin incidencia,No procede
+fichas/V2-0180.md,Error material,Baja
+fichas/V2-0181.md,Cotejo sin incidencia,No procede
+fichas/V2-0182.md,Cotejo sin incidencia,No procede
+fichas/V2-0183.md,Cotejo sin incidencia,No procede
+fichas/V2-0184.md,Cotejo sin incidencia,No procede
+fichas/V2-0186.md,Cotejo sin incidencia,No procede
+fichas/V2-0187.md,Cotejo sin incidencia,No procede
+fichas/V2-0188.md,Cotejo sin incidencia,No procede
+fichas/V2-0189.md,Cotejo sin incidencia,No procede
+fichas/V2-0190.md,Cotejo sin incidencia,No procede
+fichas/V2-0191.md,Cotejo sin incidencia,No procede
+fichas/V2-0192.md,Cotejo sin incidencia,No procede
+fichas/V2-0194.md,Cotejo sin incidencia,No procede
+fichas/V2-0195.md,Cotejo sin incidencia,No procede
+fichas/V2-0196.md,Cotejo sin incidencia,No procede
+fichas/V2-0197.md,Cotejo sin incidencia,No procede
+fichas/V2-0200.md,Cotejo sin incidencia,No procede
+fichas/V2-0206.md,Cotejo sin incidencia,No procede
+fichas/V2-0207.md,Sustitución prevista,Baja
+fichas/V2-0209.md,Cotejo sin incidencia,No procede
+fichas/V2-0210.md,Cotejo sin incidencia,No procede
+fichas/V2-0211.md,Cotejo sin incidencia,No procede
+fichas/V2-0212.md,Cotejo sin incidencia,No procede
+fichas/V2-0215.md,Cotejo sin incidencia,No procede
+fichas/V2-0218.md,Cotejo sin incidencia,No procede
+fichas/V2-0219.md,Sustitución prevista,Baja
+fichas/V2-0221.md,Cotejo sin incidencia,No procede
+fichas/V2-0222.md,Cotejo sin incidencia,No procede
+fichas/V2-0228.md,Cotejo sin incidencia,No procede
+fichas/V2-0229.md,Cotejo sin incidencia,No procede
+fichas/V2-0230.md,Cotejo sin incidencia,No procede
+fichas/V2-0235.md,Cotejo sin incidencia,No procede
+fichas/V2-0236.md,Cotejo sin incidencia,No procede
+fichas/V2-0237.md,Referencia histórica o transitoria,No procede
+fichas/V2-0243.md,Cotejo sin incidencia,No procede
+fichas/V2-0244.md,Cotejo sin incidencia,No procede
+fichas/V2-0245.md,Cotejo sin incidencia,No procede
+fichas/V2-0246.md,Cotejo sin incidencia,No procede
+fichas/V2-0248.md,Cotejo sin incidencia,No procede
+fichas/V2-0250.md,Cotejo sin incidencia,No procede
+fichas/V2-0251.md,Cotejo sin incidencia,No procede
+fichas/V2-0253.md,Cotejo sin incidencia,No procede
+fichas/V2-0256.md,Problema de remisión o coordinación,Baja
+fichas/V2-0261.md,Cotejo sin incidencia,No procede
+fichas/V2-0262.md,Cotejo sin incidencia,No procede
+fichas/V2-0263.md,Cotejo sin incidencia,No procede
+fichas/V2-0264.md,Cotejo sin incidencia,No procede
+fichas/V2-0265.md,Cotejo sin incidencia,No procede
+fichas/V2-0266.md,Cotejo sin incidencia,No procede
+fichas/V2-0267.md,Cotejo sin incidencia,No procede
+fichas/V2-0271.md,Sustitución prevista,Baja
+fichas/V2-0272.md,Cotejo sin incidencia,No procede
+fichas/V2-0275.md,Cotejo sin incidencia,No procede
+fichas/V2-0278.md,Cotejo sin incidencia,No procede
+fichas/V2-0279.md,Cotejo sin incidencia,No procede
+fichas/V2-0280.md,Cotejo sin incidencia,No procede
+fichas/V2-0281.md,Sustitución prevista,Baja
+fichas/V2-0282.md,Cotejo sin incidencia,No procede
+fichas/V2-0283.md,Cotejo sin incidencia,No procede
+fichas/V2-0284.md,Sustitución prevista,Baja
+fichas/V2-0289.md,Cotejo sin incidencia,No procede
+fichas/V2-0290.md,Cotejo sin incidencia,No procede
+fichas/V2-0291.md,Problema de remisión o coordinación,Media
+fichas/V2-0292.md,Problema de remisión o coordinación,Baja
+fichas/V2-0293.md,Cotejo sin incidencia,No procede
+fichas/V2-0294.md,Cotejo sin incidencia,No procede
+fichas/V2-0295.md,Cotejo sin incidencia,No procede
+fichas/V2-0298.md,Cotejo sin incidencia,No procede
+fichas/V2-0299.md,Cotejo sin incidencia,No procede
+fichas/V2-0304.md,Cotejo sin incidencia,No procede
+fichas/V2-0305.md,Cotejo sin incidencia,No procede
+fichas/V2-0306.md,Cotejo sin incidencia,No procede
+fichas/V2-0311.md,Cotejo sin incidencia,No procede
+fichas/V2-0312.md,Cotejo sin incidencia,No procede
+fichas/V2-0313.md,Cotejo sin incidencia,No procede
+fichas/V2-0314.md,Cotejo sin incidencia,No procede
+fichas/V2-0318.md,Cotejo sin incidencia,No procede
+fichas/V2-0319.md,Cotejo sin incidencia,No procede
+fichas/V2-0320.md,Cotejo sin incidencia,No procede
+fichas/V2-0321.md,Cotejo sin incidencia,No procede
+fichas/V2-0325.md,Cotejo sin incidencia,No procede
+fichas/V2-0330.md,Cotejo sin incidencia,No procede
+fichas/V2-0336.md,Sustitución prevista,Baja
+fichas/V2-0337.md,Referencia histórica o transitoria,No procede
+fichas/V2-0340.md,Cotejo sin incidencia,No procede
+fichas/V2-0342.md,Cotejo sin incidencia,No procede
+fichas/V2-0343.md,Cotejo sin incidencia,No procede
+fichas/V2-0345.md,Sustitución prevista,Baja
+fichas/V2-0348.md,Cotejo sin incidencia,No procede
+fichas/V2-0350.md,Cotejo sin incidencia,No procede
+fichas/V2-0356.md,Cotejo sin incidencia,No procede
+fichas/V2-0363.md,Referencia histórica o transitoria,No procede
+fichas/V2-0373.md,Error material,Baja
+fichas/V2-0376.md,Cotejo sin incidencia,No procede
+fichas/V2-0377.md,Error material,Baja
+fichas/V2-0379.md,Cotejo sin incidencia,No procede
+fichas/V2-0380.md,Cotejo sin incidencia,No procede
+fichas/V2-0381.md,Cotejo sin incidencia,No procede
+fichas/V2-0382.md,Cotejo sin incidencia,No procede
+fichas/V2-0383.md,Cotejo sin incidencia,No procede
+fichas/V2-0384.md,Cotejo sin incidencia,No procede
+fichas/V2-0386.md,Cotejo sin incidencia,No procede
+fichas/V2-0387.md,Cotejo sin incidencia,No procede
+fichas/V2-0388.md,Cotejo sin incidencia,No procede
+fichas/V2-0389.md,Cotejo sin incidencia,No procede
+fichas/V2-0391.md,Cotejo sin incidencia,No procede
+fichas/V2-0392.md,Cotejo sin incidencia,No procede
+fichas/V2-0393.md,Cotejo sin incidencia,No procede
+fichas/V2-0395.md,Cotejo sin incidencia,No procede
+fichas/V2-0396.md,Cotejo sin incidencia,No procede
+fichas/V2-0397.md,Cotejo sin incidencia,No procede
+fichas/V2-0399.md,Cotejo sin incidencia,No procede
+fichas/V2-0400.md,Cotejo sin incidencia,No procede
+fichas/V2-0402.md,Cotejo sin incidencia,No procede
+fichas/V2-0403.md,Cotejo sin incidencia,No procede
+fichas/V2-0404.md,Cotejo sin incidencia,No procede
+fichas/V2-0405.md,Cotejo sin incidencia,No procede
+fichas/V2-0406.md,Cotejo sin incidencia,No procede
+fichas/V2-0410.md,Cotejo sin incidencia,No procede
+fichas/V2-0411.md,Cotejo sin incidencia,No procede
+fichas/V2-0412.md,Cotejo sin incidencia,No procede
+fichas/V2-0413.md,Cotejo sin incidencia,No procede
+fichas/V2-0414.md,Cotejo sin incidencia,No procede
+fichas/V2-0415.md,Cotejo sin incidencia,No procede
+fichas/V2-0416.md,Cotejo sin incidencia,No procede
+fichas/V2-0417.md,Cotejo sin incidencia,No procede
+fichas/V2-0418.md,Cotejo sin incidencia,No procede
+fichas/V2-0419.md,Cotejo sin incidencia,No procede
+fichas/V2-0422.md,Cotejo sin incidencia,No procede
+fichas/V2-0428.md,Cotejo sin incidencia,No procede
+fichas/V2-0429.md,Problema de remisión o coordinación,Baja
+fichas/V2-0431.md,Cotejo sin incidencia,No procede
+fichas/V2-0432.md,Cotejo sin incidencia,No procede
+fichas/V2-0435.md,Cotejo sin incidencia,No procede
+fichas/V2-0438.md,Cotejo sin incidencia,No procede
+fichas/V2-0439.md,Cotejo sin incidencia,No procede
+fichas/V2-0440.md,Cotejo sin incidencia,No procede
+fichas/V2-0441.md,Cotejo sin incidencia,No procede
+fichas/V2-0442.md,Cotejo sin incidencia,No procede
+fichas/V2-0443.md,Cotejo sin incidencia,No procede
+fichas/V2-0444.md,Cotejo sin incidencia,No procede
+fichas/V2-0445.md,Cotejo sin incidencia,No procede
+fichas/V2-0446.md,Sustitución prevista,Baja
+fichas/V2-0448.md,Cotejo sin incidencia,No procede
+fichas/V2-0449.md,Cotejo sin incidencia,No procede
+fichas/V2-0450.md,Cotejo sin incidencia,No procede
+fichas/V2-0451.md,Cotejo sin incidencia,No procede
+fichas/V2-0453.md,Cotejo sin incidencia,No procede
+fichas/V2-0454.md,Cotejo sin incidencia,No procede
+fichas/V2-0455.md,Cotejo sin incidencia,No procede
+fichas/V2-0456.md,Cotejo sin incidencia,No procede
+fichas/V2-0458.md,Cotejo sin incidencia,No procede
+fichas/V2-0459.md,Cotejo sin incidencia,No procede
+fichas/V2-0460.md,Referencia histórica o transitoria,No procede
+fichas/V2-0461.md,Referencia histórica o transitoria,No procede
+fichas/V2-0463.md,Cotejo sin incidencia,No procede
+fichas/V2-0464.md,Error material,Baja
+fichas/V2-0465.md,Cotejo sin incidencia,No procede
+fichas/V2-0470.md,Cotejo sin incidencia,No procede
+fichas/V2-0471.md,Cotejo sin incidencia,No procede
+fichas/V2-0472.md,Cotejo sin incidencia,No procede
+fichas/V2-0473.md,Cotejo sin incidencia,No procede
+fichas/V2-0474.md,Cotejo sin incidencia,No procede
+fichas/V2-0475.md,Cotejo sin incidencia,No procede
+fichas/V2-0476.md,Cotejo sin incidencia,No procede
+fichas/V2-0477.md,Cotejo sin incidencia,No procede
+fichas/V2-0478.md,Cotejo sin incidencia,No procede
+fichas/V2-0479.md,Cotejo sin incidencia,No procede
+fichas/V2-0482.md,Cotejo sin incidencia,No procede
+fichas/V2-0483.md,Cotejo sin incidencia,No procede
+fichas/V2-0484.md,Referencia histórica o transitoria,No procede
+fichas/V2-0485.md,Referencia histórica o transitoria,No procede
+fichas/V2-0486.md,Referencia histórica o transitoria,No procede
+fichas/V2-0487.md,Referencia histórica o transitoria,No procede
+fichas/V2-0488.md,Referencia histórica o transitoria,No procede
+fichas/V2-0490.md,Cotejo sin incidencia,No procede
+fichas/V2-0493.md,Cotejo sin incidencia,No procede
+fichas/V2-0494.md,Cotejo sin incidencia,No procede
+fichas/V2-0495.md,Cotejo sin incidencia,No procede
+fichas/V2-0497.md,Cotejo sin incidencia,No procede
+fichas/V2-0498.md,Problema de remisión o coordinación,Baja
+fichas/V2-0499.md,Cotejo sin incidencia,No procede
+fichas/V2-0500.md,Cotejo sin incidencia,No procede
+fichas/V2-0501.md,Cotejo sin incidencia,No procede
+fichas/V2-0502.md,Cotejo sin incidencia,No procede
+fichas/V2-0503.md,Cotejo sin incidencia,No procede
+fichas/V2-0504.md,Cotejo sin incidencia,No procede
+fichas/V2-0505.md,Cotejo sin incidencia,No procede
+fichas/V2-0506.md,Cotejo sin incidencia,No procede
+fichas/V2-0507.md,Cotejo sin incidencia,No procede
+fichas/V2-0508.md,Cotejo sin incidencia,No procede
+fichas/V2-0509.md,Cotejo sin incidencia,No procede
+fichas/V2-0513.md,Cotejo sin incidencia,No procede
+fichas/V2-0514.md,Cotejo sin incidencia,No procede
+fichas/V2-0515.md,Cotejo sin incidencia,No procede
+fichas/V2-0523.md,Referencia histórica o transitoria,No procede
+fichas/V2-0524.md,Referencia histórica o transitoria,No procede
+fichas/V2-0525.md,Referencia histórica o transitoria,No procede
+fichas/V2-0526.md,Referencia histórica o transitoria,No procede
+fichas/V2-0527.md,Referencia histórica o transitoria,No procede
+fichas/V2-0528.md,Referencia histórica o transitoria,No procede
+fichas/V2-0529.md,Referencia histórica o transitoria,No procede
+fichas/V2-0530.md,Referencia histórica o transitoria,No procede
+fichas/V2-0531.md,Referencia histórica o transitoria,No procede
+fichas/V2-0532.md,Error material,Baja
+fichas/V2-0533.md,Referencia histórica o transitoria,No procede
+fichas/V2-0534.md,Referencia histórica o transitoria,No procede
+fichas/V2-0535.md,Referencia histórica o transitoria,No procede
+fichas/V2-0536.md,Referencia histórica o transitoria,No procede
+fichas/V2-0537.md,Referencia histórica o transitoria,No procede
+fichas/V2-0538.md,Referencia histórica o transitoria,No procede
+fichas/V2-0539.md,Referencia histórica o transitoria,No procede
+fichas/V2-0540.md,Referencia histórica o transitoria,No procede
+fichas/V2-0541.md,Referencia histórica o transitoria,No procede
+fichas/V2-0542.md,Referencia histórica o transitoria,No procede
+fichas/V2-0543.md,Referencia histórica o transitoria,No procede
+fichas/V2-0544.md,Referencia histórica o transitoria,No procede
+fichas/V2-0545.md,Referencia histórica o transitoria,No procede
+fichas/V2-0546.md,Referencia histórica o transitoria,No procede
+fichas/V2-0547.md,Referencia histórica o transitoria,No procede
+fichas/V2-0548.md,Referencia histórica o transitoria,No procede
+fichas/V2-0549.md,Referencia histórica o transitoria,No procede
+fichas/V2-0555.md,Cotejo sin incidencia,No procede
+fichas/V2-0556.md,Cotejo sin incidencia,No procede
+fichas/V2-0557.md,Referencia histórica o transitoria,No procede
+fichas/V2-0560.md,Problema de remisión o coordinación,Baja
+fichas/V2-0561.md,Problema de remisión o coordinación,Baja
+fichas/V2-0562.md,Problema de remisión o coordinación,Baja
+fichas/V2-0563.md,Referencia histórica o transitoria,No procede
+fichas/V2-0564.md,Referencia histórica o transitoria,No procede
+fichas/V2-0565.md,Referencia histórica o transitoria,No procede
+fichas/V2-0566.md,Cotejo sin incidencia,No procede
+fichas/V2-0567.md,Referencia histórica o transitoria,No procede
+fichas/V2-0568.md,Referencia histórica o transitoria,No procede
+fichas/V2-0569.md,Referencia histórica o transitoria,No procede
+fichas/V2-0570.md,Referencia histórica o transitoria,No procede
+fichas/V2-0571.md,Referencia histórica o transitoria,No procede
+fichas/V2-0572.md,Referencia histórica o transitoria,No procede
+fichas/V2-0573.md,Referencia histórica o transitoria,No procede
+fichas/V2-0574.md,Cotejo sin incidencia,No procede
+fichas/V2-0575.md,Referencia histórica o transitoria,No procede
+fichas/V2-0576.md,Referencia histórica o transitoria,No procede
+fichas/V2-0577.md,Referencia histórica o transitoria,No procede
+fichas/V2-0578.md,Referencia histórica o transitoria,No procede
+fichas/V2-0579.md,Referencia histórica o transitoria,No procede
+fichas/V2-0580.md,Referencia histórica o transitoria,No procede
+fichas/V2-0581.md,Cotejo sin incidencia,No procede
+fichas/V2-0582.md,Referencia histórica o transitoria,No procede
+fichas/V2-0583.md,Referencia histórica o transitoria,No procede
+fichas/V2-0584.md,Referencia histórica o transitoria,No procede
+fichas/V2-0585.md,Referencia histórica o transitoria,No procede
+fichas/V2-0586.md,Incidencia del rastreo o edición,No procede
+fichas/V2-0587.md,Referencia histórica o transitoria,No procede
+fichas/V2-0588.md,Referencia histórica o transitoria,No procede
+fichas/V2-0589.md,Error material,Baja
+fichas/V2-0590.md,Cotejo sin incidencia,No procede
+fichas/V2-0591.md,Cotejo sin incidencia,No procede
+fichas/V2-0594.md,Referencia histórica o transitoria,No procede
+fichas/V2-0595.md,Referencia histórica o transitoria,No procede
+fichas/V2-0597.md,Referencia histórica o transitoria,No procede
+fichas/V2-0599.md,Referencia histórica o transitoria,No procede
+fichas/V2-0600.md,Referencia histórica o transitoria,No procede
+fichas/V2-0601.md,Referencia histórica o transitoria,No procede
+fichas/V2-0602.md,Referencia histórica o transitoria,No procede
+fichas/V2-0603.md,Referencia histórica o transitoria,No procede
+fichas/V2-0604.md,Referencia histórica o transitoria,No procede
+fichas/V2-0605.md,Referencia histórica o transitoria,No procede
+fichas/V2-0606.md,Referencia histórica o transitoria,No procede
+fichas/V2-0607.md,Referencia histórica o transitoria,No procede
+fichas/V2-0608.md,Referencia histórica o transitoria,No procede
+fichas/V2-0609.md,Referencia histórica o transitoria,No procede
+fichas/V2-0610.md,Referencia histórica o transitoria,No procede
+fichas/V2-0611.md,Referencia histórica o transitoria,No procede
+fichas/V2-0612.md,Error material,Baja
+fichas/V2-0615.md,Cotejo sin incidencia,No procede
+fichas/V2-0616.md,Incidencia del rastreo o edición,No procede
+fichas/V2-0617.md,Referencia histórica o transitoria,No procede
+fichas/V2-0618.md,Referencia histórica o transitoria,No procede
+fichas/V2-0619.md,Cotejo sin incidencia,No procede
+fichas/V2-0620.md,Cotejo sin incidencia,No procede
+fichas/V2-0621.md,Referencia histórica o transitoria,No procede
+fichas/V2-0622.md,Referencia histórica o transitoria,No procede

@@ -1,18 +1,18 @@
-# Referencias al procedimiento y al régimen jurídico común
+# Cómputo del plazo para otorgar el título de obtención vegetal
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
-- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua.
-- **Qué cambia al aplicarla.** Subsiste la interrupción especial ligada al examen técnico.
+- **Qué dice la norma.** El artículo 45.2 de la Ley 3/2000 fija seis meses y prevé interrupción desde la comunicación al solicitante hasta la apertura de audiencia tras la fase técnica.
+- **Cuál es el problema.** La final cuarta de la Ley 39/2015 lleva la cita del antiguo artículo 42.4 a su artículo 21.4. La interrupción especial consta expresamente en la ley sectorial.
+- **Qué cambia al aplicarla.** Para comprobar el vencimiento se fechan ambas comunicaciones y el examen técnico practicado según el régimen de la especie aplicable.
 
-La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
+## Fundamento del dictamen
 
-## BOE-A-2000-414:a45:2
+Artículo 45.2 de la Ley 3/2000 y artículo 21.4 y final cuarta de la Ley 39/2015.
 
-La regla especial de seis meses identifica la comunicación al interesado mediante el antiguo artículo 42.4, que informaba del plazo máximo y del silencio. La Ley 39/2015 conserva ese contenido en su artículo 21.4 y su disposición final cuarta ordena reconducir la referencia. Subsiste la interrupción especial ligada al examen técnico.
+## Textos para comprobarlo
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2000-414#a45
-- https://www.boe.es/buscar/act.php?id=BOE-A-1992-26318#a42
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a21
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#dfcuaa
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2000-414#a45)
+- [Artículo 42. Obligación de resolver.](https://www.boe.es/buscar/act.php?id=BOE-A-1992-26318#a42)
+- [Artículo 21. Obligación de resolver.](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a21)
+- [Disposición final cuarta. Referencias normativas.](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#dfcuaa)

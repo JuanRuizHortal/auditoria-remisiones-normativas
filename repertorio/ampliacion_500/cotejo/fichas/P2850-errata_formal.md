@@ -1,13 +1,17 @@
-# Ayudas a entidades de mujeres rurales con el año incorrecto de la Ley General de Subvenciones
+# Ayudas a mujeres rurales. Ley 38/2003 en vez de 38/2001
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** El artículo 4.1 del Real Decreto 146/2019 atribuye el Reglamento General de Subvenciones a una Ley 38/2001 de 17 de noviembre.
-- **Cuál es el problema.** La Ley General de Subvenciones es la 38/2003, de esa fecha.
-- **Qué cambia al aplicarla.** El artículo 57 que permite convocatorias plurianuales pertenece al Reglamento aprobado por el Real Decreto 887/2006, por lo que la disposición aplicable puede identificarse.
+- **Qué dice la norma.** El artículo 4.1 del RD 146/2019 invoca el artículo 57 del Reglamento de Subvenciones para las convocatorias plurianuales.
+- **Cuál es el problema.** Identifica como 38/2001 la Ley General de Subvenciones, cuyo número es 38/2003.
+- **Qué cambia al aplicarla.** El artículo 57 del RD 887/2006 permite localizar las condiciones presupuestarias de esas convocatorias.
 
-El artículo 4.1 del Real Decreto 146/2019 atribuye el Reglamento General de Subvenciones a una Ley 38/2001 de 17 de noviembre. La Ley General de Subvenciones es la 38/2003, de esa fecha. El artículo 57 que permite convocatorias plurianuales pertenece al Reglamento aprobado por el Real Decreto 887/2006, por lo que la disposición aplicable puede identificarse.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2019-3816#ar-4
-- https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977
-- https://www.boe.es/buscar/act.php?id=BOE-A-2006-13371#a57
+Ley 38/2003 y RD 887/2006, artículo 57.
+
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2019-3816#ar-4)
+- [BOE-A-2003-20977 Ley 38/2003, de 17 de noviembre, General de Subvenciones.](https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977)
+- [Artículo 57. Subvenciones plurianuales.](https://www.boe.es/buscar/act.php?id=BOE-A-2006-13371#a57)

@@ -1,18 +1,18 @@
-# Referencias al procedimiento y al régimen jurídico común
+# Silencio desestimatorio en procedimientos de sanidad animal
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
-- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua.
-- **Qué cambia al aplicarla.** La disposición final cuarta actualiza la referencia al antiguo artículo 43 y la lista de procedimientos de sanidad animal establece su excepción sectorial por ley.
+- **Qué dice la norma.** La adicional primera de la Ley 8/2003 cita el artículo 43 de la Ley 30/1992 y enumera procedimientos cuyo silencio es negativo.
+- **Cuál es el problema.** La final cuarta de la Ley 39/2015 redirige el marco general al artículo 24. La enumeración sectorial de rango legal determina cuándo opera la excepción.
+- **Qué cambia al aplicarla.** Se necesita identificar el procedimiento de la lista y el plazo aplicable. La falta de notificación no suprime el deber de resolver.
 
-La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
+## Fundamento del dictamen
 
-## BOE-A-2003-8510:daprimera:1
+Adicional primera de la Ley 8/2003 y artículo 24 y final cuarta de la Ley 39/2015.
 
-El artículo 24.1 de la Ley 39/2015 da el marco para el silencio en procedimientos iniciados a solicitud del interesado. La disposición final cuarta actualiza la referencia al antiguo artículo 43 y la lista de procedimientos de sanidad animal establece su excepción sectorial por ley.
+## Textos para comprobarlo
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2003-8510#daprimera
-- https://www.boe.es/buscar/act.php?id=BOE-A-1992-26318#a43
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a24
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#dfcuaa
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2003-8510#daprimera)
+- [Artículo 43. Silencio administrativo en procedimientos iniciados a solicitud de interesado.](https://www.boe.es/buscar/act.php?id=BOE-A-1992-26318#a43)
+- [Artículo 24. Silencio administrativo en procedimientos iniciados a solicitud del interesado.](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a24)
+- [Disposición final cuarta. Referencias normativas.](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#dfcuaa)

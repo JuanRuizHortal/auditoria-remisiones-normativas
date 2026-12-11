@@ -1,24 +1,19 @@
 # Prioridad 2 · posición absoluta 285
 
-**Importancia: alta.**
+**Importancia: media.**
 
-- **Qué dice la norma.** El pasaje remite a artículo 21.5 de esta Ley.
-- **Cuál es el problema.** Error. La disposición adicional sexta del Estatuto del trabajo autónomo sigue citando el artículo 21.5, suprimido en 2015.
-- **Qué cambia al aplicarla.** La regla de capacidad representativa territorial quedó en el 21.4 y los criterios generales en el 21.2.
+- **Qué dice la norma.** La adicional sexta del Estatuto del trabajo autónomo remite al artículo 21.5 al tratar la representatividad autonómica de las asociaciones.
+- **Cuál es el problema.** Tras la reforma de 2015 el artículo 21 termina en el apartado 4. Este apartado establece la implantación autonómica y el 2 detalla los criterios generales.
+- **Qué cambia al aplicarla.** Una comunidad autónoma puede localizar los criterios actuales en el 21.4 en relación con el 21.2. El cambio de numeración no suprime su facultad de reconocer la representatividad.
 
-`BOE-A-2007-13409:dasexta:1` · Disposición adicional sexta · corte de 9 de diciembre de 2026.
+## Fundamento del dictamen revisado
 
-**Error.** La disposición adicional sexta del Estatuto del trabajo autónomo sigue citando el artículo 21.5, suprimido en 2015. La regla de capacidad representativa territorial quedó en el 21.4 y los criterios generales en el 21.2.
+El problema está en el destino inexistente. No basta el número erróneo para impugnar un reconocimiento.
 
-## Rastro de partida
+## Textos para comprobarlo
 
-- artículo 21.5 de esta Ley → BOE-A-2007-13409, art. 21.5 (cambio_de_contenido).
-
-La redacción de la que se extrajo el párrafo se identifica en el XML por `BOE-A-2007-13409` y fecha registrada de vigencia `20071012`. El párrafo del XML coincide con el de remisiones.csv.
-
-## Fuentes
-
-- [BOE-A-2007-13409#dasexta](https://www.boe.es/buscar/act.php?id=BOE-A-2007-13409#dasexta)
+- [Precepto de origen · BOE-A-2007-13409#dasexta](https://www.boe.es/buscar/act.php?id=BOE-A-2007-13409#dasexta)
 - [BOE-A-2007-13409](https://www.boe.es/buscar/doc.php?id=BOE-A-2007-13409)
 - [BOE-A-2015-3031](https://www.boe.es/buscar/doc.php?id=BOE-A-2015-3031)
 - [BOE-A-2015-9734](https://www.boe.es/buscar/doc.php?id=BOE-A-2015-9734)
+- [Texto de contraste · BOE-A-2007-13409#a21](https://www.boe.es/buscar/act.php?id=BOE-A-2007-13409#a21)

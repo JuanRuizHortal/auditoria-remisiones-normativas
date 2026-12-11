@@ -2,23 +2,18 @@
 
 **Importancia: alta.**
 
-- **Qué dice la norma.** El pasaje remite a artículo 132 de este Texto Refundido, artículo 134 de este mismo Texto.
-- **Cuál es el problema.** Error. El artículo 135.2 del TR urbanístico asturiano conserva que se puede pedir autorización extraordinaria al Consejo de Gobierno en los términos del artículo 134. En 2004 se cambió al titular de la Consejería competente el artículo 134.2, dejando además la mención al Consejo de Gobierno para el silencio del 134.5. Hay que coordinar el órgano ante el que se tramita y resuelve.
-- **Qué cambia al aplicarla.** El artículo 132 sigue vigente como destino para el procedimiento ordinario.
+- **Qué dice la norma.** El artículo 135.2 asturiano prevé solicitar al Consejo de Gobierno autorización extraordinaria en los términos del 134, además de mencionar el procedimiento ordinario del 132.
+- **Cuál es el problema.** La reforma de 2004 atribuyó la autorización del 134.2 a la persona titular de la consejería competente. El 134.5 todavía alude al Consejo de Gobierno al regular el silencio.
+- **Qué cambia al aplicarla.** Para una actuación en esta zona costera hay que distinguir la vía ordinaria de la excepcional. Aclarar quién recibe y resuelve esta última evitaría indicaciones incompatibles al solicitante.
 
-`BOE-A-2004-10070:a135:5` · Artículo 135 · corte de 9 de diciembre de 2026.
+## Fundamento del dictamen revisado
 
-**Error.** El art. 135.2 del TR urbanístico asturiano conserva que se puede pedir autorización extraordinaria al Consejo de Gobierno en los términos del art. 134. En 2004 se cambió al titular de la Consejería competente el art. 134.2, dejando además la mención al Consejo de Gobierno para el silencio del 134.5. Hay que coordinar el órgano ante el que se tramita y resuelve. El art. 132 sigue vigente como destino para el procedimiento ordinario.
+La reforma de 2004 atribuyó la autorización del 134.2 a la persona titular de la consejería competente. El 134.5 todavía alude al Consejo de Gobierno al regular el silencio.
 
-## Rastro de partida
+## Textos para comprobarlo
 
-- artículo 132 de este Texto Refundido → BOE-A-2004-10070, art. 132 (articulo_estable).
-- artículo 134 de este mismo Texto → BOE-A-2004-10070, art. 134 (cambio_de_contenido).
-
-La redacción de la que se extrajo el párrafo se identifica en el XML por `BOE-A-2004-10070` y fecha registrada de vigencia `20040428`. El párrafo del XML coincide con el de remisiones.csv.
-
-## Fuentes
-
-- [BOE-A-2004-10070#a135](https://www.boe.es/buscar/act.php?id=BOE-A-2004-10070#a135)
+- [Precepto de origen · BOE-A-2004-10070#a135](https://www.boe.es/buscar/act.php?id=BOE-A-2004-10070#a135)
 - [BOE-A-2004-10070](https://www.boe.es/buscar/doc.php?id=BOE-A-2004-10070)
 - [BOE-A-2004-20810](https://www.boe.es/buscar/doc.php?id=BOE-A-2004-20810)
+- [Texto de contraste · BOE-A-2004-10070#a134](https://www.boe.es/buscar/act.php?id=BOE-A-2004-10070#a134)
+- [Texto de contraste · BOE-A-2004-10070#a132](https://www.boe.es/buscar/act.php?id=BOE-A-2004-10070#a132)

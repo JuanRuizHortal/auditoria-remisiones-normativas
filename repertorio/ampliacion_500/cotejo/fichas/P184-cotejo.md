@@ -1,26 +1,21 @@
-# Prioridad 2 · posición absoluta 184
+# Restricciones presupuestarias en Asturias. La decisión del Pleno
 
 **Importancia: alta.**
 
-- **Qué dice la norma.** El pasaje remite a artículo 17 de esta Ley.
-- **Cuál es el problema.** Error. La disposición adicional 2.ª.4 del TR presupuestario sigue diciendo que el Pleno de la Junta adopta restricciones a propuesta del Consejo de Gobierno en los términos del artículo 17.4. Ese apartado dejó de contener el acuerdo del Pleno en 2019 y ahora contempla acuerdos del Consejo de Gobierno en la letra d.
-- **Qué cambia al aplicarla.** Aclarar la competencia y su alcance para empresas y entes.
+- **Qué dice la norma.** La adicional segunda.4 del texto presupuestario asturiano menciona restricciones a empresas públicas acordadas por el Pleno de la Junta a propuesta del Consejo de Gobierno, conforme al artículo 17.4.
+- **Cuál es el problema.** El 17.4 reformado ya no describe ese acuerdo del Pleno y su letra d contempla acuerdos del Ejecutivo. La disposición adicional conserva una regla propia para empresas.
+- **Qué cambia al aplicarla.** Hay que aclarar si la disposición especial mantiene un trámite propio. Esta ficha y la del artículo 6.c bis describen dos pasajes afectados por una misma reforma, no dos conflictos independientes.
 
-`BOE-A-1998-23234:dasegunda:11` · Disposición adicional segunda · corte de 9 de diciembre de 2026.
+## Fundamento del dictamen revisado
 
-**Error.** La DA 2.ª.4 del TR presupuestario sigue diciendo que el Pleno de la Junta adopta restricciones a propuesta del Consejo de Gobierno en los términos del art. 17.4. Ese apartado dejó de contener el acuerdo del Pleno en 2019 y ahora contempla acuerdos del Consejo de Gobierno en la letra d. Aclarar la competencia y su alcance para empresas y entes.
+El 17.4 reformado ya no describe ese acuerdo del Pleno y su letra d contempla acuerdos del Ejecutivo. La disposición adicional conserva una regla propia para empresas.
 
-## Rastro de partida
+## Textos para comprobarlo
 
-- artículo 17 de esta Ley → BOE-A-1998-23234, art. 17 (cambio_de_contenido).
-
-La redacción de la que se extrajo el párrafo se identifica en el XML por `BOE-A-2026-2888` y fecha registrada de vigencia `20260101`. El párrafo del XML coincide con el de remisiones.csv.
-
-## Fuentes
-
-- [BOE-A-1998-23234#dasegunda](https://www.boe.es/buscar/act.php?id=BOE-A-1998-23234#dasegunda)
+- [Precepto de origen · BOE-A-1998-23234#dasegunda](https://www.boe.es/buscar/act.php?id=BOE-A-1998-23234#dasegunda)
 - [BOE-A-1998-23234](https://www.boe.es/buscar/doc.php?id=BOE-A-1998-23234)
 - [BOE-A-2012-2684](https://www.boe.es/buscar/doc.php?id=BOE-A-2012-2684)
 - [BOE-A-2019-803](https://www.boe.es/buscar/doc.php?id=BOE-A-2019-803)
 - [BOE-A-2023-3293](https://www.boe.es/buscar/doc.php?id=BOE-A-2023-3293)
 - [BOE-A-2026-2888](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-2888)
+- [Texto de contraste · BOE-A-1998-23234#a17](https://www.boe.es/buscar/act.php?id=BOE-A-1998-23234#a17)

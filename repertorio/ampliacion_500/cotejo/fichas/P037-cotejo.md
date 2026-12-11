@@ -1,25 +1,18 @@
-# Prioridad 1 · posición 37
+# Cuidadores no profesionales y antiguo Régimen Especial del Servicio Doméstico
 
-**Importancia: baja.**
+**Importancia: no procede.**
 
-- **Qué dice la norma.** La disposición final 1.ª del RD 615/2007 insertó la cita a los artículos 14.3, 17 y 19 en el artículo 3.1.d del Decreto 2346/1969, norma del antiguo Régimen Especial del Servicio Doméstico.
-- **Cuál es el problema.** La cita conserva una función para situaciones anteriores o durante el paso de un régimen a otro. Su texto documenta la exclusión histórica y el destino 14.3 ya cambió en 2026 para las normas operativas que lo conservan.
-- **Qué cambia al aplicarla.** El servicio del hogar familiar quedó integrado en el Régimen General desde enero de 2012.
+- **Qué dice la norma.** La final primera del Real Decreto 615/2007 modificó el Decreto 2346/1969 e insertó referencias a los artículos 14.3, 17 y 19 de la Ley de Dependencia.
+- **Cuál es el problema.** El régimen del servicio doméstico al que se aplicó la reforma se integró en el Régimen General desde enero de 2012. El acto de 2007 documenta la exclusión en el régimen antiguo.
+- **Qué cambia al aplicarla.** Para una situación actual se consulta la regulación vigente del sistema especial de empleados de hogar. Una situación anterior requiere la redacción procedente por fecha.
 
-`BOE-A-2007-9690:dfprimera:2` · Disposición final primera · corte de 9 de diciembre de 2026.
+## Fundamento del dictamen
 
-**Historico.** La DF 1.ª del RD 615/2007 insertó la cita a los arts. 14.3, 17 y 19 en el art. 3.1.d del Decreto 2346/1969, norma del antiguo Régimen Especial del Servicio Doméstico. Su texto documenta la exclusión histórica y el destino 14.3 ya cambió en 2026 para las normas operativas que lo conservan. El servicio del hogar familiar quedó integrado en el Régimen General desde enero de 2012.
+Real Decreto 615/2007, final primera. Ley 27/2011, adicional 39.ª. Ley 39/2006, artículos 14, 17 y 19.
 
-## Rastro de partida
+## Textos para comprobarlo
 
-- Ley 39/2006 → BOE-A-2006-21990, art. 14.3 (cambio_de_contenido).
-- Ley 39/2006 → BOE-A-2006-21990, art. 17 (cambio_de_contenido).
-
-La redacción de la que se extrajo el párrafo se identifica en el XML por `BOE-A-2007-9690` y fecha registrada de vigencia `20070513`. El párrafo del XML coincide con el de remisiones.csv.
-
-## Fuentes
-
-- [BOE-A-2007-9690#dfprimera](https://www.boe.es/buscar/act.php?id=BOE-A-2007-9690#dfprimera)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2007-9690#dfprimera)
 - [BOE-A-2007-9690](https://www.boe.es/buscar/doc.php?id=BOE-A-2007-9690)
 - [BOE-A-2011-13242](https://www.boe.es/buscar/doc.php?id=BOE-A-2011-13242)
 - [BOE-A-2026-20528](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20528)

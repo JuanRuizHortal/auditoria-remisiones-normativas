@@ -2,12 +2,17 @@
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** El artículo 54 encomienda el informe anual sobre el cumplimiento de la ley estatal y prevé expresamente que siga abarcando la norma que la sustituya.
-- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua. La Ley 20/2022 derogó la Ley 52/2007 y es el marco estatal al que se extiende por ello el informe.
-- **Qué cambia al aplicarla.** El objeto de la remisión es el seguimiento del marco estatal en conjunto.
+- **Qué dice la norma.** El artículo 54 de la Ley asturiana 1/2019 encarga al Consejo informar anualmente del desarrollo de la ley asturiana y de la estatal en Asturias.
+- **Cuál es el problema.** La cláusula alcanza expresamente cualquier ley estatal que sustituya a la Ley 52/2007. La Ley 20/2022 la derogó.
+- **Qué cambia al aplicarla.** El informe anual debe incorporar el cumplimiento y desarrollo en Asturias del marco estatal vigente con su alcance territorial y temporal.
 
-El artículo 54 encomienda el informe anual sobre el cumplimiento de la ley estatal y prevé expresamente que siga abarcando la norma que la sustituya. La Ley 20/2022 derogó la Ley 52/2007 y es el marco estatal al que se extiende por ello el informe.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2019-5480#ar-54
-- https://www.boe.es/buscar/act.php?id=BOE-A-2007-22296
-- https://www.boe.es/buscar/act.php?id=BOE-A-2022-17099
+Artículo 54 de la Ley asturiana 1/2019 y derogatoria de la Ley 20/2022.
+
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2019-5480#ar-54)
+- [BOE-A-2007-22296 Ley 52/2007, de 26 de diciembre, por la que se reconocen y amplían derechos y se establecen medidas en favor de quienes padecier](https://www.boe.es/buscar/act.php?id=BOE-A-2007-22296)
+- [BOE-A-2022-17099 Ley 20/2022, de 19 de octubre, de Memoria Democrática.](https://www.boe.es/buscar/act.php?id=BOE-A-2022-17099)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2022-17099#dd)

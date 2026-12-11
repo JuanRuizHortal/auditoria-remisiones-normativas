@@ -2,19 +2,20 @@
 
 **Importancia: media.**
 
-- **Qué dice la norma.** El cálculo del valor estimado se remite al artículo 76 de la Ley 30/2007.
-- **Cuál es el problema.** La regulación general vigente se localiza en el artículo 101 de la Ley 9/2017. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017.
-- **Qué cambia al aplicarla.** Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior.
+- **Qué dice la norma.** El artículo 6 de la Ley 24/2011 remite para calcular el valor estimado al artículo 76 de la Ley 30/2007, en cuanto resulte aplicable.
+- **Cuál es el problema.** La referencia pasó al refundido de 2011 y éste quedó derogado. El marco general vigente para valor estimado está en el artículo 101 de la Ley 9/2017.
+- **Qué cambia al aplicarla.** Para fijar el valor hay que aplicar las partidas y reglas actuales según el tipo de contrato, sin IVA, y verificar los efectos del resultado en la ley especial, incluidos sus umbrales y especialidades.
 
-El cálculo del valor estimado se remite al artículo 76 de la Ley 30/2007. La regulación general vigente se localiza en el artículo 101 de la Ley 9/2017. La disposición adicional única del refundido de 2011 preveía sustitución hacia ese refundido, luego derogado en 2017. Conviene actualizar la referencia directa, respetando los expedientes sujetos a la normativa anterior.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2011-13239#a6
-- https://www.boe.es/buscar/act.php?id=BOE-A-2007-18874
-- https://www.boe.es/buscar/act.php?id=BOE-A-2011-17887#daunica
-- https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#dd
-- https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#dt
-- https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-13
+Artículo 6 de la Ley 24/2011, adicional única del RDL 3/2011 y artículo 101 y disposiciones transitoria primera y derogatoria de la Ley 9/2017.
 
-El artículo 76 anterior y el 101 actual regulan el valor estimado del contrato. Las reglas de cálculo deben aplicarse con las especialidades de la contratación de defensa.
+## Textos para comprobarlo
 
-[BOE-A-2007-18874: Artículo 76. Cálculo del valor estimado de los contratos.](https://www.boe.es/buscar/act.php?id=BOE-A-2007-18874#a76) · [BOE-A-2017-12902: Artículo 101. Valor estimado.](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-13)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2011-13239#a6)
+- [Disposición adicional única. Remisiones normativas](https://www.boe.es/buscar/act.php?id=BOE-A-2011-17887#daunica)
+- [Disposición derogatoria. Derogación normativa.](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#dd)
+- [Disposición transitoria primera. Expedientes iniciados y contratos adjudicados con anterioridad a la entrada en vigor de esta Ley.](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#dt)
+- [BOE-A-2017-12902: Artículo 101. Valor estimado.](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-13)
+- [BOE-A-2007-18874: Artículo 76. Cálculo del valor estimado de los contratos.](https://www.boe.es/buscar/act.php?id=BOE-A-2007-18874#a76)
+- [BOE-A-2007-18874 Ley 30/2007, de 30 de octubre, de Contratos del Sector Público.](https://www.boe.es/buscar/act.php?id=BOE-A-2007-18874)

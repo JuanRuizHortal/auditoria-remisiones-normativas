@@ -1,12 +1,16 @@
-# Las definiciones de vivienda proceden del artículo 3 de la Ley 12/2023 de 24 de mayo
+# Definiciones de vivienda. El mes correcto es mayo
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** Las definiciones de vivienda proceden del artículo 3 de la Ley 12/2023 de 24 de mayo.
-- **Cuál es el problema.** La disposición cita el 24 de diciembre.
-- **Qué cambia al aplicarla.** La disposición cita el 24 de diciembre. - Identificación consignada por el boletín: Ley 12/2023, de 24 de mayo, por el derecho a la vivienda..
+- **Qué dice la norma.** La adicional primera de la Ley 4/2026 remite al artículo 3 de la Ley 12/2023 para definir vivienda y vivienda digna y adecuada.
+- **Cuál es el problema.** La cita fecha la ley a 24 de diciembre. La denominación, número y artículo corresponden a la ley de 24 de mayo.
+- **Qué cambia al aplicarla.** Corregir el mes facilita localizar las definiciones que incorpora la disposición.
 
-Las definiciones de vivienda proceden del artículo 3 de la Ley 12/2023 de 24 de mayo. La disposición cita el 24 de diciembre.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2026-20528#da
-- https://www.boe.es/buscar/act.php?id=BOE-A-2023-12203#a3
+Ley 12/2023, artículo 3.
+
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2026-20528#da)
+- [Artículo 3. Definiciones.](https://www.boe.es/buscar/act.php?id=BOE-A-2023-12203#a3)

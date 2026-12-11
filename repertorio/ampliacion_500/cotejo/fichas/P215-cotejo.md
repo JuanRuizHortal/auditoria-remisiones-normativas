@@ -1,24 +1,18 @@
-# Prioridad 2 · posición absoluta 215
+# Valoración en la antigua deducción societaria por aportaciones a patrimonios protegidos
 
-**Importancia: baja.**
+**Importancia: no procede.**
 
-- **Qué dice la norma.** El artículo 16 de la Ley 41/2003 introdujo la valoración por el artículo 18 de la Ley 49/2002 en la deducción del antiguo IS.
-- **Cuál es el problema.** La cita conserva una función para situaciones anteriores o durante el paso de un régimen a otro. La regla pasó al artículo 43 del TRLIS y quedó derogada para períodos iniciados desde enero de 2011 por la Ley 35/2006.
-- **Qué cambia al aplicarla.** La reforma del artículo 18 de mecenazgo en 2024 no revive aquella deducción.
+- **Qué dice la norma.** El artículo 16 de la Ley 41/2003 incorporó al antiguo Impuesto sobre Sociedades una deducción por aportaciones a patrimonios protegidos y remitió a la valoración del artículo 18 de la Ley 49/2002.
+- **Cuál es el problema.** La regla pasó al artículo 43 del texto refundido de 2004 y quedó derogada para períodos iniciados desde enero de 2011 por la Ley 35/2006.
+- **Qué cambia al aplicarla.** La reforma posterior de la valoración de aportaciones no reactiva la deducción societaria histórica. Para revisar una liquidación antigua se comprueba el inicio del período.
 
-`BOE-A-2003-21053:a16:8` · Artículo 16 · corte de 9 de diciembre de 2026.
+## Fundamento del dictamen
 
-**Historico.** El art. 16 de la Ley 41/2003 introdujo la valoración por el art. 18 de la Ley 49/2002 en la deducción del antiguo IS. La regla pasó al art. 43 del TRLIS y quedó derogada para períodos iniciados desde enero de 2011 por la Ley 35/2006. La reforma del art. 18 de mecenazgo en 2024 no revive aquella deducción.
+Ley 41/2003, artículo 16. Real Decreto Legislativo 4/2004, artículo 43. Ley 35/2006, régimen de derogación. Ley 49/2002, artículo 18.
 
-## Rastro de partida
+## Textos para comprobarlo
 
-- Ley 49/2002 → BOE-A-2002-25039, art. 18 (cambio_de_contenido).
-
-La redacción de la que se extrajo el párrafo se identifica en el XML por `BOE-A-2003-21053` y fecha registrada de vigencia `20031120`. El párrafo del XML coincide con el de remisiones.csv.
-
-## Fuentes
-
-- [BOE-A-2003-21053#a16](https://www.boe.es/buscar/act.php?id=BOE-A-2003-21053#a16)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2003-21053#a16)
 - [BOE-A-2003-21053](https://www.boe.es/buscar/doc.php?id=BOE-A-2003-21053)
 - [BOE-A-2004-4456](https://www.boe.es/buscar/doc.php?id=BOE-A-2004-4456)
 - [BOE-A-2006-20764](https://www.boe.es/buscar/doc.php?id=BOE-A-2006-20764)

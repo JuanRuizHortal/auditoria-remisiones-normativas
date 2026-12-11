@@ -1,13 +1,19 @@
-# Provisión y permanencia de los Consejeros Jurídicos en embajadas
+# Provisión y permanencia de consejeros jurídicos en embajadas
 
 **Importancia: media.**
 
-- **Qué dice la norma.** La disposición adicional única del Real Decreto 242/2019 remite al Reglamento del Servicio Jurídico del Estado de 2003.
-- **Cuál es el problema.** El Real Decreto 1012/2022 derogó el artículo 67 que regulaba estos puestos y trasladó la regla de provisión y permanencia a su artículo 48.1.
-- **Qué cambia al aplicarla.** Conviene actualizar el marco al que se remite el reglamento de personal en el exterior.
+- **Qué dice la norma.** La disposición adicional única del RD 242/2019 remite al RD 997/2003 para nombramiento, permanencia, funciones y cese de los consejeros jurídicos.
+- **Cuál es el problema.** El RD 1012/2022 derogó el artículo 67 del reglamento de 2003. El artículo 48.1 del nuevo reglamento regula expresamente la libre designación y la permanencia de los consejeros en embajadas.
+- **Qué cambia al aplicarla.** Para los puestos en embajadas, el artículo 48.1 establece cinco años desde la ocupación efectiva, prorrogables motivadamente hasta dos años. Las demás cuestiones y puestos requieren su propia concordancia.
 
-La DA única del Real Decreto 242/2019 remite al Reglamento del Servicio Jurídico del Estado de 2003. El Real Decreto 1012/2022 derogó el artículo 67 que regulaba estos puestos y trasladó la regla de provisión y permanencia a su artículo 48.1. Conviene actualizar el marco al que se remite el reglamento de personal en el exterior.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2019-5243#da
-- https://www.boe.es/buscar/act.php?id=BOE-A-2003-15800
-- https://www.boe.es/buscar/act.php?id=BOE-A-2022-20555#a4-10
+RD 997/2003, artículo 67. RD 1012/2022, artículo 48.1 y disposición derogatoria única.1.
+
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2019-5243#da)
+- [BOE-A-2003-15800 Real Decreto 997/2003, de 25 de julio, por el que se aprueba el Reglamento del Servicio Jurídico del Estado.](https://www.boe.es/buscar/act.php?id=BOE-A-2003-15800)
+- [Artículo 48. Provisión de puestos de trabajo.](https://www.boe.es/buscar/act.php?id=BOE-A-2022-20555#a4-10)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2003-15800#a67)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2022-20555#dd)

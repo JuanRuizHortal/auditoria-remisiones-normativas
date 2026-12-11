@@ -1,13 +1,17 @@
-# El texto de puertos fue aprobado por Real Decreto Legislativo 2/2011
+# Costes de sanidad exterior. El texto portuario es un real decreto legislativo
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** El número, la fecha y el título de la ley portuaria son inequívocos.
-- **Cuál es el problema.** El error real decreto-ley por real decreto legislativo es de rango en el rótulo, sin pérdida del destino.
-- **Qué cambia al aplicarla.** La disposición sobre los costes del control sanitario lo denomina real decreto-ley, un rango distinto. - Identificación consignada por el boletín: Real Decreto Legislativo 2/2011, de 5 de septiembre.
+- **Qué dice la norma.** La adicional segunda de la Ley 2/2021 se remite a los mecanismos del texto refundido portuario para recuperar determinados costes de sanidad exterior.
+- **Cuál es el problema.** Lo denomina Real Decreto-ley 2/2011. El texto refundido es el Real Decreto Legislativo 2/2011, de la misma fecha citada, 5 de septiembre.
+- **Qué cambia al aplicarla.** El número, fecha y título permiten localizar el mecanismo. Corregir el tipo normativo evita confundirlo con otra disposición.
 
-El texto de puertos fue aprobado por Real Decreto Legislativo 2/2011. La disposición sobre los costes del control sanitario lo denomina real decreto-ley, un rango distinto.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2021-4908#da-2
-- https://www.boe.es/buscar/act.php?id=BOE-A-2011-3254
-- https://www.boe.es/buscar/act.php?id=BOE-A-2011-16467
+Real Decreto Legislativo 2/2011, título y fecha oficiales.
+
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2021-4908#da-2)
+- [BOE-A-2011-3254 Real Decreto-ley 2/2011, de 18 de febrero, para el reforzamiento del sistema financiero.](https://www.boe.es/buscar/act.php?id=BOE-A-2011-3254)
+- [BOE-A-2011-16467 Real Decreto Legislativo 2/2011, de 5 de septiembre, por el que se aprueba el Texto Refundido de la Ley de Puertos del Estado y ](https://www.boe.es/buscar/act.php?id=BOE-A-2011-16467)

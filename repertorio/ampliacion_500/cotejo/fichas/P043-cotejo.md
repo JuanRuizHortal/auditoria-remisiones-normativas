@@ -1,23 +1,17 @@
-# Prioridad 1 · posición 43
+# Ingresos hospitalarios anteriores en solicitudes de prestación de 2011
 
-**Importancia: baja.**
+**Importancia: no procede.**
 
-- **Qué dice la norma.** La disposición transitoria única del RD 1148/2011 permite para solicitudes de 2011 acreditar ingreso hospitalario anterior bajo condiciones expresas.
-- **Cuál es el problema.** La cita conserva una función para situaciones anteriores o durante el paso de un régimen a otro. El RD 677/2023 modifica la regla general del artículo 2.1 para el nuevo régimen de la prestación.
-- **Qué cambia al aplicarla.** La disposición examinada fija la cohorte y la redacción histórica que hay que consultar.
+- **Qué dice la norma.** La transitoria única del Real Decreto 1148/2011 permite acreditar determinados ingresos hospitalarios anteriores en solicitudes presentadas durante 2011, con las condiciones que fija.
+- **Cuál es el problema.** La disposición delimita sus propios hechos y solicitudes. El Real Decreto 677/2023 modificó con posterioridad la regla general del artículo 2.1.
+- **Qué cambia al aplicarla.** Para una solicitud histórica se comprueban sus fechas y las condiciones transitorias. Las solicitudes actuales se contrastan con la redacción general vigente.
 
-`BOE-A-2011-13119:dtunica:1` · Disposición transitoria única · corte de 9 de diciembre de 2026.
+## Fundamento del dictamen
 
-**Historico.** La DT única del RD 1148/2011 permite para solicitudes de 2011 acreditar ingreso hospitalario anterior bajo condiciones expresas. El RD 677/2023 modifica la regla general del art. 2.1 para el nuevo régimen de la prestación. La disposición examinada fija la cohorte y la redacción histórica que hay que consultar.
+Real Decreto 1148/2011, transitoria única y artículo 2.1. Real Decreto 677/2023.
 
-## Rastro de partida
+## Textos para comprobarlo
 
-- artículo 2.1 de este real decreto → BOE-A-2011-13119, art. 2.1 (cambio_de_contenido).
-
-La redacción de la que se extrajo el párrafo se identifica en el XML por `BOE-A-2011-13119` y fecha registrada de vigencia `20110801`. El párrafo del XML coincide con el de remisiones.csv.
-
-## Fuentes
-
-- [BOE-A-2011-13119#dtunica](https://www.boe.es/buscar/act.php?id=BOE-A-2011-13119#dtunica)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2011-13119#dtunica)
 - [BOE-A-2011-13119](https://www.boe.es/buscar/doc.php?id=BOE-A-2011-13119)
 - [BOE-A-2023-16652](https://www.boe.es/buscar/doc.php?id=BOE-A-2023-16652)

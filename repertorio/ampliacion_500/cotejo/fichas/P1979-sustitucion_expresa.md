@@ -1,20 +1,19 @@
-# Referencias al procedimiento y al régimen jurídico común
+# Principios y trámite de las sanciones de salud pública
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
-- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua.
-- **Qué cambia al aplicarla.** El procedimiento sancionador se lee conforme a las especialidades de la Ley 39/2015 y los principios materiales en los artículos 25 y siguientes de la Ley 40/2015.
+- **Qué dice la norma.** El artículo 60.1 de la Ley 33/2011 remite al título IX de la Ley 30/1992 al definir el marco del procedimiento sancionador.
+- **Cuál es el problema.** La materia se separó entre las especialidades procedimentales de la Ley 39/2015 y los principios materiales de los artículos 25 y siguientes de la Ley 40/2015.
+- **Qué cambia al aplicarla.** Para un expediente se combina la tramitación común con las infracciones, sanciones y demás reglas sectoriales de salud pública y la versión temporal aplicable.
 
-La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
+## Fundamento del dictamen
 
-## BOE-A-2011-15623:a60:1
+Artículo 60.1 de la Ley 33/2011 y disposiciones de remisión y regulación sancionadora de las Leyes 39 y 40/2015.
 
-La Ley 39/2015 traslada expresamente las referencias a la Ley 30/1992 a la ley de procedimiento o de régimen jurídico, según la materia. El procedimiento sancionador se lee conforme a las especialidades de la Ley 39/2015 y los principios materiales en los artículos 25 y siguientes de la Ley 40/2015.
+## Textos para comprobarlo
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2011-15623#a60
-- https://www.boe.es/buscar/act.php?id=BOE-A-1992-26318
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#dfcuaa
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a25
-
-[Cláusula de sustitución](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#dfdecimotercera)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2011-15623#a60)
+- [BOE-A-1992-26318 Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.](https://www.boe.es/buscar/act.php?id=BOE-A-1992-26318)
+- [Disposición final cuarta. Referencias normativas.](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#dfcuaa)
+- [Artículo 25. Principio de legalidad.](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a25)
+- [Cláusula de sustitución](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#dfdecimotercera)

@@ -2,14 +2,18 @@
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** La referencia a la Ley 30/1992 tiene sustitución prevista por la Ley 39/2015.
-- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua. Su artículo 24 ordena el régimen general del silencio y las excepciones que establezcan normas de rango suficiente.
-- **Qué cambia al aplicarla.** Debe cotejarse la enumeración sectorial con la disposición adicional vigésima novena de la Ley 14/2000 y el procedimiento concreto.
+- **Qué dice la norma.** La adicional 14.ª del RDL 1/2015 define excepciones sectoriales de silencio y cita el artículo 43.1 de la Ley 30/1992.
+- **Cuál es el problema.** Su remisión procedimental se reconduce al artículo 24 de la Ley 39/2015. La adicional 14.ª y la adicional 29.ª de la Ley 14/2000 siguen siendo fuentes para identificar el procedimiento pertinente.
+- **Qué cambia al aplicarla.** Hay que verificar que la solicitud pertenece a una de las excepciones legales y comprobar si su propia regulación ha sido modificada.
 
-La referencia a la Ley 30/1992 tiene sustitución prevista por la Ley 39/2015. Su artículo 24 ordena el régimen general del silencio y las excepciones que establezcan normas de rango suficiente. Debe cotejarse la enumeración sectorial con la disposición adicional vigésima novena de la Ley 14/2000 y el procedimiento concreto.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-8343#dadecimocuaa
-- https://www.boe.es/buscar/act.php?id=BOE-A-2000-24357
-- https://www.boe.es/buscar/act.php?id=BOE-A-1992-26318#a43
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a24
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#dfcuaa
+Adicional 14.ª del RDL 1/2015, artículo 24 y final cuarta de la Ley 39/2015 y adicional 29.ª de la Ley 14/2000.
+
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2015-8343#dadecimocuaa)
+- [BOE-A-2000-24357 Ley 14/2000, de 29 de diciembre, de Medidas fiscales, administrativas y del orden social.](https://www.boe.es/buscar/act.php?id=BOE-A-2000-24357)
+- [Artículo 43. Silencio administrativo en procedimientos iniciados a solicitud de interesado.](https://www.boe.es/buscar/act.php?id=BOE-A-1992-26318#a43)
+- [Artículo 24. Silencio administrativo en procedimientos iniciados a solicitud del interesado.](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a24)
+- [Disposición final cuarta. Referencias normativas.](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#dfcuaa)

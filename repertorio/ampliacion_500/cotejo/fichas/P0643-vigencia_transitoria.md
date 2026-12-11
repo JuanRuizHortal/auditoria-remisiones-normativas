@@ -1,14 +1,18 @@
-# Establecimientos financieros. Supervivencia transitoria del precepto concursal
+# Régimen transitorio de la administración concursal en establecimientos financieros
 
-**Importancia: baja.**
+**Importancia: no procede.**
 
-- **Qué dice la norma.** El artículo 3.2.a del RD 309/2020 excluye el artículo 27.6 de la Ley Concursal anterior.
-- **Cuál es el problema.** La cita conserva una función para situaciones anteriores o durante el paso de un régimen a otro. El texto refundido de 2020 derogó formalmente el artículo 27, pero dispuso expresamente la conservación temporal de su redacción anterior a la Ley 17/2014 hasta la aprobación del desarrollo reglamentario indicado. El BOE reproduce en esa redacción el apartado 6 sobre quejas ante el Decanato.
-- **Qué cambia al aplicarla.** La presencia de una nota de derogación no basta para declarar rota la cita.
+- **Qué dice la norma.** El artículo 3.2.a del Real Decreto 309/2020 excluye para los establecimientos financieros de crédito el artículo 27.6 de la Ley Concursal de 2003.
+- **Cuál es el problema.** La transitoria única.1 del texto refundido concursal de 2020 conserva el artículo 27 en la redacción anterior a la Ley 17/2014 hasta que se apruebe el reglamento previsto. Esa redacción contiene la regla excluida sobre quejas ante el Decanato.
+- **Qué cambia al aplicarla.** La derogación formal y el mantenimiento temporal se leen conjuntamente al fijar las reglas de la administración concursal en un caso concreto.
 
-El artículo 3.2.a del RD 309/2020 excluye el artículo 27.6 de la Ley Concursal anterior. El texto refundido de 2020 derogó formalmente el artículo 27, pero dispuso expresamente la conservación temporal de su redacción anterior a la Ley 17/2014 hasta la aprobación del desarrollo reglamentario indicado. El BOE reproduce en esa redacción el apartado 6 sobre quejas ante el Decanato. La presencia de una nota de derogación no basta para declarar rota la cita.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2020-2613#a3
-- https://www.boe.es/buscar/act.php?id=BOE-A-2003-13813#a27
-- https://www.boe.es/buscar/act.php?id=BOE-A-2020-4859#dt
-- https://www.boe.es/buscar/act.php?id=BOE-A-2020-4859#dd
+Real Decreto 309/2020, artículo 3.2.a. Ley 22/2003, artículo 27.6 en la redacción conservada. Real Decreto Legislativo 1/2020, derogatoria y transitoria única.1.
+
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2020-2613#a3)
+- [Artículo 27. Condiciones subjetivas para el nombramiento de administradores concursales.](https://www.boe.es/buscar/act.php?id=BOE-A-2003-13813#a27)
+- [Disposición transitoria única. Régimen transitorio.](https://www.boe.es/buscar/act.php?id=BOE-A-2020-4859#dt)
+- [Disposición derogatoria única. Derogación normativa.](https://www.boe.es/buscar/act.php?id=BOE-A-2020-4859#dd)

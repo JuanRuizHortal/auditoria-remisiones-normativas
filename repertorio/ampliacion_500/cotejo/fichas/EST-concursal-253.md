@@ -2,14 +2,18 @@
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** La DA2 TRLC redirige el artículo 71 de la Ley 22/2003.
-- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua. El artículo 226 TRLC regula el presupuesto general de rescisión y su fecha inicial actual.
-- **Qué cambia al aplicarla.** El artículo 15 del RDL 5/2005 reserva el régimen especial para garantías financieras.
+- **Qué dice la norma.** Los artículos 15.5 y 16.3 del RDL 5/2005 remiten al artículo 71 de la Ley 22/2003 para rescisión e impugnación de garantías financieras y acuerdos de compensación.
+- **Cuál es el problema.** La adicional segunda del TRLC lleva la remisión al artículo 226 y siguientes. Los artículos 15.5 y 16.3 fijan requisitos especiales distintos de fraude o perjuicio según el objeto.
+- **Qué cambia al aplicarla.** La calificación depende de si se impugna una garantía o la operación o acuerdo, qué legitimación y presupuesto exige la regla especial y qué versión temporal procede.
 
-**Sustitución expresa.** La disposición adicional segunda del texto refundido concursal ordena leer las referencias a la Ley 22/2003 como efectuadas a los preceptos correspondientes del texto refundido. La remisión al antiguo artículo 71 concursal debe leerse con el artículo 226 y siguientes del texto refundido y las especialidades de las garantías financieras.
+## Fundamento del dictamen
+
+Artículos 15.5 y 16.3 del RDL 5/2005 y adicional segunda y artículo 226 del TRLC.
+
+## Textos para comprobarlo
 
 - [BOE 1](https://www.boe.es/buscar/act.php?id=BOE-A-2020-4859#da-2)
 - [BOE 2](https://www.boe.es/buscar/act.php?id=BOE-A-2020-4859#a2-38)
-- [BOE 3](https://www.boe.es/buscar/act.php?id=BOE-A-2005-4172#adecimoquinto)
-- [BOE 4](https://www.boe.es/buscar/act.php?id=BOE-A-2005-4172#adecimosexto)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2005-4172#adecimoquinto)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2005-4172#adecimosexto)
 - [Artículo 71 histórico](https://www.boe.es/buscar/act.php?id=BOE-A-2003-13813&p=20030710#a71)

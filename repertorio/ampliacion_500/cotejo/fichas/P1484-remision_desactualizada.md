@@ -1,13 +1,17 @@
-# Comunicación a la Seguridad Social de suspensión por violencia de género
+# Comunicación a la Seguridad Social de suspensiones por violencia de género
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** El decreto obliga a comunicar la suspensión con reserva del puesto en quince días y toma la causa del artículo 45.1.n del Estatuto de 1995.
-- **Cuál es el problema.** El Estatuto de 2015 mantiene esa causa en la letra n y ha ampliado su formulación.
-- **Qué cambia al aplicarla.** Conviene actualizar la referencia sin deducir de la sola remisión una extensión automática de esta obligación reglamentaria a supuestos nuevos.
+- **Qué dice la norma.** La adicional única del RD 1335/2005 establece un plazo de quince días para comunicar suspensiones con reserva de puesto por violencia de género e identifica la causa mediante el Estatuto de 1995.
+- **Cuál es el problema.** El artículo 45.1.n del refundido de 2015 mantiene la causa y su tenor vigente incluye también violencia sexual. La disposición reglamentaria conserva su formulación inicial.
+- **Qué cambia al aplicarla.** Para determinar la obligación de comunicación en un supuesto concreto hay que leer la versión aplicable del Reglamento y el Estatuto. La actualización debe aclarar expresamente los supuestos que abarca.
 
-El decreto obliga a comunicar la suspensión con reserva del puesto en quince días y toma la causa del artículo 45.1.n del Estatuto de 1995. El Estatuto de 2015 mantiene esa causa en la letra n y ha ampliado su formulación. Conviene actualizar la referencia sin deducir de la sola remisión una extensión automática de esta obligación reglamentaria a supuestos nuevos.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2005-19151#daunica
-- https://www.boe.es/buscar/act.php?id=BOE-A-1995-7730#a45
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a45
+RD 1335/2005, adicional única. Estatuto de los Trabajadores, artículo 45.1.n.
+
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2005-19151#daunica)
+- [Artículo 45. Causas y efectos de la suspensión.](https://www.boe.es/buscar/act.php?id=BOE-A-1995-7730#a45)
+- [Artículo 45. Causas y efectos de la suspensión.](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a45)

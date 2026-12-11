@@ -1,12 +1,16 @@
-# La cláusula de mediación del Código fecha la Ley 12/2013 el 3 en vez del 2 de agosto
+# Mediación alimentaria. La Ley 12/2013 es de 2 de agosto
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** El número y el artículo citados identifican la Ley 12/2013, de 2 de agosto.
-- **Cuál es el problema.** La remisión adicional a la sección de mediación del RD 64/2015 identifica la vía reglamentaria que el Código quiso aplicar.
-- **Qué cambia al aplicarla.** La errata está en la fecha de la cita legal.
+- **Qué dice la norma.** La cláusula 21 del Código de Buenas Prácticas Mercantiles remite al artículo 16.1 de la Ley 12/2013 y a su reglamento para la mediación por desacuerdo del precio de primera venta en el supuesto descrito.
+- **Cuál es el problema.** La fecha impresa es 3 de agosto. La ley de la cadena alimentaria es de 2 de agosto.
+- **Qué cambia al aplicarla.** La corrección facilita consultar los requisitos de mediación, que se determinan por la ley y la reglamentación citada.
 
-El número y el artículo citados identifican la Ley 12/2013, de 2 de agosto. La remisión adicional a la sección de mediación del RD 64/2015 identifica la vía reglamentaria que el Código quiso aplicar. La errata está en la fecha de la cita legal.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-13856#v
-- https://www.boe.es/buscar/act.php?id=BOE-A-2013-8554#a16
+Ley 12/2013, artículo 16.1. Cláusula 21 del Código publicado por Resolución de 10 de diciembre de 2015.
+
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2015-13856#v)
+- [Artículo 16. Contenido.](https://www.boe.es/buscar/act.php?id=BOE-A-2013-8554#a16)

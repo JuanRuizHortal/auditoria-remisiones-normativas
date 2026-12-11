@@ -1,23 +1,18 @@
-# Prioridad 2 · posición absoluta 217
+# Patrimonio protegido. Una cita duplicada al mezclar redacciones
 
-**Importancia: baja.**
+**Importancia: no procede.**
 
-- **Qué dice la norma.** El pasaje remite a artículo 5 de esta ley.
-- **Cuál es el problema.** Error rastreo. La segunda aparición del párrafo en a3:27 procede del bloque XML de redacción anterior. El rastreador recorrió sus párrafos anidados como si fueran normas vigentes y duplicó el a3:10.
-- **Qué cambia al aplicarla.** La referencia vigente a las reglas de administración del artículo 5 se examina en la ficha de a3:10.
+- **Qué dice la norma.** El artículo 3 de la Ley 41/2003 remite al artículo 5 para determinar las reglas de administración y fiscalización del patrimonio protegido.
+- **Cuál es el problema.** El rastreo contó otra vez la remisión al recuperar una redacción histórica. La reforma de 2021 dejó una única aparición operativa en el artículo 3 vigente.
+- **Qué cambia al aplicarla.** La cita se cuenta una vez para la redacción que corresponda. Para interpretar las reglas de administración se consulta el artículo 5 aplicable en cada fecha.
 
-`BOE-A-2003-21053:a3:27` · Artículo 3 · corte de 9 de diciembre de 2026.
+## Fundamento del dictamen
 
-**Error rastreo.** La segunda aparición del párrafo en a3:27 procede del bloque XML de redacción anterior. El rastreador recorrió sus párrafos anidados como si fueran normas vigentes y duplicó el a3:10. La referencia vigente a las reglas de administración del art. 5 se examina en la ficha de a3:10.
+Ley 41/2003, artículos 3 y 5 y versiones del artículo 3. Ley 8/2021.
 
-## Rastro de partida
+## Textos para comprobarlo
 
-- artículo 5 de esta ley → BOE-A-2003-21053, art. 5 (cambio_de_contenido).
-
-La redacción de la que se extrajo el párrafo se identifica en el XML por `BOE-A-2021-9233` y fecha registrada de vigencia `20210903`. El párrafo del XML coincide con el de remisiones.csv.
-
-## Fuentes
-
-- [BOE-A-2003-21053#a3](https://www.boe.es/buscar/act.php?id=BOE-A-2003-21053#a3)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2003-21053#a3)
 - [BOE-A-2003-21053](https://www.boe.es/buscar/doc.php?id=BOE-A-2003-21053)
 - [BOE-A-2021-9233](https://www.boe.es/buscar/doc.php?id=BOE-A-2021-9233)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2003-21053#a5)

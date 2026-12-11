@@ -2,12 +2,18 @@
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** El Real Decreto 1029/2022 deroga el reglamento de 2001 y dispone que las referencias de otras disposiciones se entiendan hechas a sus preceptos correspondientes.
-- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua. La cláusula opera tanto en la referencia para incorporar especialistas como en la referencia al informar el programa.
-- **Qué cambia al aplicarla.** La vigencia de la Instrucción IS-08 se comprueba por separado de esta sustitución.
+- **Qué dice la norma.** La adicional tercera del RD 183/2008 remite en varias frases al Reglamento de radiaciones de 2001 para servicios y unidades de protección radiológica y para el informe del programa de Radiofísica Hospitalaria.
+- **Cuál es el problema.** La adicional única del RD 1029/2022 redirige las citas al reglamento nuevo y su derogatoria elimina el RD 783/2001. La Instrucción IS-08 se identifica mediante su propia referencia.
+- **Qué cambia al aplicarla.** Para plantilla, servicios o informe formativo debe escogerse el precepto vigente que cubre esa función y comprobar por separado la instrucción del Consejo de Seguridad Nuclear.
 
-El Real Decreto 1029/2022 deroga el reglamento de 2001 y dispone que las referencias de otras disposiciones se entiendan hechas a sus preceptos correspondientes. La cláusula opera tanto en la referencia para incorporar especialistas como en la referencia al informar el programa. La vigencia de la Instrucción IS-08 se comprueba por separado de esta sustitución.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2008-3176#datercera
-- https://www.boe.es/buscar/act.php?id=BOE-A-2001-14555
-- https://www.boe.es/buscar/act.php?id=BOE-A-2022-21682
+Adicional tercera del RD 183/2008 y adicional única y derogatoria del RD 1029/2022.
+
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2008-3176#datercera)
+- [BOE-A-2001-14555 Real Decreto 783/2001, de 6 de julio, por el que se aprueba el Reglamento sobre protección sanitaria contra radiaciones ionizant](https://www.boe.es/buscar/act.php?id=BOE-A-2001-14555)
+- [BOE-A-2022-21682 Real Decreto 1029/2022, de 20 de diciembre, por el que se aprueba el Reglamento sobre protección de la salud contra los riesgos ](https://www.boe.es/buscar/act.php?id=BOE-A-2022-21682)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2022-21682#da)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2022-21682#dd)

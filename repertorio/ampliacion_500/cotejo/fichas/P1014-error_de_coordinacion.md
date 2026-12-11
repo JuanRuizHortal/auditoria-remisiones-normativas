@@ -2,12 +2,17 @@
 
 **Importancia: alta.**
 
-- **Qué dice la norma.** El artículo 3.3 del RD 1728/1994 condiciona la eficacia de las resoluciones presuntas a la certificación del antiguo artículo 44 o al transcurso de veinte días tras pedirla.
-- **Cuál es el problema.** La Ley 4/1999 cambió el régimen y la posterior Ley 39/2015, artículo 24.4, permite cualquier medio de prueba y hace producir efectos a los actos por silencio desde el vencimiento del plazo para resolver. La redacción puede inducir a una espera indebida.
-- **Qué cambia al aplicarla.** Conviene actualizar el reglamento y aplicar el régimen legal al expediente que corresponda sin confundirlo con las reglas sobre cuándo el silencio es estimatorio.
+- **Qué dice la norma.** El artículo 3.3 del RD 1728/1994 requiere, para la eficacia de la resolución presunta, certificado o veinte días desde su petición.
+- **Cuál es el problema.** Desde la Ley 4/1999 desapareció ese requisito general. La Ley 39/2015, artículo 24.4, sitúa los efectos al vencer el plazo para resolver y admite diversos medios de prueba. Su derogatoria única.3 reconduce la cita antigua, pero el reglamento conserva el requisito escrito.
+- **Qué cambia al aplicarla.** En el régimen legal aplicable no procede imponer la espera adicional. Deben distinguirse los procedimientos especiales y el sentido positivo o negativo del silencio, que la ficha no resuelve.
 
-El artículo 3.3 del RD 1728/1994 condiciona la eficacia de las resoluciones presuntas a la certificación del antiguo artículo 44 o al transcurso de veinte días tras pedirla. La Ley 4/1999 cambió el régimen y la posterior Ley 39/2015, artículo 24.4, permite cualquier medio de prueba y hace producir efectos a los actos por silencio desde el vencimiento del plazo para resolver. La redacción puede inducir a una espera indebida. Conviene actualizar el reglamento y aplicar el régimen legal al expediente que corresponda sin confundirlo con las reglas sobre cuándo el silencio es estimatorio.
+## Fundamento del dictamen revisado
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-1994-18021#a3
-- https://www.boe.es/buscar/act.php?id=BOE-A-1999-847
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a24
+Desde la Ley 4/1999 desapareció ese requisito general. La Ley 39/2015, artículo 24.4, sitúa los efectos al vencer el plazo para resolver y admite diversos medios de prueba. Su derogatoria única.3 reconduce la cita antigua, pero el reglamento conserva el requisito escrito.
+
+## Textos para comprobarlo
+
+- [Precepto de origen · BOE-A-1994-18021#a3](https://www.boe.es/buscar/act.php?id=BOE-A-1994-18021#a3)
+- [Texto de contraste · BOE-A-1999-847](https://www.boe.es/buscar/act.php?id=BOE-A-1999-847)
+- [Texto de contraste · BOE-A-2015-10565#a24](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a24)
+- [Texto de contraste · BOE-A-2015-10565#ddunica](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#ddunica)

@@ -1,12 +1,16 @@
-# Las bases citan el año 2005 para el reglamento de subvenciones
+# Vinculación de prestadores. Reglamento aprobado por RD 887/2006
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** Las bases citan el año 2005 para el reglamento de subvenciones.
-- **Cuál es el problema.** El artículo 68.2 que define las entidades vinculadas pertenece al Real Decreto 887/2006 de 21 de julio.
-- **Qué cambia al aplicarla.** El artículo 68.2 que define las entidades vinculadas pertenece al Real Decreto 887/2006 de 21 de julio. - Identificación consignada por el boletín: Real Decreto 887/2006, de 21 de julio.
+- **Qué dice la norma.** El artículo 23 del RD 948/2021 excluye del coste elegible servicios de vinculados y remite a la definición reglamentaria del artículo 68.2.
+- **Cuál es el problema.** El Real Decreto se identifica como 887/2005. La disposición que contiene la definición es el RD 887/2006, de 21 de julio.
+- **Qué cambia al aplicarla.** La cita correcta permite consultar los supuestos de vinculación aplicables a esa exclusión.
 
-Las bases citan el año 2005 para el reglamento de subvenciones. El artículo 68.2 que define las entidades vinculadas pertenece al Real Decreto 887/2006 de 21 de julio.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2021-17911#a2-5
-- https://www.boe.es/buscar/act.php?id=BOE-A-2006-13371#a68
+RD 887/2006, artículo 68.2.
+
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2021-17911#a2-5)
+- [Artículo 68. Subcontratación de las actividades subvencionadas.](https://www.boe.es/buscar/act.php?id=BOE-A-2006-13371#a68)

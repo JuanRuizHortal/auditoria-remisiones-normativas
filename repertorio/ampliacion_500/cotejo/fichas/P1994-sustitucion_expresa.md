@@ -1,19 +1,19 @@
-# Lectura de las referencias tras la refundición de las leyes de discapacidad
+# Accesibilidad de documentos puestos a disposición para reutilización
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
-- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua.
-- **Qué cambia al aplicarla.** Para accesibilidad de documentos la disposición adicional única del refundido de 2013 desplaza la referencia a la derogada Ley 51/2003 y el artículo 28 mantiene ese ámbito.
+- **Qué dice la norma.** El artículo 2.2 del RD 1495/2011 exige accesibilidad de documentos y remite a la antigua Ley 51/2003.
+- **Cuál es el problema.** La adicional única del RDL 1/2013 redirige esa referencia a su refundido. El artículo 28 se ocupa del acceso y utilización de bienes y servicios a disposición del público.
+- **Qué cambia al aplicarla.** El formato electrónico y el cumplimiento de los requisitos de accesibilidad deben justificarse conforme a las obligaciones técnicas aplicables al documento y a la entidad.
 
-La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
+## Fundamento del dictamen
 
-## BOE-A-2011-17560:a2:2
+Artículo 2.2 del RD 1495/2011 y adicional única y artículo 28 del RDL 1/2013.
 
-La obligación de usar estándares abiertos remite al Esquema Nacional de Interoperabilidad. Para accesibilidad de documentos la disposición adicional única del refundido de 2013 desplaza la referencia a la derogada Ley 51/2003 y el artículo 28 mantiene ese ámbito.
+## Textos para comprobarlo
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2011-17560#a2
-- https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331
-- https://www.boe.es/buscar/act.php?id=BOE-A-2003-22066
-- https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632#daunica
-- https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632#a28
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2011-17560#a2)
+- [BOE-A-2010-1331 Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Administraci](https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331)
+- [BOE-A-2003-22066 Ley 51/2003, de 2 de diciembre, de igualdad de oportunidades, no discriminación y accesibilidad universal de las personas con di](https://www.boe.es/buscar/act.php?id=BOE-A-2003-22066)
+- [Disposición adicional única. Remisiones normativas.](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632#daunica)
+- [Artículo 28. Condiciones básicas de accesibilidad y no discriminación en el ámbito de las relaciones con las administraciones públicas.](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632#a28)

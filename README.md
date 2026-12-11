@@ -6,13 +6,26 @@ Piloto independiente con fecha de corte del **9 de diciembre de 2026**. Examina 
 
 ### Consultar las fichas por importancia
 
-[Importancia alta (100)](repertorio/ampliacion_500/cotejo/INDICE_IMPORTANCIA_ALTA.md) · [Importancia media (223)](repertorio/ampliacion_500/cotejo/INDICE_IMPORTANCIA_MEDIA.md) · [Importancia baja (717)](repertorio/ampliacion_500/cotejo/INDICE_IMPORTANCIA_BAJA.md)
+La edición revisada el 11 de diciembre de 2026 clasifica individualmente las **1.045 fichas principales**. Las 500 normas examinadas dieron lugar a 4.238 pasajes con dictamen. Puedes empezar por el [índice por norma](repertorio/ampliacion_500/cotejo/INDICE_POR_NORMA.md), ordenado por fecha, o por uno de estos grupos.
 
-Cada bloque agrupa las fichas por norma y conserva el orden de publicación. Los [cuatro casos de importancia indeterminada y el caso en que no procede graduarla](repertorio/ampliacion_500/cotejo/INDICE_IMPORTANCIA_OTRAS.md) se consultan aparte.
+| Importancia | Fichas | Qué significa |
+|---|---:|---|
+| [Alta](repertorio/ampliacion_500/cotejo/INDICE_IMPORTANCIA_ALTA.md) | 46 | Seguir la cita literalmente puede cambiar una decisión, un plazo o un requisito. |
+| [Media](repertorio/ampliacion_500/cotejo/INDICE_IMPORTANCIA_MEDIA.md) | 208 | Hace falta cotejar varias disposiciones para reconstruir la regla aplicable. |
+| [Baja](repertorio/ampliacion_500/cotejo/INDICE_IMPORTANCIA_BAJA.md) | 276 | El sentido se puede reconstruir con seguridad razonable, por ejemplo ante una fecha equivocada o una sustitución prevista. |
+| [Indeterminada](repertorio/ampliacion_500/cotejo/INDICE_IMPORTANCIA_OTRAS.md) | 8 | Falta evidencia para graduar el alcance de la cuestión. |
+| [Sin graduación aplicable](repertorio/ampliacion_500/cotejo/INDICE_IMPORTANCIA_OTRAS.md) | 507 | Incluye referencias correctas, antecedentes históricos y avisos del rastreo que quedaron aclarados. |
 
-El [índice por norma](repertorio/ampliacion_500/cotejo/INDICE_POR_NORMA.md) permite localizar cada ficha y sus antecedentes. La ampliación reúne 4.238 pasajes con dictamen. Entre el piloto y la ampliación hay 1.045 fichas principales y 51 antecedentes. Cuatro fichas mantienen abierta la conclusión jurídica.
+De las 100 fichas inicialmente altas, 44 conservaron esa graduación. Otras dos proceden del grupo inicialmente medio. El [balance de la revisión](repertorio/control_calidad/BALANCE_REVISION_1045.md) explica los cambios y permite rastrear cada decisión. Las clasificaciones expresan consecuencias jurídicas posibles. Atribuir un perjuicio a un expediente concreto exige pruebas de ese expediente.
 
-El [informe de control de calidad](repertorio/control_calidad/INFORME_CONTROL_CALIDAD.md) detalla las comprobaciones, las excepciones documentales y los criterios de importancia. Para comprobar los archivos de esta edición desde la raíz, ejecuta `python3 repertorio/control_calidad/verificar_control.py`. La prueba usa los registros archivados y funciona sin conexión.
+### Descargar la edición revisada en Word
+
+- [Parte I · Referencias de importancia alta](https://raw.githubusercontent.com/JuanRuizHortal/auditoria-remisiones-normativas/main/divulgacion/edicion_final_substack/Substack_Parte_1_alta.docx)
+- [Parte II · Referencias de importancia media](https://raw.githubusercontent.com/JuanRuizHortal/auditoria-remisiones-normativas/main/divulgacion/edicion_final_substack/Substack_Parte_2_media.docx)
+- [Parte III · Referencias de importancia baja](https://raw.githubusercontent.com/JuanRuizHortal/auditoria-remisiones-normativas/main/divulgacion/edicion_final_substack/Substack_Parte_3_baja.docx)
+- [Parte IV · Casos abiertos, referencias históricas y cotejos sin incidencia](https://raw.githubusercontent.com/JuanRuizHortal/auditoria-remisiones-normativas/main/divulgacion/edicion_final_substack/Substack_Parte_4_otras.docx)
+
+El [informe de control](repertorio/control_calidad/INFORME_CONTROL_CALIDAD.md) documenta la cobertura y las limitaciones. Para comprobar los archivos desde la raíz, ejecuta `python3 repertorio/control_calidad/verificar_control.py`.
 
 ## Piloto inicial de 200 normas
 

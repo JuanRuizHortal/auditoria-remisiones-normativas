@@ -1,24 +1,20 @@
-# Prioridad 2 · posición absoluta 368
+# Qué definición de dependencia reproduce el baremo
 
-**Importancia: alta.**
+**Importancia: media.**
 
-- **Qué dice la norma.** El pasaje remite a Ley 39/2006.
-- **Cuál es el problema.** Error. El anexo I del RD 174/2011 reproduce como definición del artículo 2.2 de la Ley 39/2006 el texto sobre actividades básicas de la vida diaria. Desde octubre de 2026 el artículo utiliza actividades de la vida diaria y contempla factores sociales y del entorno.
-- **Qué cambia al aplicarla.** La disposición final vigesimocuarta.1 de la Ley 4/2026 encarga un nuevo baremo en un año.
+- **Qué dice la norma.** El anexo I del Real Decreto 174/2011 reproduce la definición de dependencia del antiguo artículo 2.2, centrada en actividades básicas de la vida diaria.
+- **Cuál es el problema.** La Ley 4/2026 modificó la definición y prevé un nuevo baremo en un año. La transcripción reglamentaria conserva la redacción anterior.
+- **Qué cambia al aplicarla.** La definición se lee en la ley vigente; la modificación no sustituye por sí sola cada puntuación del baremo ni acredita una nueva valoración individual.
 
-`BOE-A-2011-3174:ani:4` · ANEXO I · corte de 9 de diciembre de 2026.
+## Fundamento del dictamen revisado
 
-**Error.** El anexo I del RD 174/2011 reproduce como definición del artículo 2.2 de la Ley 39/2006 el texto sobre actividades básicas de la vida diaria. Desde octubre de 2026 el artículo utiliza actividades de la vida diaria y contempla factores sociales y del entorno. La disposición final vigesimocuarta.1 de la Ley 4/2026 encarga un nuevo baremo en un año.
+Distinguir definición legal y técnica temporal de valoración; la actualización reglamentaria fue ordenada.
 
-## Rastro de partida
+## Textos para comprobarlo
 
-- Ley 39/2006 → BOE-A-2006-21990, art. 2.2 (cambio_de_contenido).
-
-La redacción de la que se extrajo el párrafo se identifica en el XML por `BOE-A-2011-3174` y fecha registrada de vigencia `20120218`. El párrafo del XML coincide con el de remisiones.csv.
-
-## Fuentes
-
-- [BOE-A-2011-3174#ani](https://www.boe.es/buscar/act.php?id=BOE-A-2011-3174#ani)
+- [Precepto de origen · BOE-A-2011-3174#ani](https://www.boe.es/buscar/act.php?id=BOE-A-2011-3174#ani)
 - [BOE-A-2011-3174](https://www.boe.es/buscar/doc.php?id=BOE-A-2011-3174)
 - [BOE-A-2006-21990](https://www.boe.es/buscar/doc.php?id=BOE-A-2006-21990)
 - [BOE-A-2026-20528](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20528)
+- [Texto de contraste · BOE-A-2026-20528#df-24](https://www.boe.es/buscar/act.php?id=BOE-A-2026-20528#df-24)
+- [Texto de contraste · BOE-A-2006-21990#a2](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990#a2)

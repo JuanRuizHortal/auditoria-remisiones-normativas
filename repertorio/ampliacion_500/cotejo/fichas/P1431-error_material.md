@@ -1,12 +1,16 @@
-# Errata menor en la transitoria de edificación forzosa
+# Edificación forzosa. Errata en el artículo que precede a «inmueble»
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** La referencia a la Ley 3/2002 identifica correctamente el corte temporal para aplicar los mecanismos de incumplimiento del deber de edificar y el plazo inicial de seis meses.
-- **Cuál es el problema.** En el mismo apartado se imprime «le inmueble» donde procede «el inmueble».
-- **Qué cambia al aplicarla.** La errata no cambia el supuesto jurídico.
+- **Qué dice la norma.** La transitoria cuarta del DL asturiano 1/2004 establece las condiciones temporales para edificación o rehabilitación forzosa, con referencia a la Ley 3/2002.
+- **Cuál es el problema.** En el requisito relativo al Registro Municipal de Solares figura «le inmueble» en lugar de «el inmueble».
+- **Qué cambia al aplicarla.** El contexto identifica el inmueble y el plazo aplicable al expediente. El hallazgo es editorial.
 
-La referencia a la Ley 3/2002 identifica correctamente el corte temporal para aplicar los mecanismos de incumplimiento del deber de edificar y el plazo inicial de seis meses. En el mismo apartado se imprime «le inmueble» donde procede «el inmueble». La errata no cambia el supuesto jurídico.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2004-10070#dtcuaa
-- https://www.boe.es/buscar/act.php?id=BOE-A-2002-10907
+DL asturiano 1/2004, transitoria cuarta. Ley asturiana 3/2002.
+
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2004-10070#dtcuaa)
+- [BOE-A-2002-10907 Ley 3/2002, de 19 de abril, de régimen del suelo y ordenación urbanística.](https://www.boe.es/buscar/act.php?id=BOE-A-2002-10907)

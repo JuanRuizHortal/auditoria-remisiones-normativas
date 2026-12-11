@@ -1,13 +1,17 @@
-# El Real Decreto-ley 3/2020 aparece fechado en enero
+# Definición de contrato de servicios. El RDL 3/2020 es de febrero
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** En la definición de contrato de servicios figura «4 de enero» y la fecha oficial es 4 de febrero.
-- **Cuál es el problema.** El artículo 2.e del RD-ley 3/2020 y el artículo 17 de la Ley 9/2017 permiten identificar las dos definiciones.
-- **Qué cambia al aplicarla.** Debe corregirse el mes.
+- **Qué dice la norma.** El artículo 88.9 del RDL 24/2021 remite a las definiciones de la Ley 9/2017 y del RDL 3/2020 para delimitar el contrato de servicios.
+- **Cuál es el problema.** Fecha el RDL 3/2020 a 4 de enero. El artículo 2.e citado pertenece al texto de 4 de febrero.
+- **Qué cambia al aplicarla.** Se localizan las dos definiciones de contratación y el ámbito de aplicación de cada una.
 
-En la definición de contrato de servicios figura «4 de enero» y la fecha oficial es 4 de febrero. El artículo 2.e del RD-ley 3/2020 y el artículo 17 de la Ley 9/2017 permiten identificar las dos definiciones. Debe corregirse el mes.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2021-17910#a8-10
-- https://www.boe.es/buscar/act.php?id=BOE-A-2020-1651#a2
-- https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-5
+RDL 3/2020, artículo 2.e. Ley 9/2017, artículo 17.
+
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2021-17910#a8-10)
+- [Artículo 2. Definiciones.](https://www.boe.es/buscar/act.php?id=BOE-A-2020-1651#a2)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-9)

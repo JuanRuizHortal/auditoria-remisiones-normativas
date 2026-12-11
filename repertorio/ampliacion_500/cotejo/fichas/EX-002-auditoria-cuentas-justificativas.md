@@ -1,14 +1,16 @@
-# Fecha incorrecta de la orden de auditoría de cuentas justificativas
+# Auditoría de cuentas justificativas. Orden EHA/1434/2007 de 17 de mayo
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** El artículo 20.5.b del Real Decreto 685/2021 fecha el 17 de marzo la Orden EHA/1434/2007.
-- **Cuál es el problema.** La orden que regula la revisión por auditores de las cuentas justificativas de subvenciones estatales se publicó con fecha de 17 de mayo de 2007. El número permite identificarla.
-- **Qué cambia al aplicarla.** Conviene corregir el mes en el decreto.
+- **Qué dice la norma.** El artículo 20.5.b del RD 685/2021 exige un informe de auditor que realice comprobaciones de la Orden EHA/1434/2007.
+- **Cuál es el problema.** Cita el 17 de marzo. La orden del mismo número y objeto es de 17 de mayo de 2007.
+- **Qué cambia al aplicarla.** La fecha correcta permite consultar las actuaciones de revisión y las exigencias adicionales que establecen las bases.
 
-El artículo 20.5.b del Real Decreto 685/2021 fecha el 17 de marzo la Orden EHA/1434/2007. La orden que regula la revisión por auditores de las cuentas justificativas de subvenciones estatales se publicó con fecha de 17 de mayo de 2007. El número permite identificarla. Conviene corregir el mes en el decreto.
+## Fundamento del dictamen
 
-Hallazgo adicional localizado durante el cotejo del artículo 20. Se conserva el denominador de la cola congelada.
+Orden EHA/1434/2007, fecha y objeto.
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2021-13263#a2-2
-- https://www.boe.es/buscar/act.php?id=BOE-A-2007-10485
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2021-13263#a2-2)
+- [BOE-A-2007-10485 Orden EHA/1434/2007, de 17 de mayo, por la que se aprueba la norma de actuación de los auditores de cuentas en la realización de](https://www.boe.es/buscar/act.php?id=BOE-A-2007-10485)

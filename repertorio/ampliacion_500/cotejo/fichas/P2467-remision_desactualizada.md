@@ -1,15 +1,19 @@
 # La exclusión de una excepción al silencio mantiene dos reglamentos de productos sanitarios de 2009
 
-**Importancia: alta.**
+**Importancia: indeterminada.**
 
-- **Qué dice la norma.** La adicional decimocuarta.2 identifica el procedimiento excluido de la excepción mediante el ámbito de los RD 1616/2009 y 1591/2009.
-- **Cuál es el problema.** El RD 192/2023 derogó ambos con excepciones y un régimen transitorio vinculado a la normativa europea. Conviene aclarar el perímetro material de la cláusula para expedientes actuales.
-- **Qué cambia al aplicarla.** La cita separada a la Ley 30/1992 dispone de regla expresa de sustitución en la Ley 39/2015.
+- **Qué dice la norma.** La disposición adicional 14.ª.2 exceptúa determinados procedimientos de productos sanitarios del silencio estimatorio. Delimita su alcance por exclusión del ámbito de dos reglamentos de 2009.
+- **Cuál es el problema.** El Real Decreto 192/2023 derogó esos reglamentos con excepciones y periodos transitorios. La remisión define una categoría de productos por su ámbito anterior; la derogación, por sí sola, no demuestra que esa categoría sea indeterminable.
+- **Qué cambia al aplicarla.** Para decidir el sentido del silencio hace falta identificar el producto, el procedimiento y su fecha. La ley de procedimiento vigente resuelve la referencia antigua a la Ley 30/1992.
 
-La adicional decimocuarta.2 identifica el procedimiento excluido de la excepción mediante el ámbito de los RD 1616/2009 y 1591/2009. El RD 192/2023 derogó ambos con excepciones y un régimen transitorio vinculado a la normativa europea. Conviene aclarar el perímetro material de la cláusula para expedientes actuales. La cita separada a la Ley 30/1992 dispone de regla expresa de sustitución en la Ley 39/2015.
+## Fundamento del dictamen revisado
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-8343#dadecimocuaa
-- https://www.boe.es/buscar/act.php?id=BOE-A-2023-7416#dd
-- https://www.boe.es/buscar/act.php?id=BOE-A-2009-17606
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a24
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#dfcuaa
+No atribuir una consecuencia general a todos los registros ni confundir una delimitación material con una prescripción de aplicar íntegro el reglamento derogado.
+
+## Textos para comprobarlo
+
+- [Precepto de origen · BOE-A-2015-8343#dadecimocuaa](https://www.boe.es/buscar/act.php?id=BOE-A-2015-8343#dadecimocuaa)
+- [Texto de contraste · BOE-A-2023-7416#dd](https://www.boe.es/buscar/act.php?id=BOE-A-2023-7416#dd)
+- [Texto de contraste · BOE-A-2009-17606](https://www.boe.es/buscar/act.php?id=BOE-A-2009-17606)
+- [Texto de contraste · BOE-A-2015-10565#a24](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a24)
+- [Texto de contraste · BOE-A-2015-10565#dfcuaa](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#dfcuaa)

@@ -1,12 +1,16 @@
-# La transitoria urbanística cita 29 de abril en vez de 22 de abril
+# Vivienda protegida. El texto urbanístico asturiano es de 22 de abril
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** La disposición transitoria única.1 de la Ley 2/2004 menciona el Decreto Legislativo asturiano 1/2004 con fecha de 29 de abril.
-- **Cuál es el problema.** El texto refundido se aprobó el 22 de abril y su artículo 13 identifica las sociedades urbanísticas.
-- **Qué cambia al aplicarla.** La diferencia es una errata de fecha en una disposición para actuaciones iniciadas.
+- **Qué dice la norma.** La transitoria de la Ley asturiana 2/2004 permite, para determinadas actuaciones previas de sociedades urbanísticas, sustituir promoción de vivienda libre por vivienda protegida concertada.
+- **Cuál es el problema.** La cita fecha el Decreto Legislativo 1/2004 el 29 de abril. El texto refundido urbanístico es de 22 de abril.
+- **Qué cambia al aplicarla.** La fecha correcta permite localizar el artículo 13 sobre las sociedades urbanísticas. La transitoria sigue delimitada por las actuaciones que identifica.
 
-La DT única.1 de la Ley 2/2004 menciona el Decreto Legislativo asturiano 1/2004 con fecha de 29 de abril. El texto refundido se aprobó el 22 de abril y su artículo 13 identifica las sociedades urbanísticas. La diferencia es una errata de fecha en una disposición para actuaciones iniciadas.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2004-20810#dt
-- https://www.boe.es/buscar/act.php?id=BOE-A-2004-10070#a13
+DL asturiano 1/2004, artículo 13 y título.
+
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2004-20810#dt)
+- [Artículo 13. Sociedades urbanísticas.](https://www.boe.es/buscar/act.php?id=BOE-A-2004-10070#a13)

@@ -10,43 +10,47 @@ Hay 1096 documentos, 1045 fichas principales y 51 antecedentes o duplicados enla
 
 | Resultado | Número |
 |---|---:|
-| Conclusión pendiente | 4 |
-| Cotejo sin incidencia | 358 |
-| Error material | 63 |
+| Conclusión pendiente | 8 |
+| Cotejo sin incidencia | 360 |
+| Error material | 64 |
 | Error material / Problema de remisión o coordinación | 1 |
-| Incidencia del rastreo o edición | 7 |
-| Incidencia histórica | 3 |
+| Incidencia del rastreo o edición | 10 |
+| Incidencia histórica | 5 |
 | Problema de claridad del formulario | 1 |
-| Problema de remisión o coordinación | 340 |
+| Problema de remisión o coordinación | 322 |
 | Problema de remisión o coordinación / Incidencia del rastreo o edición | 1 |
-| Problema de remisión o coordinación / Sustitución prevista | 1 |
-| Referencia histórica o transitoria | 142 |
-| Sustitución prevista | 124 |
+| Problema de remisión o coordinación / Sustitución prevista | 9 |
+| Referencia histórica o transitoria | 144 |
+| Sustitución prevista | 120 |
 
 
 ## Importancia de las fichas principales
 
 | Resultado | Número |
 |---|---:|
-| Alta | 100 |
-| Baja | 717 |
-| Indeterminada | 4 |
-| Media | 223 |
-| No procede | 1 |
+| Alta | 46 |
+| Baja | 276 |
+| Indeterminada | 8 |
+| Media | 208 |
+| No procede | 507 |
 
 
 ## Casos en que la importancia depende de una prueba adicional
 
-- ampliacion_500/cotejo/fichas/P1019-ambiguedad_documentada.md. El mínimo de capital está localizado y la DA 17 de la Ley 10/2014 prevé transición. Sigue sin acreditarse una habilitación reglamentaria vigente para modificar ese mínimo. Se conserva la incertidumbre sobre la consecuencia.
-- ampliacion_500/cotejo/fichas/P186-cotejo.md. El artículo 41.2 puede incorporar el procedimiento del artículo 43.2. El artículo 43.1 reserva literalmente los suplentes a las vacantes anticipadas y se carece de criterio oficial sobre su uso en renovaciones ordinarias.
-- ampliacion_500/cotejo/fichas/P2575-ambiguedad_documentada.md. La resolución presupuestaria de 2008 y las tablas de dietas del RD 462/2002 son identificables. Sigue sin acreditarse qué equivalencia de grupos y cuantías quiso incorporar el concedente.
-- ampliacion_500/cotejo/fichas/P2658-ambiguedad_documentada.md. El artículo 8 del RD 390/2021 fija reglas generales del certificado, pero la fecha de emisión y la convocatoria y versión de bases del expediente determinan la consecuencia.
+- ampliacion_500/cotejo/fichas/EX-007-colchones-facultad-cnmv.md. La derogación es verificable. No se ha acreditado la magnitud de un cambio material ni el fundamento completo de cada herramienta.
+- ampliacion_500/cotejo/fichas/P0914-remision_desactualizada.md. El Decreto 28/1990 delimita su programa al ejercicio de 1990. La Ley 3/2021 regula prestaciones posteriores. Ese parentesco material no acredita que una concreta prestación haya sustituido jurídicamente a la citada.
+- ampliacion_500/cotejo/fichas/P1019-ambiguedad_documentada.md. Ley 1/1994, artículo 8 y adicional segunda. Ley 10/2014, adicionales sexta, novena y decimoséptima y derogatoria.
+- ampliacion_500/cotejo/fichas/P1845-sustitucion_expresa.md. Artículo 17.7 del RD 817/2009, artículo 24.1 y final cuarta de la Ley 39/2015 y ficha del procedimiento ROLECE de Hacienda.
+- ampliacion_500/cotejo/fichas/P186-cotejo.md. Ley asturiana 2/2000, artículos 39, 41 y 43, con las versiones de las reformas de 2002 y 2010.
+- ampliacion_500/cotejo/fichas/P2467-remision_desactualizada.md. No atribuir una consecuencia general a todos los registros ni confundir una delimitación material con una prescripción de aplicar íntegro el reglamento derogado.
+- ampliacion_500/cotejo/fichas/P2575-ambiguedad_documentada.md. RD 956/2017, anexo vigente. RD 462/2002, anexos de grupos y cuantías, y Resolución de 2 de enero de 2008.
+- ampliacion_500/cotejo/fichas/P2658-ambiguedad_documentada.md. RD 616/2017, artículos 12 y 15 y anexo I. RD 390/2021, artículos 6 y 8 y disposición derogatoria.
 
 ## Enlaces locales
 
 | Resultado | Número |
 |---|---:|
-| existe | 1350 |
+| existe | 2537 |
 
 
 ## Cotejo literal del origen en las versiones oficiales
@@ -71,16 +75,32 @@ En un bloque derogado puede seguir leyéndose la redacción que tuvo antes de su
 
 | Resultado | Número |
 |---|---:|
+| HTTP_202 | 1 |
+| HTTP_403 | 1 |
+| HTTP_404 | 1 |
+| HTTP_500 | 1 |
 | ancla_ausente_en_html | 94 |
-| ancla_html_comprobada | 4682 |
-| página_comprobada | 1725 |
-| página_pdf_dentro_del_documento | 20 |
-| sin_respuesta_http | 3 |
+| ancla_html_comprobada | 4935 |
+| ancla_sin_contraste_en_respuesta | 5 |
+| página_comprobada | 1764 |
+| página_pdf_dentro_del_documento | 30 |
+| sin_respuesta_http | 4 |
 | xml_oficial_con_identificador_contrastado | 16 |
 | xml_oficial_idéntico_al_archivado | 764 |
 
 
-Todos los enlaces de los documentos Markdown abren el documento o el fragmento indicado.
+## Excepciones de acceso en documentos Markdown
+
+| Resultado | Número |
+|---|---:|
+| HTTP_202 | 1 |
+| HTTP_403 | 1 |
+| HTTP_404 | 1 |
+| HTTP_500 | 1 |
+| ancla_ausente_en_html | 6 |
+| ancla_sin_contraste_en_respuesta | 5 |
+| sin_respuesta_http | 1 |
+
 
 Para 13 direcciones EUR-Lex se comprobó también el texto del DOUE servido por el BOE. Las equivalencias entre los enlaces, los títulos de las publicaciones y sus huellas se conservan en alternativas_DOUE.csv.
 
@@ -105,10 +125,9 @@ El registro de función jurídica identifica 0 fichas con el papel del destino p
 
 | Resultado | Número |
 |---|---:|
-| antecedente de la ficha principal | 16 |
-| cotejo jurídico adicional con evidencia individual | 609 |
-| dictamen anterior con evidencia de origen contrastada | 459 |
-| dictamen y consecuencia revisados en el índice | 12 |
+| Revisión individual de las 100 fichas inicialmente altas | 111 |
+| Revisión individual de las 223 fichas inicialmente medias | 243 |
+| Revisión individual de las 722 fichas restantes | 742 |
 
 
 ## Cómo interpretar las cifras

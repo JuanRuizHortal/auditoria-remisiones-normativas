@@ -1,14 +1,18 @@
-# Contratación de la Obra Pía remitida al texto refundido de 2011
+# Contratación de la Obra Pía de los Santos Lugares
 
-**Importancia: media.**
+**Importancia: baja.**
 
-- **Qué dice la norma.** El artículo 3.4 de la Ley 15/2014 remite al régimen de contratación para Administraciones públicas del RDL 3/2011.
-- **Cuál es el problema.** La Ley 9/2017 lo derogó y contiene el régimen actual, con sus normas transitorias para los expedientes anteriores.
-- **Qué cambia al aplicarla.** Conviene actualizar la remisión.
+- **Qué dice la norma.** El artículo 3.4 de la Ley 15/2014 atribuye a la Obra Pía el régimen de contratación de las Administraciones públicas del RDL 3/2011.
+- **Cuál es el problema.** La Ley 9/2017 derogó el texto refundido y contiene el régimen contractual actual. La remisión conserva el encuadre específico de la entidad.
+- **Qué cambia al aplicarla.** Para expedientes nuevos se identifica el régimen actual atendiendo a ese encuadre. En los anteriores se aplica la transición según la fecha y el estado del procedimiento o del contrato.
 
-El artículo 3.4 de la Ley 15/2014 remite al régimen de contratación para Administraciones públicas del RDL 3/2011. La Ley 9/2017 lo derogó y contiene el régimen actual, con sus normas transitorias para los expedientes anteriores. Conviene actualizar la remisión.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2014-9467#a3
-- https://www.boe.es/buscar/act.php?id=BOE-A-2011-17887
-- https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#dd
-- https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#dt
+Artículo 3.4 de la Ley 15/2014 y disposiciones transitoria primera y derogatoria de la Ley 9/2017.
+
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2014-9467#a3)
+- [BOE-A-2011-17887 Real Decreto Legislativo 3/2011, de 14 de noviembre, por el que se aprueba el texto refundido de la Ley de Contratos del Sector ](https://www.boe.es/buscar/act.php?id=BOE-A-2011-17887)
+- [Disposición derogatoria. Derogación normativa.](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#dd)
+- [Disposición transitoria primera. Expedientes iniciados y contratos adjudicados con anterioridad a la entrada en vigor de esta Ley.](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#dt)

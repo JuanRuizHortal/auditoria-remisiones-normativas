@@ -1,12 +1,16 @@
-# La ley de patrimonio aparece fechada como si fuera de 26 de noviembre
+# Enajenación de inmuebles de Defensa. La Ley 33/2003 es de 3 de noviembre
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** El artículo 1.7 dice que la Ley 33/2003 es de 26 de noviembre.
-- **Cuál es el problema.** Su fecha oficial es 3 de noviembre. Las disposiciones adicionales sexta y séptima que se invocan se refieren al régimen patrimonial indicado. El error no cambia la condición temporal de la facultad de enajenación.
-- **Qué cambia al aplicarla.** Conviene corregir la fecha.
+- **Qué dice la norma.** El artículo 1.7 de la Ley 15/2014 vincula determinadas facultades de enajenación del INVIED con el régimen especial patrimonial de las adicionales sexta y séptima de la Ley 33/2003.
+- **Cuál es el problema.** Cita el 26 de noviembre. La Ley del Patrimonio de las Administraciones Públicas es de 3 de noviembre.
+- **Qué cambia al aplicarla.** Las disposiciones y su periodo se identifican con el número y título correctos. La fecha errónea no altera la condición temporal del inciso.
 
-El artículo 1.7 dice que la Ley 33/2003 es de 26 de noviembre. Su fecha oficial es 3 de noviembre. Las disposiciones adicionales sexta y séptima que se invocan se refieren al régimen patrimonial indicado. El error no cambia la condición temporal de la facultad de enajenación. Conviene corregir la fecha.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2014-9467#a1
-- https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254
+Ley 33/2003, disposiciones adicionales sexta y séptima.
+
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2014-9467#a1)
+- [BOE-A-2003-20254 Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas.](https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254)

@@ -1,25 +1,25 @@
-# Prioridad 2 · posición absoluta 319
+# Acción de cesación en contratos con oferta de restitución del precio
 
 **Importancia: media.**
 
-- **Qué dice la norma.** El pasaje remite a Ley 1/2000, Ley 26/1984.
-- **Cuál es el problema.** Error. El artículo 6 de la Ley 43/2007 cita el artículo 10 ter de la Ley 26/1984 para la cesación, ya derogado cuando se publicó la ley remitente. El texto refundido de 2007 regula la acción de cesación en los artículos 53 y siguientes.
-- **Qué cambia al aplicarla.** La remisión al artículo 11 de la LEC conserva su objeto.
+- **Qué dice la norma.** El artículo 6 de la Ley 43/2007 regula la nulidad de los contratos celebrados contra esa ley y deja a salvo las acciones de cesación del artículo 10 ter de la Ley 26/1984.
+- **Cuál es el problema.** La Ley 26/1984 ya estaba derogada cuando se publicó la Ley 43/2007. Las acciones colectivas de cesación se regulan en los artículos 53 a 56 del texto refundido de consumidores.
+- **Qué cambia al aplicarla.** El consumidor y las entidades legitimadas pueden identificar el cauce pertinente distinguiendo nulidad contractual y cesación. La referencia al artículo 11 de la Ley de Enjuiciamiento Civil cumple una función propia de legitimación.
 
-`BOE-A-2007-21491:a6:1` · Artículo 6 · corte de 9 de diciembre de 2026.
+## Fundamento del dictamen
 
-**Error.** El artículo 6 de la Ley 43/2007 cita el artículo 10 ter de la Ley 26/1984 para la cesación, ya derogado cuando se publicó la ley remitente. El texto refundido de 2007 regula la acción de cesación en los artículos 53 y siguientes. La remisión al artículo 11 de la LEC conserva su objeto.
+Ley 43/2007, artículo 6. Texto refundido aprobado por Real Decreto Legislativo 1/2007, derogatoria única y artículos 53 a 56. Ley de Enjuiciamiento Civil, artículo 11.
 
-## Rastro de partida
+## Textos para comprobarlo
 
-- Ley 1/2000 → BOE-A-2000-323, art. 11 (cambio_de_contenido).
-- Ley 26/1984 → , art. 10 ter (fuera_del_indice).
-
-La redacción de la que se extrajo el párrafo se identifica en el XML por `BOE-A-2007-21491` y fecha registrada de vigencia `20071215`. El párrafo del XML coincide con el de remisiones.csv.
-
-## Fuentes
-
-- [BOE-A-2007-21491#a6](https://www.boe.es/buscar/act.php?id=BOE-A-2007-21491#a6)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2007-21491#a6)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-1984-16737)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2007-20555#ddunica)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2007-20555#a53)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2007-20555#a54)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2007-20555#a55)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2007-20555#a56)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2000-323#a11)
 - [BOE-A-2007-21491](https://www.boe.es/buscar/doc.php?id=BOE-A-2007-21491)
 - [BOE-A-1984-16737](https://www.boe.es/buscar/doc.php?id=BOE-A-1984-16737)
 - [BOE-A-2000-323](https://www.boe.es/buscar/doc.php?id=BOE-A-2000-323)

@@ -1,13 +1,17 @@
 # Declaración de admisibilidad de ayudas pesqueras remite a la transmisión del buque
 
-**Importancia: alta.**
+**Importancia: media.**
 
-- **Qué dice la norma.** El precepto de solicitud del Real Decreto 703/2020 cita su artículo 4.5, que prohíbe transferir el buque fuera de la Unión durante cinco años.
-- **Cuál es el problema.** La obligación de declarar el cumplimiento de los requisitos de admisibilidad del artículo 10 del reglamento europeo corresponde al artículo 3.2.b del decreto.
-- **Qué cambia al aplicarla.** El error pertenece al régimen de la convocatoria histórica y puede dificultar su consulta o control posterior.
+- **Qué dice la norma.** En las ayudas por paralización temporal de la flota de 2020, el artículo 9 remite al 4.5 en relación con una declaración sobre admisibilidad.
+- **Cuál es el problema.** El 4.5 trata de la transferencia de determinados buques a terceros países. La declaración relativa a los criterios europeos de admisibilidad se recoge en el artículo 3.2.b y debe leerse junto con las obligaciones del artículo 4.
+- **Qué cambia al aplicarla.** Para una comprobación retrospectiva conviene distinguir las infracciones o fraudes que afectan a la admisibilidad de la obligación específica relativa a la transferencia del buque.
 
-El precepto de solicitud del Real Decreto 703/2020 cita su artículo 4.5, que prohíbe transferir el buque fuera de la Unión durante cinco años. La obligación de declarar el cumplimiento de los requisitos de admisibilidad del artículo 10 del reglamento europeo corresponde al artículo 3.2.b del decreto. El error pertenece al régimen de la convocatoria histórica y puede dificultar su consulta o control posterior.
+## Fundamento del dictamen revisado
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2020-9021#a9
-- https://www.boe.es/buscar/act.php?id=BOE-A-2020-9021#a3
-- https://www.boe.es/buscar/act.php?id=BOE-A-2020-9021#a4
+La relevancia material de la transferencia impide decir que el artículo 4.5 sea enteramente ajeno. Las ayudas respondían a paralizaciones de 2020.
+
+## Textos para comprobarlo
+
+- [Precepto de origen · BOE-A-2020-9021#a9](https://www.boe.es/buscar/act.php?id=BOE-A-2020-9021#a9)
+- [Texto de contraste · BOE-A-2020-9021#a3](https://www.boe.es/buscar/act.php?id=BOE-A-2020-9021#a3)
+- [Texto de contraste · BOE-A-2020-9021#a4](https://www.boe.es/buscar/act.php?id=BOE-A-2020-9021#a4)

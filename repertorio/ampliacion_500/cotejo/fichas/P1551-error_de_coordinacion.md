@@ -1,13 +1,20 @@
-# Participación de Asturias en una comisión de cooperación sustituida
+# Participación de Asturias en la coordinación estatal de cooperación
 
 **Importancia: media.**
 
-- **Qué dice la norma.** El artículo 10.2 mantiene la Comisión Interterritorial de la Ley 23/1998 como cauce de participación con el Estado.
-- **Cuál es el problema.** La Ley 1/2023 derogó aquella ley y regula en su artículo 30 la Conferencia Sectorial para la coordinación con las comunidades autónomas.
-- **Qué cambia al aplicarla.** Conviene actualizar la identificación del órgano y el cauce de representación.
+- **Qué dice la norma.** El artículo 10.2 de la Ley asturiana 4/2006 establece la participación del Principado en la Comisión Interterritorial de Cooperación para el Desarrollo de la Ley 23/1998.
+- **Cuál es el problema.** La Ley 1/2023 derogó la de 1998 y su artículo 30 regula la Conferencia Sectorial de Cooperación para el Desarrollo Sostenible y la Solidaridad Global como cauce de coordinación interadministrativa.
+- **Qué cambia al aplicarla.** Actualizar la referencia permite identificar el órgano vigente y el cauce de representación del Principado en la cooperación con el Estado.
 
-El artículo 10.2 mantiene la Comisión Interterritorial de la Ley 23/1998 como cauce de participación con el Estado. La Ley 1/2023 derogó aquella ley y regula en su artículo 30 la Conferencia Sectorial para la coordinación con las comunidades autónomas. Conviene actualizar la identificación del órgano y el cauce de representación.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2006-12316#a10
-- https://www.boe.es/buscar/act.php?id=BOE-A-1998-16303
-- https://www.boe.es/buscar/act.php?id=BOE-A-2023-4512
+Ley 4/2006, artículo 10.2. Ley 23/1998, artículo 23. Ley 1/2023, artículo 30 y derogatoria única.
+
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2006-12316#a10)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-1998-16303#a23)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2023-4512#a3-2)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2023-4512#dd)
+- [BOE-A-1998-16303 Ley 23/1998, de 7 de julio, de Cooperación Internacional para el Desarrollo.](https://www.boe.es/buscar/act.php?id=BOE-A-1998-16303)
+- [BOE-A-2023-4512 Ley 1/2023, de 20 de febrero, de Cooperación para el Desarrollo Sostenible y la Solidaridad Global.](https://www.boe.es/buscar/act.php?id=BOE-A-2023-4512)

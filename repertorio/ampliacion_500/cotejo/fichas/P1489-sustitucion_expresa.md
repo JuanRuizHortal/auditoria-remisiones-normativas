@@ -1,19 +1,18 @@
-# Correspondencia con el texto refundido de la Seguridad Social
+# Edad para mantener la pensión de orfandad
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
-- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua.
-- **Qué cambia al aplicarla.** Su adicional única traslada la referencia al precepto correspondiente, con las edades vigentes al tiempo del hecho causante.
+- **Qué dice la norma.** La final primera del RD 1335/2005 modificó la orden de 1967 y citó el artículo 175 del refundido de 1994 para la edad de orfandad.
+- **Cuál es el problema.** La adicional única del RDL 8/2015 lleva la referencia al artículo 224 vigente. La cláusula se valora en el texto receptor y junto a sus reformas.
+- **Qué cambia al aplicarla.** Para un reconocimiento o mantenimiento se aplica la edad y la excepción por incapacidad según hecho causante, circunstancias y régimen temporal.
 
-La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
+## Fundamento del dictamen
 
-## BOE-A-2005-19151:dfprimera:3
+Final primera del RD 1335/2005 y adicional única y artículo 224 del TRLGSS.
 
-La disposición da nueva redacción a una regla reglamentaria de orfandad. El antiguo artículo 175 de la Ley General de la Seguridad Social corresponde a la pensión de orfandad, regulada ahora en el artículo 224 del refundido de 2015. Su adicional única traslada la referencia al precepto correspondiente, con las edades vigentes al tiempo del hecho causante.
+## Textos para comprobarlo
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2005-19151#dfprimera
-- https://www.boe.es/buscar/act.php?id=BOE-A-1994-14960#a175
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a224
-
-[Cláusula de sustitución](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#daunica)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2005-19151#dfprimera)
+- [Artículo 175. Pensión de orfandad.](https://www.boe.es/buscar/act.php?id=BOE-A-1994-14960#a175)
+- [Artículo 224. Pensión de orfandad y prestación de orfandad.](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a224)
+- [Cláusula de sustitución](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#daunica)

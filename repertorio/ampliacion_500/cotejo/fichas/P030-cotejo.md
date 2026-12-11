@@ -1,25 +1,18 @@
-# Prioridad 1 · posición 30
+# Beneficiarios del antiguo pago único por nacimiento o adopción
 
-**Importancia: baja.**
+**Importancia: no procede.**
 
-- **Qué dice la norma.** La disposición final 2.ª de la Ley 35/2007 identificó beneficiarios de la prestación no contributiva mediante su artículo 2 y su incompatibilidad con la deducción del antiguo artículo 81 bis IRPF.
-- **Cuál es el problema.** La cita conserva una función para situaciones anteriores o durante el paso de un régimen a otro. El RDL 8/2010 suprime ambos regímenes con reserva de 2010.
-- **Qué cambia al aplicarla.** El artículo 81 bis recuperado en 2015 regula otras deducciones.
+- **Qué dice la norma.** La final segunda de la Ley 35/2007 introdujo reglas sobre beneficiarios de la prestación no contributiva e incompatibilidad con la antigua deducción del artículo 81 bis del IRPF.
+- **Cuál es el problema.** El Real Decreto-ley 8/2010 suprimió con efectos de enero de 2011 la deducción y la prestación, manteniendo el supuesto transitorio de nacimientos o adopciones de 2010 inscritos antes del 31 de enero de 2011.
+- **Qué cambia al aplicarla.** Para revisar un derecho histórico se verifican hecho causante, inscripción y requisitos aplicables en la fecha. El posterior artículo 81 bis del IRPF trata deducciones distintas.
 
-`BOE-A-2007-19745:dfsegunda:22` · Disposición final segunda · corte de 9 de diciembre de 2026.
+## Fundamento del dictamen
 
-**Historico.** La DF 2.ª de la Ley 35/2007 identificó beneficiarios de la prestación no contributiva mediante su art. 2 y su incompatibilidad con la deducción del antiguo art. 81 bis IRPF. El RDL 8/2010 suprime ambos regímenes con reserva de 2010. El art. 81 bis recuperado en 2015 regula otras deducciones.
+Ley 35/2007, final segunda. Real Decreto-ley 8/2010, supresión y reserva transitoria.
 
-## Rastro de partida
+## Textos para comprobarlo
 
-- Ley 35/2007 → BOE-A-2007-19745, art. 2 (articulo_suprimido).
-- Ley 35/2006 → BOE-A-2006-20764, art. 81 bis (cambio_de_contenido).
-
-La redacción de la que se extrajo el párrafo se identifica en el XML por `BOE-A-2007-19745` y fecha registrada de vigencia `20071116`. El párrafo del XML coincide con el de remisiones.csv.
-
-## Fuentes
-
-- [BOE-A-2007-19745#dfsegunda](https://www.boe.es/buscar/act.php?id=BOE-A-2007-19745#dfsegunda)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2007-19745#dfsegunda)
 - [BOE-A-2007-19745](https://www.boe.es/buscar/doc.php?id=BOE-A-2007-19745)
 - [BOE-A-2010-8228](https://www.boe.es/buscar/doc.php?id=BOE-A-2010-8228)
 - [BOE-A-2014-12327](https://www.boe.es/buscar/doc.php?id=BOE-A-2014-12327)

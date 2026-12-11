@@ -1,18 +1,18 @@
-# Referencias al procedimiento y al régimen jurídico común
+# Silencio en la designación del coordinador de franjas horarias aeroportuarias
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
-- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua.
-- **Qué cambia al aplicarla.** El plazo de seis meses permanece en la regulación especial de designación de coordinador.
+- **Qué dice la norma.** El artículo 5 del RD 20/2014 permite a las organizaciones que acudieron al procedimiento de designación de coordinador de franjas horarias aeroportuarias entender desestimadas sus pretensiones tras seis meses desde el inicio sin resolución expresa.
+- **Cuál es el problema.** La Ley 39/2015 reconduce el artículo 44.1 de la Ley 30/1992 al artículo 25.1.a) para los efectos del silencio en procedimientos iniciados de oficio.
+- **Qué cambia al aplicarla.** El plazo especial de seis meses y el deber de resolver se leen en el propio artículo 5. Se comprueba que la petición se produjo en ese procedimiento de oficio.
 
-La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
+## Fundamento del dictamen
 
-## BOE-A-2014-508:a5:7
+Artículo 5 del RD 20/2014 y artículo 25.1.a) y final cuarta de la Ley 39/2015.
 
-La regulación de la falta de resolución de procedimientos iniciados de oficio se situaba en el artículo 44 de la Ley 30/1992. La disposición final cuarta de la Ley 39/2015 dirige la referencia al régimen del artículo 25. El plazo de seis meses permanece en la regulación especial de designación de coordinador.
+## Textos para comprobarlo
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2014-508#a5
-- https://www.boe.es/buscar/act.php?id=BOE-A-1992-26318#a44
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#dfcuaa
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a25
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2014-508#a5)
+- [Artículo 44. Falta de resolución expresa en procedimientos iniciados de oficio.](https://www.boe.es/buscar/act.php?id=BOE-A-1992-26318#a44)
+- [Disposición final cuarta. Referencias normativas.](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#dfcuaa)
+- [Artículo 25. Falta de resolución expresa en procedimientos iniciados de oficio.](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a25)

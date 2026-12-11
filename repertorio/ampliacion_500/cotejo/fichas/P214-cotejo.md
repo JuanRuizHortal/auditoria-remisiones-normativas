@@ -1,32 +1,21 @@
-# Prioridad 2 · posición absoluta 214
+# Valoración en el IRPF de aportaciones no dinerarias a patrimonios protegidos
 
-**Importancia: baja.**
+**Importancia: no procede.**
 
-- **Qué dice la norma.** El artículo 15 modificó la Ley 40/1998 en su día.
-- **Cuál es el problema.** La cita conserva una función para situaciones anteriores o durante el paso de un régimen a otro. El artículo 54.3 de la Ley 35/2006 mantiene la remisión a la valoración de aportaciones no dinerarias del artículo 18 de la Ley 49/2002. La reforma de 2023 añadió una regla de cesión de uso al destino con efectos desde 2024.
-- **Qué cambia al aplicarla.** Cita histórica con correspondencia actual expresa en la ley receptora.
+- **Qué dice la norma.** El artículo 15 de la Ley 41/2003 reformó el IRPF de 1998 y remitió para las aportaciones no dinerarias a la valoración del artículo 18 de la Ley 49/2002.
+- **Cuál es el problema.** La Ley 35/2006 mantiene ese criterio en su artículo 54.3. La modificación del artículo 18 de la Ley 49/2002 añadió reglas para cesiones de uso con efectos de 2024.
+- **Qué cambia al aplicarla.** Para calcular la reducción se utilizan el artículo 54 vigente, el tipo de aportación y la redacción aplicable del precepto de valoración.
 
-`BOE-A-2003-21053:a15:25` · Artículo 15 · corte de 9 de diciembre de 2026.
+## Fundamento del dictamen
 
-**Antecedente legislativo.** El art. 15 de la Ley 41/2003 insertó la valoración de aportaciones no dinerarias en la antigua Ley del IRPF. El art. 54.3 de la Ley 35/2006 mantiene expresamente la cita al art. 18 de la Ley 49/2002, que sigue fijando la valoración y desde 2024 añade una regla para cesiones de uso. La reforma antigua documenta el antecedente.
+Ley 41/2003, artículo 15. Ley 35/2006, artículo 54.3. Ley 49/2002, artículo 18. Real Decreto-ley 6/2023.
 
-## Rastro de partida
+## Textos para comprobarlo
 
-- Ley 49/2002 → BOE-A-2002-25039, art. 18 (cambio_de_contenido).
-
-La redacción de la que se extrajo el párrafo se identifica en el XML por `BOE-A-2003-21053` y fecha registrada de vigencia `20031120`. El párrafo del XML coincide con el de remisiones.csv.
-
-## Fuentes
-
-- [BOE-A-2003-21053#a15](https://www.boe.es/buscar/act.php?id=BOE-A-2003-21053#a15)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2003-21053#a15)
 - [BOE-A-2003-21053](https://www.boe.es/buscar/doc.php?id=BOE-A-2003-21053)
 - [BOE-A-2006-20764](https://www.boe.es/buscar/doc.php?id=BOE-A-2006-20764)
 - [BOE-A-2002-25039](https://www.boe.es/buscar/doc.php?id=BOE-A-2002-25039)
 - [BOE-A-2023-25758](https://www.boe.es/buscar/doc.php?id=BOE-A-2023-25758)
-
-## Cotejo de cierre
-
-El artículo 15 modificó la Ley 40/1998 en su día. El artículo 54.3 de la Ley 35/2006 mantiene la remisión a la valoración de aportaciones no dinerarias del artículo 18 de la Ley 49/2002. La reforma de 2023 añadió una regla de cesión de uso al destino con efectos desde 2024. Cita histórica con correspondencia actual expresa en la ley receptora.
-
-- https://www.boe.es/buscar/act.php?id=BOE-A-2002-25039#a18
-- https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a54
+- [Artículo 18. Base de las deducciones por donativos, donaciones y aportaciones.](https://www.boe.es/buscar/act.php?id=BOE-A-2002-25039#a18)
+- [Artículo 54. Reducciones por aportaciones a patrimonios protegidos de las personas con discapacidad.](https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a54)

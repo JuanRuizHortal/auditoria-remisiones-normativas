@@ -1,14 +1,18 @@
-# Reuniones electrónicas de las comisiones de evaluación de ayudas para voluntariado en parques
+# Sesiones electrónicas de comisiones que evalúan ayudas de voluntariado
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** Los apartados del artículo 10 que regulan las comisiones reproducen la remisión a la disposición adicional primera de la Ley 11/2007 para permitir reuniones electrónicas.
-- **Cuál es el problema.** Esa ley quedó derogada y el artículo 17.1 de la Ley 40/2015 ofrece hoy la cobertura general de sesiones a distancia.
-- **Qué cambia al aplicarla.** Actualizar ambas menciones permite conocer las condiciones de constitución y participación a distancia.
+- **Qué dice la norma.** El artículo 10 del RD 278/2016 prevé reuniones electrónicas de las dos comisiones y cita en ambos casos la adicional primera de la Ley 11/2007.
+- **Cuál es el problema.** Esa ley se derogó. La regla general vigente de sesiones a distancia de órganos colegiados está en el artículo 17.1 de la Ley 40/2015.
+- **Qué cambia al aplicarla.** Para convocar o revisar una sesión se aplican las garantías de identidad, comunicación y disponibilidad previstas en el régimen vigente y la composición fijada en el decreto.
 
-Los apartados del artículo 10 que regulan las comisiones reproducen la remisión a la DA primera de la Ley 11/2007 para permitir reuniones electrónicas. Esa ley quedó derogada y el artículo 17.1 de la Ley 40/2015 ofrece hoy la cobertura general de sesiones a distancia. Actualizar ambas menciones permite conocer las condiciones de constitución y participación a distancia.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2016-6166#a1-2
-- https://www.boe.es/buscar/act.php?id=BOE-A-2007-12352
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#ddunica
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a17
+Ley 39/2015, derogatoria. Ley 40/2015, artículo 17.1.
+
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2016-6166#a1-2)
+- [BOE-A-2007-12352 Ley 11/2007, de 22 de junio, de acceso electrónico de los ciudadanos a los Servicios Públicos.](https://www.boe.es/buscar/act.php?id=BOE-A-2007-12352)
+- [Disposición derogatoria única. Derogación normativa.](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#ddunica)
+- [Artículo 17. Convocatorias y sesiones.](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a17)

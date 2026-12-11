@@ -1,27 +1,21 @@
-# Prioridad 1 · posición 64
+# Principio aplicable a la intensidad de los servicios de dependencia
 
 **Importancia: media.**
 
-- **Qué dice la norma.** El pasaje remite a Ley 39/2006.
-- **Cuál es el problema.** Error. El artículo 4.1 del RD 1051/2013 sigue llegando correctamente al catálogo del artículo 15 de la Ley 39/2006, ampliado en 2026. La cita posterior del artículo 3.f, omitida por el rastreador, conduce hoy al principio de equidad en la valoración. La personalización que motivaba el enlace pasó a la letra g y fue reformulada por la Ley 4/2026.
-- **Qué cambia al aplicarla.** Conviene actualizar la letra para la determinación de intensidades.
+- **Qué dice la norma.** El artículo 4.1 del RD 1051/2013 remite al catálogo del artículo 15 de la Ley 39/2006 y cita además su artículo 3.f) al determinar la intensidad de los servicios.
+- **Cuál es el problema.** El catálogo del artículo 15 sigue siendo el destino correcto. La Ley 4/2026 reformuló la personalización de cuidados y apoyos en la letra g). La letra f) regula ahora la valoración según criterios de equidad.
+- **Qué cambia al aplicarla.** Al determinar la intensidad hay que distinguir catálogo, contenido y duración del servicio, y leer el principio de personalización en su redacción vigente. El ajuste afecta al enlace de letra del artículo 3.
 
-`BOE-A-2013-13811:a4:1` · Artículo 4 · corte de 9 de diciembre de 2026.
+## Fundamento del dictamen
 
-**Error.** El art. 4.1 del RD 1051/2013 sigue llegando correctamente al catálogo del art. 15 de la Ley 39/2006, ampliado en 2026. La cita posterior del art. 3.f, omitida por el rastreador, conduce hoy al principio de equidad en la valoración. La personalización que motivaba el enlace pasó a la letra g y fue reformulada por la Ley 4/2026. Conviene actualizar la letra para la determinación de intensidades.
+Artículo 4.1 del RD 1051/2013 y artículos 3.f)–g) y 15 de la Ley 39/2006 tras la Ley 4/2026.
 
-## Rastro de partida
+## Textos para comprobarlo
 
-- Ley 39/2006 → BOE-A-2006-21990, art. 15 (cambio_de_contenido).
-
-La redacción de la que se extrajo el párrafo se identifica en el XML por `BOE-A-2023-16651` y fecha registrada de vigencia `20230720`. El párrafo del XML coincide con el de remisiones.csv.
-
-## Fuentes
-
-- [BOE-A-2013-13811#a4](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811#a4)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2013-13811#a4)
+- [BOE-A-2026-20528](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20528)
+- [Precepto cotejado](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990#a15)
+- [Precepto cotejado](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990#a3)
 - [BOE-A-2013-13811](https://www.boe.es/buscar/doc.php?id=BOE-A-2013-13811)
 - [BOE-A-2023-16651](https://www.boe.es/buscar/doc.php?id=BOE-A-2023-16651)
 - [BOE-A-2006-21990](https://www.boe.es/buscar/doc.php?id=BOE-A-2006-21990)
-- [BOE-A-2026-20528](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20528)
-
-[Precepto cotejado](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990#a15) · [Precepto cotejado](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990#a3)

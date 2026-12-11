@@ -1,12 +1,16 @@
-# Fecha equivocada del reglamento de inspección de buques
+# Abanderamiento de buques ajenos al EEE. El RD 1837/2000 es de 10 de noviembre
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** El real decreto que aprueba el Reglamento de inspección y certificación de buques civiles es de 10 de noviembre, mientras que el artículo de origen lo fecha el 28 de noviembre.
-- **Cuál es el problema.** Su artículo 34 sí trata la inspección para abanderar en España buques de registros ajenos al EEE.
-- **Qué cambia al aplicarla.** Conviene corregir la fecha en la cita.
+- **Qué dice la norma.** El artículo 18.3 del RD 804/2014 admite aplicar, por seguridad y mediante resolución motivada, el artículo 34 del reglamento de inspección de buques civiles.
+- **Cuál es el problema.** Fecha el RD 1837/2000 el 28 de noviembre. Su fecha es 10 de noviembre de 2000.
+- **Qué cambia al aplicarla.** La cita correcta identifica la inspección que puede utilizarse para buques de recreo de registros no pertenecientes al EEE.
 
-El real decreto que aprueba el Reglamento de inspección y certificación de buques civiles es de 10 de noviembre, mientras que el artículo de origen lo fecha el 28 de noviembre. Su artículo 34 sí trata la inspección para abanderar en España buques de registros ajenos al EEE. Conviene corregir la fecha en la cita.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2014-10572#a1-10
-- https://www.boe.es/buscar/act.php?id=BOE-A-2000-21432#a34
+RD 1837/2000, artículo 34.
+
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2014-10572#a1-10)
+- [Artículo 34. Inspección y control de buques procedentes de registros de Estados no pertenecientes al Espacio Económico Europeo para su abanderami](https://www.boe.es/buscar/act.php?id=BOE-A-2000-21432#a34)

@@ -2,12 +2,17 @@
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** La interrupción de la prescripción corresponde al régimen sancionador de la Ley 40/2015, artículo 30.
-- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua. El término de cuatro años se establece en el artículo 65 de la Ley General de Subvenciones, cuyo período no se reemplaza por los supletorios.
-- **Qué cambia al aplicarla.** Para localizar la regla aplicable hay que seguir la disposición de sustitución indicada en la ficha.
+- **Qué dice la norma.** El artículo 65.3 LGS remite al antiguo artículo 132 para la interrupción de la prescripción de infracciones y sanciones.
+- **Cuál es el problema.** La materia sancionadora se reconduce al artículo 30 de la Ley 40/2015. Los cuatro años de prescripción se establecen en los apartados 1 y 2 de la propia LGS.
+- **Qué cambia al aplicarla.** Para decidir si prescribió debe distinguirse infracción de sanción, fechar sus respectivos hechos iniciales y comprobar qué actuación interrumpió el plazo.
 
-**Sustitución expresa.** La disposición final cuarta de la Ley 39/2015 reconduce las referencias a la Ley 30/1992 según la materia. La regla general de prescripción e interrupción se encuentra en el artículo 30 de la Ley 40/2015. La Ley de Subvenciones fija sus propios plazos de prescripción. Actualizar la cita facilitaría la consulta. Para procedimientos históricos se debe atender a la disposición transitoria tercera.
+## Fundamento del dictamen
 
-- [Fuente 1](https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a65)
+Artículo 65 LGS y artículo 30 y final decimotercera de la Ley 40/2015.
+
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a65)
 - [Fuente 2](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#dfcuaa)
 - [Fuente 3](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a30)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#dfdecimotercera)

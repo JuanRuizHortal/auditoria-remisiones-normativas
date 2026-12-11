@@ -1,14 +1,18 @@
 # Solicitud asturiana de dictamen al Consejo de Estado. Artículo renumerado
 
-**Importancia: alta.**
+**Importancia: media.**
 
-- **Qué dice la norma.** El artículo 17.h de la Ley asturiana 6/1984 conserva el antiguo artículo 23 de la Ley Orgánica del Consejo de Estado.
-- **Cuál es el problema.** La LO 3/2004 modificó y renumeró ese precepto como artículo 24, que regula la consulta por las comunidades autónomas. El artículo 23 vigente se refiere a la Comisión de Estudios.
-- **Qué cambia al aplicarla.** Conviene corregir la referencia y mantener las distinciones del actual régimen de consulta.
+- **Qué dice la norma.** El artículo 17.h de la ley asturiana 6/1984 remite al artículo 23 de la Ley Orgánica del Consejo de Estado para las consultas de la comunidad.
+- **Cuál es el problema.** La LO 3/2004 desplazó la regla al artículo 24. El artículo 23 vigente se ocupa de la Comisión de Estudios.
+- **Qué cambia al aplicarla.** Cambiar la referencia permite encontrar quién consulta al Consejo de Estado y cuándo el dictamen es preceptivo. Hay que atender también a la existencia de un órgano consultivo autonómico propio.
 
-El artículo 17.h de la Ley asturiana 6/1984 conserva el antiguo artículo 23 de la Ley Orgánica del Consejo de Estado. La LO 3/2004 modificó y renumeró ese precepto como artículo 24, que regula la consulta por las comunidades autónomas. El artículo 23 vigente se refiere a la Comisión de Estudios. Conviene corregir la referencia y mantener las distinciones del actual régimen de consulta.
+## Fundamento del dictamen revisado
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-1984-19762#a17
-- https://www.boe.es/buscar/act.php?id=BOE-A-1980-8648#aveintitres
-- https://www.boe.es/buscar/act.php?id=BOE-A-1980-8648#aveinticuatro
-- https://www.boe.es/buscar/act.php?id=BOE-A-2004-21762
+La LO 3/2004 desplazó la regla al artículo 24. El artículo 23 vigente se ocupa de la Comisión de Estudios.
+
+## Textos para comprobarlo
+
+- [Precepto de origen · BOE-A-1984-19762#a17](https://www.boe.es/buscar/act.php?id=BOE-A-1984-19762#a17)
+- [Texto de contraste · BOE-A-1980-8648#aveintitres](https://www.boe.es/buscar/act.php?id=BOE-A-1980-8648#aveintitres)
+- [Texto de contraste · BOE-A-1980-8648#aveinticuatro](https://www.boe.es/buscar/act.php?id=BOE-A-1980-8648#aveinticuatro)
+- [Texto de contraste · BOE-A-2004-21762](https://www.boe.es/buscar/act.php?id=BOE-A-2004-21762)

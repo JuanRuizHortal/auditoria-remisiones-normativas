@@ -1,12 +1,16 @@
-# Iniciativa legislativa popular asturiana. Año incorrecto de la ley del Tribunal Constitucional
+# Amparo en la iniciativa popular asturiana. LO 2/1979
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** El año imposible de la ley orgánica se resuelve en este pasaje mediante la fecha, el título y la mención al artículo 42.
-- **Cuál es el problema.** Es una errata de identificación material pese a referirse al amparo.
-- **Qué cambia al aplicarla.** La errata persistente dificulta localizar la regulación del amparo y conviene corregirla. - Identificación consignada por el boletín: Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional..
+- **Qué dice la norma.** El artículo 14 de la Ley asturiana 4/1984 remite al artículo 42 de la Ley Orgánica del Tribunal Constitucional para el amparo frente a la inadmisión de una proposición de ley.
+- **Cuál es el problema.** La ley aparece numerada 2/1878. El nombre, la fecha de 3 de octubre y el artículo citado corresponden a la LO 2/1979.
+- **Qué cambia al aplicarla.** La corrección permite localizar la vía de amparo. Los requisitos y plazo se comprueban en el artículo 42 y en el régimen procesal aplicable.
 
-El artículo 14.1 de la Ley asturiana 4/1984 identifica como 2/1878 la Ley Orgánica del Tribunal Constitucional. La combinación de fecha, título y artículo 42 identifica la Ley Orgánica 2/1979, de 3 de octubre. La errata persistente dificulta localizar la regulación del amparo y conviene corregirla.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-1984-15211#a14
-- https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaydos
+LO 2/1979, artículo 42. Ley asturiana 4/1984, artículo 14.
+
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-1984-15211#a14)
+- [Artículo cuarenta y dos](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaydos)

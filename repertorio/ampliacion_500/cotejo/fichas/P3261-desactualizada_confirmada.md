@@ -2,13 +2,18 @@
 
 **Importancia: alta.**
 
-- **Qué dice la norma.** El apartado duodécimo identifica cinco funciones por letras del antiguo artículo 8.1.
-- **Cuál es el problema.** El Real Decreto 51/2023 deroga el estatuto de 1999. El artículo 8 del estatuto nuevo regula medidas de seguridad y el decreto de 2023 además deroga parte de la delegación específica de 2018 sobre contratación.
-- **Qué cambia al aplicarla.** Conviene rehacer la remisión por competencia y comprobar si corresponde delegarla.
+- **Qué dice la norma.** La Orden HFP/1500/2021 delega en la Subsecretaría cinco competencias identificadas por las letras d), h), i), j) y m) del artículo 8.1 del Estatuto de la FNMT de 1999.
+- **Cuál es el problema.** El Estatuto de 1999 fue derogado por el Real Decreto 51/2023. En el nuevo Estatuto, el artículo 8 regula medidas de seguridad. La derogación expresa del artículo 4 de una orden de 2018 sobre contratación es un hecho distinto.
+- **Qué cambia al aplicarla.** Antes de firmar por delegación hay que identificar cada competencia en el estatuto aplicable y en los actos de delegación vigentes. La transitoria protege determinados actos de contratación compatibles; no acredita por sí sola el destino de las cinco funciones.
 
-El apartado duodécimo identifica cinco funciones por letras del antiguo artículo 8.1. El Real Decreto 51/2023 deroga el estatuto de 1999. El artículo 8 del estatuto nuevo regula medidas de seguridad y el decreto de 2023 además deroga parte de la delegación específica de 2018 sobre contratación. Conviene rehacer la remisión por competencia y comprobar si corresponde delegarla.
+## Fundamento del dictamen revisado
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2021-21944#de-2
-- https://www.boe.es/buscar/act.php?id=BOE-A-1999-14956
-- https://www.boe.es/buscar/act.php?id=BOE-A-2023-2628
-- https://www.boe.es/buscar/act.php?id=BOE-A-2024-3792#a1-4
+Se elimina la sugerencia de que la derogación de la orden de 2018 derogó sin más la delegación de 2021. No se ha acreditado incompetencia en una actuación concreta.
+
+## Textos para comprobarlo
+
+- [Precepto de origen · BOE-A-2021-21944#de-2](https://www.boe.es/buscar/act.php?id=BOE-A-2021-21944#de-2)
+- [Texto de contraste · BOE-A-1999-14956](https://www.boe.es/buscar/act.php?id=BOE-A-1999-14956)
+- [Texto de contraste · BOE-A-2023-2628](https://www.boe.es/buscar/act.php?id=BOE-A-2023-2628)
+- [Texto de contraste · BOE-A-2024-3792#a1-4](https://www.boe.es/buscar/act.php?id=BOE-A-2024-3792#a1-4)
+- [Texto de contraste · BOE-A-2023-2628#dt](https://www.boe.es/buscar/act.php?id=BOE-A-2023-2628#dt)

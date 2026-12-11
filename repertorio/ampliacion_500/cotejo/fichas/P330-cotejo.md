@@ -1,25 +1,18 @@
-# Prioridad 2 · posición absoluta 330
+# Evaluación de tutores. La cita comprende dos apartados del artículo 10
 
-**Importancia: baja.**
+**Importancia: no procede.**
 
-- **Qué dice la norma.** El pasaje remite a Ley 44/2003.
-- **Cuál es el problema.** Error rastreo. El artículo 12.2 del RD 183/2008 cita el artículo 10.1 y 3 de la Ley 44/2003 para el acceso a funciones de gestión clínica y evaluación periódica de tutores. La materia está en los apartados 10.1 y 10.3.
-- **Qué cambia al aplicarla.** El extractor interpretó el 3 como artículo autónomo, que regula títulos de formación profesional sanitaria.
+- **Qué dice la norma.** El artículo 12.2 del RD 183/2008 remite al artículo 10.1 y 3 de la Ley 44/2003 para los procedimientos de evaluación, acreditación y reacreditación de tutores.
+- **Cuál es el problema.** El rastreo leyó el 3 como un artículo autónomo. Los cometidos de gestión clínica y evaluación figuran en los apartados 1 y 3 del artículo 10.
+- **Qué cambia al aplicarla.** Debe comprobarse la aplicación conjunta de ambos apartados. La norma citante identifica el artículo correcto.
 
-`BOE-A-2008-3176:a12:2` · Artículo 12 · corte de 9 de diciembre de 2026.
+## Fundamento del dictamen
 
-**Error rastreo.** El artículo 12.2 del RD 183/2008 cita el artículo 10.1 y 3 de la Ley 44/2003 para el acceso a funciones de gestión clínica y evaluación periódica de tutores. La materia está en los apartados 10.1 y 10.3. El extractor interpretó el 3 como artículo autónomo, que regula títulos de formación profesional sanitaria.
+Ley 44/2003, artículo 10.1 y 3. RD 183/2008, artículo 12.2.
 
-## Rastro de partida
+## Textos para comprobarlo
 
-- Ley 44/2003 → BOE-A-2003-21340, art. 10.1 (cambio_de_contenido).
-- Ley 44/2003 → BOE-A-2003-21340, art. 3 (articulo_estable).
-
-La redacción de la que se extrajo el párrafo se identifica en el XML por `BOE-A-2008-3176` y fecha registrada de vigencia `20080222`. El párrafo del XML coincide con el de remisiones.csv.
-
-## Fuentes
-
-- [BOE-A-2008-3176#a12](https://www.boe.es/buscar/act.php?id=BOE-A-2008-3176#a12)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2008-3176#a12)
 - [BOE-A-2008-3176](https://www.boe.es/buscar/doc.php?id=BOE-A-2008-3176)
 - [BOE-A-2003-21340](https://www.boe.es/buscar/doc.php?id=BOE-A-2003-21340)
 - [BOE-A-2013-8083](https://www.boe.es/buscar/doc.php?id=BOE-A-2013-8083)

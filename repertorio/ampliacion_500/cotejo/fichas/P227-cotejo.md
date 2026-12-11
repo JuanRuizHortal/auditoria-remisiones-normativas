@@ -1,24 +1,25 @@
-# Prioridad 2 · posición absoluta 227
+# Negociación y convocatoria en el Foro Marco para el Diálogo Social sanitario
 
 **Importancia: media.**
 
-- **Qué dice la norma.** El pasaje remite a Ley 9/1987.
-- **Cuál es el problema.** Error. El artículo 11.4 del Estatuto Marco sanitario conserva el artículo 31.3 de la Ley 9/1987 al describir la convocatoria y frecuencia de las reuniones del Foro Marco y el artículo 32 para la materia negociable. El EBEP derogó ambos, y la disposición transitoria 5.ª del texto refundido no los reserva. Debe actualizarse la referencia para que el lector llegue al marco general de los artículos 33 a 38 del TR del EBEP.
-- **Qué cambia al aplicarla.** El artículo 11.4 retiene sus reglas propias de convocatoria.
+- **Qué dice la norma.** El artículo 11.4 de la Ley 55/2003 cita el artículo 32 de la Ley 9/1987 al delimitar materias negociables y el 31.3 al regular quién puede convocar las reuniones y su frecuencia.
+- **Cuál es el problema.** El Estatuto Básico del Empleado Público de 2007 derogó esos artículos. La transitoria quinta del refundido de 2015 mantiene determinados preceptos electorales de 1987, sin incluir ninguno de los dos citados.
+- **Qué cambia al aplicarla.** Para determinar qué materias se negocian debe consultarse el artículo 37 del Estatuto Básico y respetar los ámbitos competenciales. La ley sanitaria conserva su propio sistema de convocatoria y la frecuencia mínima anual.
 
-`BOE-A-2003-23101:a11:5` · Artículo 11 · corte de 9 de diciembre de 2026.
+## Fundamento del dictamen
 
-**Error.** El art. 11.4 del Estatuto Marco sanitario conserva el art. 31.3 de la Ley 9/1987 al describir la convocatoria y frecuencia de las reuniones del Foro Marco y el art. 32 para la materia negociable. El EBEP derogó ambos, y la DT 5.ª del texto refundido no los reserva. Debe actualizarse la referencia para que el lector llegue al marco general de los arts. 33 a 38 del TR del EBEP. El art. 11.4 retiene sus reglas propias de convocatoria.
+Ley 55/2003, artículo 11.4. Ley 7/2007, derogatoria única. Real Decreto Legislativo 5/2015, artículos 33 a 38 y transitoria quinta.
 
-## Rastro de partida
+## Textos para comprobarlo
 
-- Ley 9/1987 → BOE-A-1987-14115, art. 31.3 (cambio_de_contenido).
-
-La redacción de la que se extrajo el párrafo se identifica en el XML por `BOE-A-2003-23101` y fecha registrada de vigencia `20031218`. El párrafo del XML coincide con el de remisiones.csv.
-
-## Fuentes
-
-- [BOE-A-2003-23101#a11](https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a11)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a11)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-1987-14115#a31)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-1987-14115#a32)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2007-7788#ddunica)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a33)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a37)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a38)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#dtquinta)
 - [BOE-A-2003-23101](https://www.boe.es/buscar/doc.php?id=BOE-A-2003-23101)
 - [BOE-A-1987-14115](https://www.boe.es/buscar/doc.php?id=BOE-A-1987-14115)
 - [BOE-A-2006-11049](https://www.boe.es/buscar/doc.php?id=BOE-A-2006-11049)

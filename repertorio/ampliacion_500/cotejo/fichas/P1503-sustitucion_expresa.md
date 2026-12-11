@@ -1,39 +1,26 @@
-# Referencias al procedimiento y al régimen jurídico común
+# Registros y documentación en la evaluación del profesorado universitario
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
-- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua.
-- **Qué cambia al aplicarla.** La exigibilidad de soporte papel debe encajarse con el uso de medios electrónicos del artículo 14 y con el régimen transitorio del procedimiento de acreditación.
+- **Qué dice la norma.** La Resolución de 18 de febrero de 2005 remite al artículo 38.4 de la Ley 30/1992 y prevé documentación en papel para determinadas evaluaciones docentes.
+- **Cuál es el problema.** La final cuarta reconduce los registros al artículo 16 de la Ley 39/2015. El RD 1024/2026 se publicó el 20 de noviembre con entrada en vigor al mes. Al corte del 9 de diciembre, su derogación del RD 1052/2002 y su transición todavía no surtían efecto.
+- **Qué cambia al aplicarla.** Se comprueba el régimen vigente al presentar y resolver, incluidos los artículos 14 y 27 sobre soporte y copias. Tras la entrada en vigor del RD 1024/2026, su transitoria única preserva solicitudes previas de las figuras que indica.
 
-La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
+## Fundamento del dictamen
 
-## BOE-A-2005-3650:oc:2
+Apartados segundo, tercero y octavo de la Resolución de 2005, artículos 14, 16, 27 y final cuarta de la Ley 39/2015, y transitoria, derogatoria y final tercera del RD 1024/2026.
 
-El requisito de cotejo se refería a las oficinas que practicaban copias selladas por el artículo 38.5 de la Ley 30/1992. La Ley 39/2015 reconduce la mención y regula la validez de copias en el artículo 27. Debe aplicarse con el régimen transitorio de acreditaciones de profesorado anteriores al RD 1024/2026.
+## Textos para comprobarlo
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2005-3650#oc
-- https://www.boe.es/buscar/act.php?id=BOE-A-1992-26318#a38
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a27
-- https://www.boe.es/buscar/act.php?id=BOE-A-2026-24315
-
-## BOE-A-2005-3650:se:3
-
-El requisito de cotejo se refería a las oficinas que practicaban copias selladas por el artículo 38.5 de la Ley 30/1992. La Ley 39/2015 reconduce la mención y regula la validez de copias en el artículo 27. Debe aplicarse con el régimen transitorio de acreditaciones de profesorado anteriores al RD 1024/2026.
-
-- https://www.boe.es/buscar/act.php?id=BOE-A-2005-3650#se
-- https://www.boe.es/buscar/act.php?id=BOE-A-1992-26318#a38
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a27
-- https://www.boe.es/buscar/act.php?id=BOE-A-2026-24315
-
-## BOE-A-2005-3650:te:2
-
-Los lugares de presentación del antiguo artículo 38.4 se reconducen al artículo 16.4 de la Ley 39/2015 mediante su final cuarta. La exigibilidad de soporte papel debe encajarse con el uso de medios electrónicos del artículo 14 y con el régimen transitorio del procedimiento de acreditación.
-
-- https://www.boe.es/buscar/act.php?id=BOE-A-2005-3650#te
-- https://www.boe.es/buscar/act.php?id=BOE-A-1992-26318#a38
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a14
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a16
-- https://www.boe.es/buscar/act.php?id=BOE-A-2026-24315
-
-[Cláusula de sustitución](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#dfcuaa)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2005-3650#oc)
+- [Artículo 38. Registros.](https://www.boe.es/buscar/act.php?id=BOE-A-1992-26318#a38)
+- [Artículo 27. Validez y eficacia de las copias realizadas por las Administraciones Públicas.](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a27)
+- [BOE-A-2026-24315 Real Decreto 1024/2026, de 18 de noviembre, por el que se regula el procedimiento para la acreditación del profesorado permanent](https://www.boe.es/buscar/act.php?id=BOE-A-2026-24315)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2005-3650#se)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2005-3650#te)
+- [Artículo 14. Derecho y obligación de relacionarse electrónicamente con las Administraciones Públicas.](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a14)
+- [Artículo 16. Registros.](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a16)
+- [Cláusula de sustitución](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#dfcuaa)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2026-24315#dt)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2026-24315#dd)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2026-24315#df-3)

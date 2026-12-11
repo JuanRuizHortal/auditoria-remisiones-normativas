@@ -1,24 +1,18 @@
 # Prioridad 1 · posición 54
 
-**Importancia: baja.**
+**Importancia: no procede.**
 
 - **Qué dice la norma.** El artículo 10.1 del RD 778/2012 aplica a las entidades de dinero electrónico que operan desde España hacia otro Estado miembro el procedimiento del artículo 22.1 del RDL 19/2018.
-- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. La Ley 11/2023 reformó el mismo apartado sobre el trámite de comunicación y registro, que sigue regulando operaciones salientes.
-- **Qué cambia al aplicarla.** El cotejo permite seguir la referencia para el supuesto que describe el pasaje.
+- **Cuál es el problema.** La disposición citada se localiza en Real Decreto-ley 19/2018, de 23 de noviembre, de servicios de pago y otras medidas urgentes en materia financiera. El cotejo del pasaje confirma la correspondencia con el asunto regulado.
+- **Qué cambia al aplicarla.** El art. 10.1 del RD 778/2012 aplica a las entidades de dinero electrónico que operan desde España hacia otro Estado miembro el procedimiento del art. 22.1 del RDL 19/2018. La Ley 11/2023 reformó el mismo apartado sobre el trámite de comunicación y registro, que sigue regulando operaciones salientes.
 
-`BOE-A-2012-5993:a10:1` · Artículo 10 · corte de 9 de diciembre de 2026.
+## Fundamento del dictamen
 
-**Cambio sustantivo sin error.** El art. 10.1 del RD 778/2012 aplica a las entidades de dinero electrónico que operan desde España hacia otro Estado miembro el procedimiento del art. 22.1 del RDL 19/2018. La Ley 11/2023 reformó el mismo apartado sobre el trámite de comunicación y registro, que sigue regulando operaciones salientes.
+El contraste se limita a la cita identificada en Artículo 10. Solicitud de ejercicio del derecho de establecimiento y libre prestación de servicios en un Estado miembro de la Unión Europea por entidades de dinero electrónico españolas.
 
-## Rastro de partida
+## Textos para comprobarlo
 
-- Real Decreto-ley 19/2018 → BOE-A-2018-16036, art. 22.1 (cambio_de_contenido).
-
-La redacción de la que se extrajo el párrafo se identifica en el XML por `BOE-A-2019-18425` y fecha registrada de vigencia `20191225`. El párrafo del XML coincide con el de remisiones.csv.
-
-## Fuentes
-
-- [BOE-A-2012-5993#a10](https://www.boe.es/buscar/act.php?id=BOE-A-2012-5993#a10)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2012-5993#a10)
 - [BOE-A-2012-5993](https://www.boe.es/buscar/doc.php?id=BOE-A-2012-5993)
 - [BOE-A-2019-18425](https://www.boe.es/buscar/doc.php?id=BOE-A-2019-18425)
 - [BOE-A-2018-16036](https://www.boe.es/buscar/doc.php?id=BOE-A-2018-16036)

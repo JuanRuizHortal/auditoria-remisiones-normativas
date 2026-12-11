@@ -1,26 +1,22 @@
-# Prioridad 2 · posición absoluta 380
+# El tiempo de espera que da lugar a indemnización en el transporte
 
-**Importancia: alta.** Antecedente de la ficha principal. Los tres puntos recogen su dictamen final.
+**Importancia: alta.** Antecedente. [Ver el dictamen de la ficha principal](P0382-desajuste_reglamentario.md).
 
-- **Qué dice la norma.** La condición 6.11 mantiene el umbral de dos horas.
-- **Cuál es el problema.** El artículo 22 de la ley reduce ese umbral a una hora.
-- **Qué cambia al aplicarla.** Conviene actualizar también la condición 4.17 para la espera en la carga.
+- **Qué dice la norma.** Las condiciones generales 4.17 y 6.11 sitúan la indemnización por paralización en la carga o descarga tras dos horas de espera.
+- **Cuál es el problema.** El artículo 22 de la Ley 15/2009, reformado en 2022, fija una hora y excluye la primera del cómputo económico.
+- **Qué cambia al aplicarla.** Para una espera sujeta a la nueva ley, usar dos horas como referencia puede reducir la indemnización respecto de la regla legal. Deben comprobarse el tiempo, la imputabilidad y los pactos admisibles.
 
-`BOE-A-2012-11324:A4:68` · 4. Entrega del envío al porteador · corte de 9 de diciembre de 2026.
+## Fundamento del dictamen revisado
 
-**Error.** La condición 4.17 de la Orden FOM/1882/2012 conserva dos primeras horas sin indemnización por paralización en la carga. El artículo 22 de la Ley 15/2009, cuya ejecución invoca, solo excluye la primera hora desde el RDL 3/2022. El artículo correcto queda citado junto a una regla reglamentaria desactualizada.
+Existe diferencia de cálculo; el pago concreto depende de los hechos y del contrato.
 
-## Rastro de partida
+## Textos para comprobarlo
 
-- Ley 15/2009 → BOE-A-2009-18004, art. 22 (cambio_de_contenido).
-
-La redacción de la que se extrajo el párrafo se identifica en el XML por `BOE-A-2012-11324` y fecha registrada de vigencia `20120925`. El párrafo del XML coincide con el de remisiones.csv.
-
-## Fuentes
-
-- [BOE-A-2012-11324#A4](https://www.boe.es/buscar/act.php?id=BOE-A-2012-11324#A4)
-- [BOE-A-2012-11324](https://www.boe.es/buscar/doc.php?id=BOE-A-2012-11324)
-- [BOE-A-2009-18004](https://www.boe.es/buscar/doc.php?id=BOE-A-2009-18004)
-- [BOE-A-2022-3290](https://www.boe.es/buscar/doc.php?id=BOE-A-2022-3290)
-
-[Precepto cotejado](https://www.boe.es/buscar/act.php?id=BOE-A-2009-18004#a22)
+- [Precepto de origen · BOE-A-2012-11324#A6](https://www.boe.es/buscar/act.php?id=BOE-A-2012-11324#A6)
+- [Precepto de origen · BOE-A-2012-11324#A4](https://www.boe.es/buscar/act.php?id=BOE-A-2012-11324#A4)
+- [Texto de contraste · BOE-A-2009-18004#a22](https://www.boe.es/buscar/act.php?id=BOE-A-2009-18004#a22)
+- [Texto de contraste · BOE-A-2022-3290](https://www.boe.es/buscar/act.php?id=BOE-A-2022-3290)
+- [Texto de contraste · BOE-A-2009-18004#a3](https://www.boe.es/buscar/act.php?id=BOE-A-2009-18004#a3)
+- [Texto de contraste · BOE-A-2012-11324](https://www.boe.es/buscar/doc.php?id=BOE-A-2012-11324)
+- [Texto de contraste · BOE-A-2009-18004](https://www.boe.es/buscar/doc.php?id=BOE-A-2009-18004)
+- [Texto de contraste · BOE-A-2022-3290](https://www.boe.es/buscar/doc.php?id=BOE-A-2022-3290)

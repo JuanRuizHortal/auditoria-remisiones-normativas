@@ -1,25 +1,18 @@
-# Prioridad 1 · posición 40
+# Riesgo durante el embarazo. Una cita a dos apartados del mismo artículo
 
-**Importancia: baja.**
+**Importancia: no procede.**
 
-- **Qué dice la norma.** El pasaje remite a Ley 31/1995.
-- **Cuál es el problema.** Error rastreo. El artículo 31.1 del RD 295/2009 cita el artículo 26, apartados 2 y 3, de la Ley 31/1995, para cambio de puesto y suspensión por riesgo durante el embarazo. El rastreador atribuye el segundo numeral al artículo 3 sobre ámbito de la ley y arrastra su reforma de 2022.
-- **Qué cambia al aplicarla.** El destino jurídico 26.2 y 26.3 permanece localizable.
+- **Qué dice la norma.** El artículo 31.1 del RD 295/2009 remite al artículo 26.2 y 3 de la Ley 31/1995 para cambio a un puesto compatible y suspensión cuando ese cambio no proceda.
+- **Cuál es el problema.** El rastreo interpretó el numeral 3 como otro artículo y vinculó a este una reforma de 2022 ajena al pasaje.
+- **Qué cambia al aplicarla.** La lectura de ambos números como apartados del artículo 26 permite aplicar el régimen de cambio de puesto y suspensión. La anomalía corresponde al rastreo.
 
-`BOE-A-2009-4724:a31:1` · Artículo 31 · corte de 9 de diciembre de 2026.
+## Fundamento del dictamen
 
-**Error rastreo.** El art. 31.1 del RD 295/2009 cita el art. 26, apartados 2 y 3, de la Ley 31/1995, para cambio de puesto y suspensión por riesgo durante el embarazo. El rastreador atribuye el segundo numeral al art. 3 sobre ámbito de la ley y arrastra su reforma de 2022. El destino jurídico 26.2 y 26.3 permanece localizable.
+Ley 31/1995, artículo 26.2 y 3. RD 295/2009, artículo 31.1.
 
-## Rastro de partida
+## Textos para comprobarlo
 
-- Ley 31/1995 → BOE-A-1995-24292, art. 26.2 (apartado_pendiente_de_cotejo).
-- Ley 31/1995 → BOE-A-1995-24292, art. 3 (cambio_de_contenido).
-
-La redacción de la que se extrajo el párrafo se identifica en el XML por `BOE-A-2009-4724` y fecha registrada de vigencia `20090401`. El párrafo del XML coincide con el de remisiones.csv.
-
-## Fuentes
-
-- [BOE-A-2009-4724#a31](https://www.boe.es/buscar/act.php?id=BOE-A-2009-4724#a31)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2009-4724#a31)
 - [BOE-A-2009-4724](https://www.boe.es/buscar/doc.php?id=BOE-A-2009-4724)
 - [BOE-A-1995-24292](https://www.boe.es/buscar/doc.php?id=BOE-A-1995-24292)
 - [BOE-A-2022-14680](https://www.boe.es/buscar/doc.php?id=BOE-A-2022-14680)

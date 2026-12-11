@@ -1,14 +1,19 @@
-# El derecho del fabricante de una base de datos se cita en la ley modificadora y no en el texto refundido
+# El derecho del fabricante de bases de datos figura en el texto refundido de propiedad intelectual
 
-**Importancia: media.**
+**Importancia: baja.**
 
-- **Qué dice la norma.** La norma cita como destino directo una ley modificativa que no contiene un artículo 133 numerado así.
-- **Cuál es el problema.** El precepto de propiedad intelectual se localiza en otra disposición y fundamenta la delimitación del derecho de reutilización.
-- **Qué cambia al aplicarla.** Conviene corregir el destino formal de la cita sin modificar la prohibición de invocarlo para restringir la reutilización. - Identificación consignada por el boletín: Real Decreto Legislativo 1/1996, de 12 de abril.
+- **Qué dice la norma.** El artículo 64 del Real Decreto-ley 24/2021 incorpora a la Ley 37/2007 una limitación al uso del derecho del fabricante de bases de datos por los sujetos de sus artículos 2.a y b e identifica el derecho como el del artículo 133 de la Ley 5/1998.
+- **Cuál es el problema.** El artículo 133 pertenece al texto refundido de propiedad intelectual de 1996. La Ley 5/1998 lo introdujo como modificación de ese texto.
+- **Qué cambia al aplicarla.** Rectificar el destino permite localizar qué derecho no pueden ejercer las entidades afectadas para impedir o restringir la reutilización de documentos más allá de los límites legales.
 
-La Ley 37/2007 atribuye el artículo 133 a la Ley 5/1998. Esta incorporó el precepto al texto refundido de Propiedad Intelectual. El derecho invocado se localiza en el artículo 133 del RDL 1/1996. Conviene corregir el destino formal de la cita sin modificar la prohibición de invocarlo para restringir la reutilización.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2021-17910#a6-6
-- https://www.boe.es/buscar/act.php?id=BOE-A-1998-5568
-- https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a133
-- https://www.boe.es/buscar/act.php?id=BOE-A-2007-19814
+Ley 37/2007, artículo 4.4. Ley 5/1998, artículo sexto.3. Real Decreto Legislativo 1/1996, artículo 133.
+
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2021-17910#a6-6)
+- [BOE-A-1998-5568 Ley 5/1998, de 6 de marzo, de incorporación al Derecho español de la Directiva 96/9/CE, del Parlamento Europeo y del Consejo, de ](https://www.boe.es/buscar/act.php?id=BOE-A-1998-5568)
+- [Artículo 133. Objeto de protección.](https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a133)
+- [BOE-A-2007-19814 Ley 37/2007, de 16 de noviembre, sobre reutilización de la información del sector público.](https://www.boe.es/buscar/act.php?id=BOE-A-2007-19814)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2007-19814#a4)

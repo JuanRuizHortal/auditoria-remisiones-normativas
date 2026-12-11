@@ -1,12 +1,16 @@
-# El traspaso de contratos de gas de comunidades cita el Real Decreto 1434/2022 en vez del 1434/2002
+# Traspasos temporales de gas de comunidades. RD 1434/2002 en vez de 1434/2022
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** El artículo 2.5 de la publicación inicial cita el artículo 46 del Real Decreto 1434/2022, de 27 de diciembre.
-- **Cuál es el problema.** El Real Decreto 1434/2002 de esa fecha regula en su artículo 46 el cambio de suministrador. La errata dificulta localizar la regla aplicable a aquellos traspasos temporales.
-- **Qué cambia al aplicarla.** El artículo 2.5 de la publicación inicial cita el artículo 46 del Real Decreto 1434/2022, de 27 de diciembre. El Real Decreto 1434/2002 de esa fecha regula en su artículo 46 el cambio de suministrador. La errata dificulta localizar la regla aplicable a aquellos traspasos temporales. En la misma norma consta otra errata sobre el número de este reglamento en la ficha P3409, referida a la información en factura.
+- **Qué dice la norma.** El artículo 2.5 del RDL 18/2022 remite para traspasos de comunidades a comercializadoras de último recurso al procedimiento del artículo 46 del RD 1434/2022.
+- **Cuál es el problema.** La fecha, materia y artículo corresponden al RD 1434/2002. La mención se encuentra en el texto publicado para la tarifa temporal.
+- **Qué cambia al aplicarla.** Para reconstruir esos expedientes, la cita correcta identifica el procedimiento de medición o estimación del consumo y el calendario aplicable.
 
-El artículo 2.5 de la publicación inicial cita el artículo 46 del Real Decreto 1434/2022, de 27 de diciembre. El Real Decreto 1434/2002 de esa fecha regula en su artículo 46 el cambio de suministrador. La errata dificulta localizar la regla aplicable a aquellos traspasos temporales. En la misma norma consta otra errata sobre el número de este reglamento en la ficha P3409, referida a la información en factura.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2022-17040#a2
-- https://www.boe.es/buscar/act.php?id=BOE-A-2002-25421#a46
+RD 1434/2002, artículo 46. RDL 18/2022, artículo 2.5.
+
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2022-17040#a2)
+- [Artículo 46. Cambio de comercializador en el mercado liberalizado.](https://www.boe.es/buscar/act.php?id=BOE-A-2002-25421#a46)

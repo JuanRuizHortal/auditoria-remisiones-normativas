@@ -1,21 +1,17 @@
-# El año del Reglamento General de Protección de Datos
+# Acceso a datos sanitarios. El RGPD es de 2016
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** El segundo párrafo cita el artículo 5 del Reglamento (UE) 2016/679 y le atribuye la fecha de 27 de abril de 2026.
-- **Cuál es el problema.** Hay un dato equivocado en la identificación de la norma o del precepto.
-- **Qué cambia al aplicarla.** Errata material identificable. Ley 4/2026, de 1 de octubre, disposición adicional octava.
+- **Qué dice la norma.** La adicional octava de la Ley 4/2026 remite a los principios de tratamiento del artículo 5 del RGPD al prever una propuesta de acceso a datos sanitarios para valorar discapacidad o dependencia.
+- **Cuál es el problema.** Al Reglamento 2016/679 se le atribuye la fecha de 27 de abril de 2026. La fecha es 27 de abril de 2016.
+- **Qué cambia al aplicarla.** La cita correcta identifica los principios. El pasaje prevé formular una propuesta de supuestos, condiciones y garantías de acceso.
 
-**Errata material identificable.** Ley 4/2026, de 1 de octubre, disposición adicional octava.
+## Fundamento del dictamen
 
-El segundo párrafo cita el artículo 5 del Reglamento (UE) 2016/679 y le atribuye la fecha de 27 de abril de 2026.
+Reglamento (UE) 2016/679, artículo 5.
 
-El Diario Oficial de la Unión Europea identifica el Reglamento (UE) 2016/679 como de 27 de abril de 2016. El artículo 5 regula los principios del tratamiento.
+## Textos para comprobarlo
 
-**Consecuencia y recomendación.** Se recomienda rectificar el año para que quien prepare las garantías de acceso a datos sanitarios pueda localizar el acto europeo sin ambigüedad. La remisión conserva número y artículo. La mera cita tampoco constituye una habilitación general de acceso a datos.
-
-**Historial.** Redacción publicada el 3 de octubre de 2026, vigente desde el día 23 según el XML del boletín. Consta en el texto original y en la versión examinada al 9 de diciembre de 2026.
-
-**Detección.** Lectura de contexto del original durante el cotejo. El extractor de citas nacionales no detecta esta referencia europea.
-
-[Pasaje consolidado](https://www.boe.es/buscar/act.php?id=BOE-A-2026-20528#da-8) · [Publicación oficial](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20528) · [Disposición citada](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2026-20528#da-8)
+- [Publicación oficial](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20528)
+- [Disposición citada](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807)

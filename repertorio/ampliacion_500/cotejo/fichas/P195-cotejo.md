@@ -1,27 +1,20 @@
-# Prioridad 2 · posición absoluta 195
+# Estadística de contratos en el antiguo Reglamento de 2001
 
-**Importancia: baja.**
+**Importancia: no procede.**
 
-- **Qué dice la norma.** El artículo 115.1 permitía identificar la obligación de remitir datos contractuales y citaba el artículo 40 de la Ley 12/1989.
-- **Cuál es el problema.** La cita conserva una función para situaciones anteriores o durante el paso de un régimen a otro. El Real Decreto 817/2009 derogó expresamente los artículos 114 a 117 desde el 15 de mayo de 2009. La reforma de 2022 modificó el destino cuando la remisión de origen ya había dejado de operar.
-- **Qué cambia al aplicarla.** Sirve para interpretar el régimen histórico.
+- **Qué dice la norma.** El artículo 115.1 del Real Decreto 1098/2001 vinculaba la remisión de datos contractuales al artículo 40 de la Ley 12/1989 de la Función Estadística Pública.
+- **Cuál es el problema.** El artículo 115 quedó derogado con efectos de 15 de mayo de 2009 por el Real Decreto 817/2009. La reforma de 2022 del destino ocurrió después.
+- **Qué cambia al aplicarla.** Para un envío antiguo se consultan las obligaciones entonces vigentes. Las comunicaciones actuales se verifican en el régimen actual de registro y contratación.
 
-`BOE-A-2001-19995:a115:1` · Artículo 115 · corte de 9 de diciembre de 2026.
+## Fundamento del dictamen
 
-**Cambio irrelevante.** El artículo 115.1 permitía identificar la obligación de remitir datos contractuales y citaba el artículo 40 de la Ley 12/1989. El Real Decreto 817/2009 derogó expresamente los artículos 114 a 117 desde el 15 de mayo de 2009. La reforma de 2022 modificó el destino cuando la remisión de origen ya había dejado de operar. Sirve para interpretar el régimen histórico.
+Real Decreto 1098/2001, antiguo artículo 115.1. Ley 12/1989, artículo 40. Real Decreto 817/2009, derogatoria única.
 
-## Rastro de partida
+## Textos para comprobarlo
 
-- Ley 12/1989 → BOE-A-1989-10767, art. 40 (cambio_de_contenido).
-
-La redacción de la que se extrajo el párrafo se identifica en el XML por `BOE-A-2001-19995` y fecha registrada de vigencia `20020426`. El párrafo del XML coincide con el de remisiones.csv.
-
-## Fuentes
-
-- [BOE-A-2001-19995&p=20011026#a115](https://www.boe.es/buscar/act.php?id=BOE-A-2001-19995&p=20011026#a115)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2001-19995&p=20011026#a115)
 - [BOE-A-2001-19995](https://www.boe.es/buscar/doc.php?id=BOE-A-2001-19995)
 - [BOE-A-1989-10767](https://www.boe.es/buscar/doc.php?id=BOE-A-1989-10767)
 - [BOE-A-2022-11311](https://www.boe.es/buscar/doc.php?id=BOE-A-2022-11311)
 - [BOE-A-2017-12902](https://www.boe.es/buscar/doc.php?id=BOE-A-2017-12902)
-
-- https://www.boe.es/buscar/doc.php?id=BOE-A-2009-8053
+- [BOE-A-2009-8053 Real Decreto 817/2009, de 8 de mayo, por el que se desarrolla parcialmente la Ley 30/2007, de 30 de octubre, de Contratos del Sec](https://www.boe.es/buscar/doc.php?id=BOE-A-2009-8053)

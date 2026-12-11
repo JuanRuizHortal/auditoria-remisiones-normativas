@@ -1,15 +1,19 @@
-# Publicación de concesiones en la BDNS
+# Suministro de datos a la BDNS y publicidad de concesiones
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** El artículo 20.4 identifica entidades que deben suministrar información, mientras que el artículo 20.8 y el artículo 6 del RD 130/2019 regulan la publicación.
-- **Cuál es el problema.** Existe base para publicar, pero sería más preciso citar también, o para ese verbo específicamente, el artículo 20.8.
-- **Qué cambia al aplicarla.** Para publicar ayudas concedidas, corresponden los artículos 18 y 20.8 LGS y 7 del reglamento, con excepciones de privacidad.
+- **Qué dice la norma.** El artículo 3.3 del RD 289/2021 ordena publicar las concesiones e invoca el artículo 20.4 de la Ley General de Subvenciones y el artículo 6 del RD 130/2019.
+- **Cuál es el problema.** Esos artículos se refieren al suministro de información. La publicación y sus límites se tratan en los artículos 18 y 20.8 de la ley y 7 del real decreto.
+- **Qué cambia al aplicarla.** Para distinguir comunicación de datos y difusión pública, conviene identificar el fundamento específico de cada operación y aplicar las excepciones de publicidad.
 
-El artículo 3.3 del real decreto aplica a la publicación de concesiones dos disposiciones referidas a otros aspectos. El artículo 20.4 de la Ley General de Subvenciones identifica a quienes deben suministrar información y el artículo 6 del RD 130/2019 regula la tramitación de convocatorias. La publicidad de las concesiones se fundamenta en los artículos 18 y 20.8 de la ley y en el artículo 7 del reglamento. Conviene actualizar las citas. La imprecisión no elimina la obligación de publicidad, con las excepciones previstas en el artículo 20.8.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2021-6391#a3
-- https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a20
-- https://www.boe.es/buscar/act.php?id=BOE-A-2019-4671#ar-6
+Ley 38/2003, artículos 18 y 20.4 y 8. RD 130/2019, artículos 6 y 7.
+
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2021-6391#a3)
+- [Artículo 20. Base de Datos Nacional de Subvenciones (BDNS).](https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a20)
+- [Artículo 6. Tramitación de la convocatoria.](https://www.boe.es/buscar/act.php?id=BOE-A-2019-4671#ar-6)
 - [Artículo 18 de la Ley General de Subvenciones](https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a18)
 - [Artículo 7 del RD 130/2019](https://www.boe.es/buscar/act.php?id=BOE-A-2019-4671#ar-7)

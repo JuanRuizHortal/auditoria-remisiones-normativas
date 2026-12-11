@@ -1,16 +1,18 @@
-# Modelo de solicitud agraria. Ambigüedad sobre la declaración tributaria
+# Modelo agrario. Acreditación tributaria y reintegros
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** El modelo pide permiso para consultar a la Agencia Tributaria y declara separadamente, tras la coma, que no hay deudas por reintegro.
-- **Cuál es el problema.** Conviene desdoblar las afirmaciones para evitar que «salvo» parezca excluir ambas.
-- **Qué cambia al aplicarla.** El alcance acreditado es de claridad del formulario, no una dispensa del requisito.
+- **Qué dice la norma.** El anexo II del RD 794/2021 contiene una declaración sobre las prohibiciones para recibir ayudas, con una excepción relativa a obligaciones tributarias y una cláusula sobre no ser deudor por reintegro.
+- **Cuál es el problema.** La puntuación y el cambio de sujeto dificultan separar la autorización de consulta tributaria y la declaración sobre reintegros.
+- **Qué cambia al aplicarla.** Una redacción separada haría inequívoco qué requisito se declara y cuál se comprueba por otra vía. Los requisitos materiales se consultan en el artículo 4 y la Ley General de Subvenciones.
 
-El artículo 4.2.f exige cumplir los requisitos de la Ley General de Subvenciones. En el anexo II, la frase que empieza con «salvo» mezcla la comprobación tributaria y la declaración sobre el reintegro.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2021-14977#ai-2
-- https://www.boe.es/buscar/act.php?id=BOE-A-2021-14977#a4
-- https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a13
-- https://www.boe.es/buscar/act.php?id=BOE-A-2023-16725
+RD 794/2021, anexo II y artículo 4. Ley 38/2003, artículo 13.
 
-Cotejo del formulario íntegro. El anexo II pide autorización para consultar a la Agencia Tributaria si el solicitante está al corriente. La misma declaración afirma, después de la coma, que los solicitantes no son deudores por reintegro, y declara que cumplen los requisitos para ser beneficiarios. Así se identifica el canal de comprobación fiscal y se distingue del pronunciamiento sobre reintegros. El «salvo» hace la frase difícil de leer. La mejora acreditada consiste en redactar ambas afirmaciones por separado. Incidencia baja de claridad del formulario.
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2021-14977#ai-2)
+- [Artículo 4. Beneficiarios y requisitos.](https://www.boe.es/buscar/act.php?id=BOE-A-2021-14977#a4)
+- [Artículo 13. Requisitos para obtener la condición de beneficiario o entidad colaboradora.](https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a13)
+- [BOE-A-2023-16725 Real Decreto 663/2023, de 18 de julio, por el que se regula el control del rendimiento lechero para la evaluación genética en la](https://www.boe.es/buscar/act.php?id=BOE-A-2023-16725)

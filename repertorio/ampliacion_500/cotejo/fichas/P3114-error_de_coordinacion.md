@@ -1,19 +1,17 @@
-# La convocatoria de innovación pesquera remite al apartado equivocado para la concurrencia competitiva
+# Convocatoria de innovación pesquera. La concurrencia está en el artículo 1.4
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** La disposición adicional primera cita artículo 1.2, que identifica el componente e inversión del Plan de Recuperación.
-- **Cuál es el problema.** El régimen de concurrencia competitiva figura expresamente en el artículo 1.4.
-- **Qué cambia al aplicarla.** Conviene corregir el número al referenciar el fundamento del régimen de concesión.
+- **Qué dice la norma.** La adicional única del RD 685/2021 declara que la convocatoria de 2021 se rige por concurrencia competitiva e invoca el artículo 1.2.
+- **Cuál es el problema.** El artículo 1.2 identifica el componente del Plan de Recuperación. La regulación de la concurrencia está en el artículo 1.4.
+- **Qué cambia al aplicarla.** Corregir el apartado permite localizar el fundamento sin alterar la modalidad que la convocatoria ya declara.
 
-La disposición adicional única cita el artículo 1.2, que identifica el componente e inversión del Plan de Recuperación. El régimen de concurrencia competitiva figura expresamente en el artículo 1.4. Conviene corregir el número al referenciar el fundamento del régimen de concesión.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2021-13263#da
-- https://www.boe.es/buscar/act.php?id=BOE-A-2021-13263#a1
-- https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a22
+RD 685/2021, artículo 1.4. Ley 38/2003, artículo 22.
 
-## Cotejo de cierre
+## Textos para comprobarlo
 
-El apartado Primero de la adicional única de convocatoria de 2021 enlaza con el artículo 1.2, que describe componente e inversión del plan. La concurrencia competitiva aparece en el artículo 1.4 y su marco general está en el 22 de la LGS. Procede precisar la cita histórica sin alterar la modalidad expresada por la convocatoria.
-
-
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2021-13263#da)
+- [Artículo 1. Objeto.](https://www.boe.es/buscar/act.php?id=BOE-A-2021-13263#a1)
+- [Artículo 22. Procedimientos de concesión.](https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a22)

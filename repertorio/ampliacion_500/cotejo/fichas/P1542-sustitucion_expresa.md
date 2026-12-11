@@ -1,21 +1,22 @@
-# Referencias al procedimiento y al régimen jurídico común
+# Acceso no discriminatorio a medios electrónicos en contratación
 
 **Importancia: baja.**
 
-- **Qué dice la norma.** La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
-- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua.
-- **Qué cambia al aplicarla.** La adicional decimoquinta de la LCSP mantiene la exigencia específica de que los instrumentos y dispositivos utilizados no restrinjan el acceso de operadores económicos.
+- **Qué dice la norma.** El apartado segundo de la Orden EHA/1307/2005 cita el régimen antiguo para exigir que las herramientas electrónicas previstas en el pliego no restrinjan ni discriminen a licitadores.
+- **Cuál es el problema.** Las reglas de remisión procedimental cubren las referencias antiguas en su materia. La adicional 15.ª de la LCSP contiene hoy la exigencia contractual específica de acceso a los instrumentos.
+- **Qué cambia al aplicarla.** Para un expediente actual se comprueban disponibilidad, compatibilidad y las excepciones procedentes conforme a la LCSP, además de las reglas generales de administración electrónica.
 
-La disposición de sustitución y su efecto en cada remisión se documentan a continuación.
+## Fundamento del dictamen
 
-## BOE-A-2005-7774:segundo:8
+Apartado segundo de la Orden EHA/1307/2005 y adicional 15.ª de la LCSP, final cuarta y derogatoria única.3 de la Ley 39/2015.
 
-El requisito de no discriminación a través de medios electrónicos citaba la antigua adicional decimoctava de la Ley 30/1992. Esa disposición fue derogada por la Ley 11/2007 y la Ley 39/2015 reconduce la referencia a su marco actual. La adicional decimoquinta de la LCSP mantiene la exigencia específica de que los instrumentos y dispositivos utilizados no restrinjan el acceso de operadores económicos.
+## Textos para comprobarlo
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2005-7774#segundo
-- https://www.boe.es/buscar/act.php?id=BOE-A-1992-26318
-- https://www.boe.es/buscar/act.php?id=BOE-A-2007-12352
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565
-- https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902
-
-[Cláusula de sustitución](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#dfcuaa) · [Cláusula de sustitución](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#ddunica)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2005-7774#segundo)
+- [BOE-A-1992-26318 Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.](https://www.boe.es/buscar/act.php?id=BOE-A-1992-26318)
+- [BOE-A-2007-12352 Ley 11/2007, de 22 de junio, de acceso electrónico de los ciudadanos a los Servicios Públicos.](https://www.boe.es/buscar/act.php?id=BOE-A-2007-12352)
+- [BOE-A-2015-10565 Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565)
+- [BOE-A-2017-12902 Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico español las Di](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902)
+- [Cláusula de sustitución](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#dfcuaa)
+- [Cláusula de sustitución](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#ddunica)
+- [Texto oficial](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#da-15)

@@ -1,24 +1,18 @@
 # Prioridad 2 · posición absoluta 189
 
-**Importancia: baja.**
+**Importancia: no procede.**
 
 - **Qué dice la norma.** La disposición adicional 4.ª.1 de la Ley asturiana de cajas conserva el control posterior de la Consejería sobre Estatutos y Reglamentos cuya aprobación corresponde a la Asamblea.
-- **Cuál es el problema.** La regla a la que se remite el texto sigue cumpliendo la función descrita. El artículo 19.1.c conserva esa competencia incluso tras añadir explícitamente el Reglamento a su redacción de 2010.
-- **Qué cambia al aplicarla.** El cotejo permite seguir la referencia para el supuesto que describe el pasaje.
+- **Cuál es el problema.** La disposición citada se localiza en Ley 2/2000, de 23 de junio, de Cajas de Ahorro. El cotejo del pasaje confirma la correspondencia con el asunto regulado.
+- **Qué cambia al aplicarla.** La DA 4.ª.1 de la Ley asturiana de cajas conserva el control posterior de la Consejería sobre Estatutos y Reglamentos cuya aprobación corresponde a la Asamblea. El art. 19.1.c conserva esa competencia incluso tras añadir explícitamente el Reglamento a su redacción de 2010.
 
-`BOE-A-2000-15424:dacuaa:1` · Disposición adicional cuarta · corte de 9 de diciembre de 2026.
+## Fundamento del dictamen
 
-**Cambio irrelevante.** La DA 4.ª.1 de la Ley asturiana de cajas conserva el control posterior de la Consejería sobre Estatutos y Reglamentos cuya aprobación corresponde a la Asamblea. El art. 19.1.c conserva esa competencia incluso tras añadir explícitamente el Reglamento a su redacción de 2010.
+El contraste se limita a la cita identificada en Disposición adicional cuarta. Control de legalidad de Estatutos y Reglamentos.
 
-## Rastro de partida
+## Textos para comprobarlo
 
-- artículo 19 de esta Ley → BOE-A-2000-15424, art. 19 (cambio_de_contenido).
-
-La redacción de la que se extrajo el párrafo se identifica en el XML por `BOE-A-2000-15424` y fecha registrada de vigencia `20000707`. El párrafo del XML coincide con el de remisiones.csv.
-
-## Fuentes
-
-- [BOE-A-2000-15424#dacuaa](https://www.boe.es/buscar/act.php?id=BOE-A-2000-15424#dacuaa)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2000-15424#dacuaa)
 - [BOE-A-2000-15424](https://www.boe.es/buscar/doc.php?id=BOE-A-2000-15424)
 - [BOE-A-2003-2906](https://www.boe.es/buscar/doc.php?id=BOE-A-2003-2906)
 - [BOE-A-2005-9878](https://www.boe.es/buscar/doc.php?id=BOE-A-2005-9878)

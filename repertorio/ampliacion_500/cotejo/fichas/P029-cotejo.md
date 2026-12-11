@@ -1,24 +1,18 @@
-# Prioridad 1 · posición 29
+# Cesión de la antigua deducción por nacimiento o adopción
 
-**Importancia: baja.**
+**Importancia: no procede.**
 
-- **Qué dice la norma.** La disposición final 1.ª de la Ley 35/2007 insertó en el artículo 81 bis.2 IRPF la cesión al otro progenitor o adoptante, condicionada al antiguo artículo 2.2 (residencia).
-- **Cuál es el problema.** La cita conserva una función para situaciones anteriores o durante el paso de un régimen a otro. Desde enero de 2011 se suprime la deducción por nacimiento o adopción y se conserva el supuesto transitorio de 2010.
-- **Qué cambia al aplicarla.** El artículo 81 bis actual se reutilizó para otras deducciones.
+- **Qué dice la norma.** La final primera de la Ley 35/2007 permitió ceder al otro progenitor o adoptante el derecho a la deducción, con referencia al requisito de residencia de su artículo 2.2.
+- **Cuál es el problema.** El Real Decreto-ley 8/2010 suprimió con efectos de enero de 2011 la deducción y la prestación, manteniendo el supuesto transitorio de nacimientos o adopciones de 2010 inscritos antes del 31 de enero de 2011.
+- **Qué cambia al aplicarla.** Para revisar un derecho histórico se verifican hecho causante, inscripción y requisitos aplicables en la fecha. El posterior artículo 81 bis del IRPF trata deducciones distintas.
 
-`BOE-A-2007-19745:dfprimera:9` · Disposición final primera · corte de 9 de diciembre de 2026.
+## Fundamento del dictamen
 
-**Historico.** La DF 1.ª de la Ley 35/2007 insertó en el art. 81 bis.2 IRPF la cesión al otro progenitor o adoptante, condicionada al antiguo art. 2.2 (residencia). Desde enero de 2011 se suprime la deducción por nacimiento o adopción y se conserva el supuesto transitorio de 2010. El art. 81 bis actual se reutilizó para otras deducciones.
+Ley 35/2007, final primera. Real Decreto-ley 8/2010, supresión y reserva transitoria.
 
-## Rastro de partida
+## Textos para comprobarlo
 
-- Ley 35/2007 → BOE-A-2007-19745, art. 2.2 (articulo_suprimido).
-
-La redacción de la que se extrajo el párrafo se identifica en el XML por `BOE-A-2007-21086` y fecha registrada de vigencia `20071209`. El párrafo del XML coincide con el de remisiones.csv.
-
-## Fuentes
-
-- [BOE-A-2007-19745#dfprimera](https://www.boe.es/buscar/act.php?id=BOE-A-2007-19745#dfprimera)
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2007-19745#dfprimera)
 - [BOE-A-2007-19745](https://www.boe.es/buscar/doc.php?id=BOE-A-2007-19745)
 - [BOE-A-2010-8228](https://www.boe.es/buscar/doc.php?id=BOE-A-2010-8228)
 - [BOE-A-2014-12327](https://www.boe.es/buscar/doc.php?id=BOE-A-2014-12327)

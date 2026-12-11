@@ -1,14 +1,19 @@
-# El pago electrónico de las tasas de medicamentos tiene una regla de sustitución prevista
+# Pago electrónico de tasas de medicamentos: referencia ya actualizada
 
-**Importancia: baja.**
+**Importancia: no procede.**
 
-- **Qué dice la norma.** La referencia a la Ley 11/2007 debe leerse conforme a la derogatoria única.3 de la Ley 39/2015, que reconduce las citas al precepto actual por materia.
-- **Cuál es el problema.** La legislación posterior indica cómo se debe leer la referencia antigua. Para el pago de obligaciones se consulta el artículo 98.2 de la Ley 39/2015 y las reglas específicas de recaudación.
-- **Qué cambia al aplicarla.** La derogatoria.3 conduce a disposiciones de la misma materia en la Ley 39/2015 cuando estén comprendidas en la cláusula.
+- **Qué dice la norma.** La redacción histórica del artículo 125 del RDL 1/2015 remitía a la Ley 11/2007 para el pago electrónico.
+- **Cuál es el problema.** La disposición final sexta de la Ley 38/2022 dio nueva redacción al artículo 125.1 y cita ya las Leyes 39 y 40/2015, además de la normativa tributaria y de tasas.
+- **Qué cambia al aplicarla.** Para pagos actuales se aplica el texto reformado. La cláusula de la derogatoria única.3 de la Ley 39/2015 explica la lectura en la etapa anterior cuando era aplicable.
 
-La referencia a la Ley 11/2007 debe leerse conforme a la derogatoria única.3 de la Ley 39/2015, que reconduce las citas al precepto actual por materia. Para el pago de obligaciones se consulta el artículo 98.2 de la Ley 39/2015 y las reglas específicas de recaudación.
+## Fundamento del dictamen
 
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-8343#a125
-- https://www.boe.es/buscar/act.php?id=BOE-A-2007-12352
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a98
-- https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#ddunica
+Artículo 125 del RDL 1/2015, disposiciones finales sexta y octava de la Ley 38/2022 y derogatoria única.3 de la Ley 39/2015.
+
+## Textos para comprobarlo
+
+- [Precepto de origen](https://www.boe.es/buscar/act.php?id=BOE-A-2015-8343#a125)
+- [BOE-A-2007-12352 Ley 11/2007, de 22 de junio, de acceso electrónico de los ciudadanos a los Servicios Públicos.](https://www.boe.es/buscar/act.php?id=BOE-A-2007-12352)
+- [Artículo 98. Ejecutoriedad.](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a98)
+- [Disposición derogatoria única. Derogación normativa.](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#ddunica)
+- [Texto oficial](https://www.boe.es/buscar/doc.php?id=BOE-A-2022-22684)
